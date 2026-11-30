@@ -784,7 +784,7 @@ em.acc{display:inline-block;animation:accFloat 3.2s ease-in-out infinite}
    PLAYBOOK_URL  link do Playbook grátis.                     [preencher]
    NOTA_CORTE    nota mínima de 15. 9 é PROVISÓRIO.           [preencher] */
 var CONFIG={
-  PIXEL_ID:'',
+  PIXEL_ID:'1127997753074983',
   GTM_ID:'',
   WHATSAPP:'',
   CALENDLY_URL:'',
@@ -822,6 +822,8 @@ if(/^GTM-[A-Z0-9]{4,}$/.test(C.GTM_ID)&&C.GTM_ID!=='GTM-XXXXXXX'){
 }
 var STD={Lead:1,Schedule:1};
 function track(ev,params,id){
+  /* Funil Full10X: todo lead qualificado também vira o evento final "Forms Lead MQL" */
+  if(/^LeadQualificado/.test(ev)){var mp=Object.assign({oferta:'servico-trafego'},arguments[1]||{});try{if(w.fbq)w.fbq('trackCustom','Forms Lead MQL',mp,{eventID:(arguments[2]||Date.now())+'-mql'})}catch(e){}try{(w.dataLayer=w.dataLayer||[]).push(Object.assign({event:'Forms Lead MQL'},mp))}catch(e){}}
   id=id||uid('ev');
   try{if(w.fbq){STD[ev]?w.fbq('track',ev,params||{},{eventID:id}):w.fbq('trackCustom',ev,params||{},{eventID:id})}}catch(e){}
   try{if(w.dataLayer)w.dataLayer.push(Object.assign({event:ev,event_id:id},params||{}))}catch(e){}
@@ -1013,5 +1015,7 @@ else{var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.
   });
 })(window,document);
 </script>
+<script>/* Funil Full10X: ViewContent ao rolar metade da página (uma vez) */
+(function(w,d){var done=false;function chk(){if(done)return;var h=d.documentElement;if((w.scrollY+w.innerHeight)/h.scrollHeight>=0.5){done=true;w.removeEventListener('scroll',chk);try{w.fbq&&w.fbq('track','ViewContent',{content_name:'servico-trafego',content_category:'landing'})}catch(e){}}}w.addEventListener('scroll',chk,{passive:true})})(window,document);</script>
 </body>
 </html>

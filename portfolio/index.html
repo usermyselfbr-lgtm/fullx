@@ -465,6 +465,10 @@ em.acc{display:inline-block;animation:accFloat 3.2s ease-in-out infinite}
   .tilt,.tilt.hov,.tilt.hov>*{transform:none!important}
 }
 </style>
+<script>/* Pixel Meta FullX (mesmo das LPs) */
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','1127997753074983');fbq('track','PageView');</script>
+<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1127997753074983&ev=PageView&noscript=1" alt=""></noscript>
 </head>
 <body>
 <a class="skip" href="#conteudo">Pular para o conteúdo</a>
@@ -751,5 +755,9 @@ var ENDPOINT_CONTATO = ''; // URL (Apps Script/n8n) que recebe {nome,email,mensa
       .catch(function(e){console.error('Falha no envio do contato',e);st.textContent='Não consegui enviar agora. Tente pelo WhatsApp ou e-mail ao lado.'})});
 })(document);
 </script>
+<script>/* Funil Full10X: ViewContent ao rolar metade da página (uma vez) */
+(function(w,d){var done=false;function chk(){if(done)return;var h=d.documentElement;if((w.scrollY+w.innerHeight)/h.scrollHeight>=0.5){done=true;w.removeEventListener('scroll',chk);try{w.fbq&&w.fbq('track','ViewContent',{content_name:'portfolio',content_category:'landing'})}catch(e){}}}w.addEventListener('scroll',chk,{passive:true})})(window,document);</script>
+<script>/* Portfólio: clique em serviço ou projeto */
+document.addEventListener('click',function(e){var a=e.target.closest('.svc a,.pgrid a,.bigcta a,.hero-cta a');if(!a||!window.fbq)return;try{fbq('trackCustom','CliqueProjeto',{destino:a.getAttribute('href')})}catch(err){}});</script>
 </body>
 </html>
