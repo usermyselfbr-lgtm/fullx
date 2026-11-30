@@ -1,0 +1,2854 @@
+<!DOCTYPE html>
+<!--
+═══════════════════════════════════════════════════════════════════════════
+  FULL10X · MODELO: White label do CRM Full10X · acesso antecipado
+  ✏️ EDITE AQUI → texto   🖼️ MÍDIA → imagem/vídeo   🔗 LINK → links   ⚙️ CONFIG → integrações
+  • Troque só o texto ENTRE os sinais < >. Tudo entre colchetes [ASSIM] é dado que só você tem.
+  • No seu computador você vê o MODO RASCUNHO (fundo amarelo). No ar ele some sozinho.
+  • Identidade v3: metal sobre noite. Fundo quase-preto com aurora cobalto no topo, grade
+    técnica, produto (console do sistema) como herói navegável, bento de módulos, bordas
+    conic de luz, botão gelo no escuro e grafite no claro. Sora (títulos) + Geist (texto).
+  • Estrutura do CSS em camadas: od-layout → tokens → base → layout → comp → console →
+    sections → fx → utils. Mexa só na camada do assunto; a ordem resolve os conflitos.
+═══════════════════════════════════════════════════════════════════════════
+-->
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<script>
+/* ⚙️ CONFIG desta página — troque só o que está entre aspas
+   PIXEL_ID      pixel da Meta (vazio = sem pixel)
+   WEBHOOK_URL   recebe os leads em JSON (Apps Script, n8n, Make ou seu CRM). Vazio = modo demonstração, nada é enviado
+   WHATSAPP      número do time, só dígitos, com 55 e DDD
+   BACK_URL      backredirect: para onde vai quem aperta "voltar" (vazio = desligado)
+   POPUP_SAIDA   1 = o popup abre sozinho quando a pessoa sinaliza que vai sair. 0 = desligado
+*/
+window.CONFIG={
+  PAGINA:'software-whitelabel',
+  PIXEL_ID:'1127997753074983',
+  WEBHOOK_URL:'https://script.google.com/macros/s/AKfycbwVAbcJL5BcocQ5-FYh7yqGZz22purH7bnaBhqhEWzSq9PZoW0TxZaLPlmfJjFsOgCG/exec',
+  WHATSAPP:'',
+  BACK_URL:'/espera/',
+  CALENDLY_URL:'' /* 🔗 evento de demonstração (hoje sem agenda: a conclusão mostra só a confirmação) */,
+  POS_AGENDAMENTO_URL:'',
+  POPUP_SAIDA:1
+};
+</script>
+<script>(function(w,d){var K=['utm_source','utm_medium','utm_campaign','utm_content','utm_term','utm_id','fbclid','gclid','ttclid'],MAX=90*864e5,now=Date.now();
+function st(t){try{return t==='l'?w.localStorage:w.sessionStorage}catch(e){return null}}
+function rd(k){try{var s=st('l');return s?JSON.parse(s.getItem(k)||'null'):null}catch(e){return null}}
+function wr(k,v){try{var s=st('l');if(s)s.setItem(k,JSON.stringify(v))}catch(e){}}
+var q;try{q=new URLSearchParams(location.search)}catch(e){q={get:function(){return null}}}
+var got={},any=false;K.forEach(function(k){var v=q.get(k);if(v){got[k]=String(v).slice(0,250);any=true}});
+var last=rd('fx_utm_last');if(last&&(!last.t||now-last.t>MAX))last=null;
+if(any){last={t:now,v:got,lp:location.href.split('#')[0],ref:d.referrer||''};wr('fx_utm_last',last);var f=rd('fx_utm_first');if(!f||!f.t||now-f.t>MAX)wr('fx_utm_first',last)}
+var cur=any?got:(last?last.v:{});
+var ss=st('s');K.forEach(function(k){if(cur[k]&&ss){try{ss.setItem(k,cur[k])}catch(e){}}});
+if(cur.fbclid&&!/(?:^|;\s*)_fbc=/.test(d.cookie)){try{d.cookie='_fbc=fb.1.'+(last&&last.t||now)+'.'+encodeURIComponent(cur.fbclid)+';max-age='+(90*86400)+';path=/;SameSite=Lax'}catch(e){}}
+w.fxUTM=function(){var o={};K.forEach(function(k){if(cur[k])o[k]=cur[k]});return o};
+w.fxAttr=function(){var f=rd('fx_utm_first'),o={pagina_entrada:(last&&last.lp)||location.href.split('#')[0],referrer:(last&&last.ref)||d.referrer||''};
+K.forEach(function(k){if(cur[k])o[k]=cur[k]});if(f&&f.v)Object.keys(f.v).forEach(function(k){o['ft_'+k]=f.v[k]});return o};
+function deco(){if(!Object.keys(cur).length)return;[].forEach.call(d.querySelectorAll('a[href]'),function(a){var h=a.getAttribute('href');
+if(!h||/^(#|mailto:|tel:|javascript:|data:)/i.test(h))return;try{var u=new URL(h,location.href);if(u.origin!==location.origin||!/(\.html?$|\/$)/.test(u.pathname))return;
+var ch=false;Object.keys(cur).forEach(function(k){if(!u.searchParams.has(k)){u.searchParams.set(k,cur[k]);ch=true}});if(ch)a.setAttribute('href',u.href)}catch(e){}})}
+if(d.readyState==='loading')d.addEventListener('DOMContentLoaded',deco);else deco();
+})(window,document);
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>White label do CRM Full10X · acesso antecipado</title>
+<meta name="description" content="Veja o CRM e o sistema de cobrança que rodam na nossa agência e entre na lista para revendê-los com a sua marca.">
+<meta property="og:title" content="White label do CRM Full10X · acesso antecipado">
+<meta property="og:description" content="Veja o CRM e o sistema de cobrança que rodam na nossa agência e entre na lista para revendê-los com a sua marca.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.fullxmarketing.com/white-label/">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary_large_image">
+<!-- 🖼️ MÍDIA: quando existir a imagem 1200x630 (static/og.png), adicione <meta property="og:image" content="https://www.fullxmarketing.com/og.png"> -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://connect.facebook.net https://assets.calendly.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https://www.facebook.com https://connect.facebook.net; connect-src 'self' https://script.google.com https://script.googleusercontent.com https://www.facebook.com https://connect.facebook.net; frame-src https://calendly.com https://www.youtube.com https://www.youtube-nocookie.com https://player.vimeo.com https://*.pandavideo.com.br https://*.vturb.com.br https://*.converteai.net; form-action 'self'; base-uri 'self'; object-src 'none'">
+<meta name="theme-color" content="#02040a">
+<meta name="color-scheme" content="dark">
+<!-- 🔗 LINK: endereço final desta página -->
+<link rel="canonical" href="https://www.fullxmarketing.com/white-label/">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'><rect width='512' height='512' rx='112' fill='%230c0f15'/><g transform='translate(70 70) scale(.727)'><defs><linearGradient id='ffv' gradientUnits='userSpaceOnUse' x1='273.5' y1='216.7' x2='238.5' y2='295.3'><stop offset='0' stop-color='%23ffffff'/><stop offset='0.12' stop-color='%23f1f5fa'/><stop offset='0.6' stop-color='%23cdd7e4'/><stop offset='1' stop-color='%2398a6ba'/></linearGradient><linearGradient id='bfv' gradientUnits='userSpaceOnUse' x1='234.5' y1='218.8' x2='277.5' y2='293.2'><stop offset='0' stop-color='%23c9d3e0'/><stop offset='0.12' stop-color='%23b3bfcf'/><stop offset='0.6' stop-color='%238692a6'/><stop offset='1' stop-color='%235d6880'/></linearGradient><mask id='mfv' maskUnits='userSpaceOnUse' x='0' y='0' width='512' height='512'><rect width='512' height='512' fill='%23fff'/><polygon points='60.0,121.7 452.0,296.2 452.0,390.3 60.0,215.8' fill='%23000' stroke='%23000' stroke-width='24' stroke-linejoin='miter'/></mask></defs><polygon points='60.0,319.5 452.0,93.2 452.0,192.5 60.0,418.8' fill='url(%23bfv)' mask='url(%23mfv)'/><polygon points='60.0,121.7 452.0,296.2 452.0,390.3 60.0,215.8' fill='url(%23ffv)'/></g></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<!-- Sora = títulos (display) · Geist = texto. Na versão anterior o CSS pedia Sora, mas o link carregava Inter Tight: os títulos caíam para a fonte de interface. -->
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700&family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"Organization","@id":"https://www.fullxmarketing.com/#org","name":"Full10X","url":"https://www.fullxmarketing.com/"},
+{"@type":"WebPage","@id":"https://www.fullxmarketing.com/white-label/","url":"https://www.fullxmarketing.com/white-label/","name":"White label do CRM Full10X · acesso antecipado","inLanguage":"pt-BR","isPartOf":{"@id":"https://www.fullxmarketing.com/#org"},"description":"Veja o CRM e o sistema de cobrança que rodam na nossa agência e entre na lista para revendê-los com a sua marca."},
+{"@type":"FAQPage","@id":"https://www.fullxmarketing.com/white-label/#faq","mainEntity":[
+{"@type":"Question","name":"Já posso contratar o white label?","acceptedAnswer":{"@type":"Answer","text":"Ainda não. Hoje o CRM e a cobrança rodam na nossa agência. Quem entra na lista vê o sistema na demonstração e é chamado primeiro quando a versão com a sua marca abrir."}},
+{"@type":"Question","name":"Quanto vai custar?","acceptedAnswer":{"@type":"Answer","text":"O preço ainda não está definido. Entrar na lista e ver a demonstração não custa nada."}},
+{"@type":"Question","name":"Preciso saber programar?","acceptedAnswer":{"@type":"Answer","text":"Não. A configuração é feita pela Full10X."}},
+{"@type":"Question","name":"Posso cobrar o que eu quiser do meu cliente?","acceptedAnswer":{"@type":"Answer","text":"Sim. Você define o preço que cobra do seu cliente."}},
+{"@type":"Question","name":"Meus dados e os dos meus clientes ficam seguros?","acceptedAnswer":{"@type":"Answer","text":"O CRM roda em nuvem e separa os dados de cada agência. Um teste automático no código confere essa separação. Os termos de privacidade (LGPD) e de backup vão por escrito antes de qualquer contrato."}},
+{"@type":"Question","name":"E a IA que atende o lead no WhatsApp?","acceptedAnswer":{"@type":"Answer","text":"Não existe hoje, por isso fica fora do white label. Aqui só entra o que já roda."}}]}]}
+</script>
+<script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+document,'script','https://connect.facebook.net/en_US/fbevents.js');
+if(window.CONFIG&&CONFIG.PIXEL_ID){fbq('init',CONFIG.PIXEL_ID);fbq('track','PageView');}</script>
+<style>
+/* ══════════════════════════════════════════════════════════════════════
+   CAMADA 0 — primitivas de layout (estrutura pura, vem sempre primeiro)
+   OD-LAYOUT-PRIMITIVES v1 — structure only: display, flex/grid, overflow, wrapping, ratio, geometry.
+   Put this @layer first; product CSS outside the layer wins ordinary layout rules.
+   Native hidden and closed-dialog states take precedence over component display rules. */
+@layer od-layout {
+  [hidden]:not([hidden="until-found" i]) { display: none !important; }
+  dialog:not([open]) { display: none !important; }
+
+  :where(.od-stack,.od-row,.od-row-top,.od-cluster,.od-grid,.od-field,.od-stat,.od-cell,.od-tile) > :where(*) { min-width: 0; }
+
+  /* containers */
+  .od-stack   { display: flex; flex-direction: column; gap: var(--od-gap, 8px); }
+  .od-row     { display: flex; align-items: center; gap: var(--od-gap, 8px); }
+  .od-row-top { display: flex; align-items: flex-start; gap: var(--od-gap, 8px); }
+  .od-cluster { display: flex; flex-wrap: wrap; align-items: center; gap: var(--od-gap, 8px); }
+  .od-fill    { flex: 1 1 0; min-width: 0; }
+  .od-fixed   { flex: none; }
+  .od-grid    { display: grid; gap: var(--od-gap, 12px); grid-template-columns: repeat(var(--od-cols, 3), minmax(0, 1fr)); }
+
+  /* stacked information: each piece is its own line — never sibling inline spans */
+  .od-stat, .od-field, .od-cell { display: grid; gap: var(--od-gap, 2px); }
+  :where(.od-stat,.od-field,.od-cell) > :where(*) { display: block; }
+  .od-tile { display: grid; grid-template-rows: auto 1fr; }
+  :where(.od-tile) > :where(*) { display: block; }
+
+  /* media keeps its intrinsic ratio by default; never a distorted or cropped
+     cover by accident. height:auto lets the ratio win over an <img height="…">
+     attribute. Cropping to a uniform box is an explicit opt-in: set --od-ratio
+     AND add .od-media-cover together (per the core rule, only where a crop is
+     deliberate — tile thumbs, decorative fills — never on full-frame content). */
+  .od-media { display: block; width: 100%; height: auto; aspect-ratio: var(--od-ratio, auto); }
+  .od-media-cover { object-fit: cover; }
+
+  /* functional inline SVG icons opt into bounded geometry; content SVGs keep their own */
+  .od-icon { display: inline-block; inline-size: var(--od-icon-size, 1em); block-size: var(--od-icon-size, 1em); flex: none; }
+
+  /* data text only — authored copy is rewritten to its budget instead */
+  .od-truncate { display: block; max-width: 100%; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+  .od-clamp-2, .od-clamp-3 { display: -webkit-box; -webkit-box-orient: vertical; overflow: hidden; overflow-wrap: anywhere; }
+  .od-clamp-2 { -webkit-line-clamp: 2; }
+  .od-clamp-3 { -webkit-line-clamp: 3; }
+  .od-lines-2 { min-height: calc(2 * 1.4em); }   /* block-level reservation for a shared baseline */
+  .od-nowrap  { white-space: nowrap; }           /* 数字+单位 · 价格+起 · 日期+星期 */
+  .od-keep    { word-break: keep-all; overflow-wrap: anywhere; } /* CJK labels break at spaces / <wbr> first */
+
+  /* screen skeleton (optional): bars take their own space, the middle scrolls — no padding guessed for chrome */
+  .od-screen { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; height: 100%; }
+  .od-scroll { overflow-y: auto; overscroll-behavior: contain; min-height: 0; }
+
+  /* horizontal rail: the next item peeks at the edge; trailing room survives overflow */
+  .od-rail { display: flex; gap: var(--od-gap, 8px); overflow-x: auto; scroll-snap-type: x proximity; scrollbar-width: none;
+             padding-inline: var(--od-rail-pad, 16px); scroll-padding-inline: var(--od-rail-pad, 16px); }
+  .od-rail::-webkit-scrollbar { display: none; }
+  :where(.od-rail) > :where(*) { flex: none; scroll-snap-align: start; }
+  :where(.od-rail) > :where(:last-child) { margin-inline-end: var(--od-rail-pad, 16px); }
+
+  .od-spacer { flex: none; visibility: hidden; pointer-events: none; }
+  .od-touch  { min-width: 44px; min-height: 44px; }
+}
+:root [hidden]:where(:not([hidden="until-found" i])) { display: none; }
+/* /OD-LAYOUT-PRIMITIVES v1 */
+
+@layer tokens, base, layout, comp, console, sections, fx, fxpro, fx3d, fxlux, fxpop, utils;
+
+/* ══════════════════════════════════════════════════════════════════════
+   CAMADA 1 — TOKENS. Mexa aqui para mudar a cara da página inteira. */
+@layer tokens{
+:root{
+  /* superfícies */
+  --bg:#03050b; --bg-2:#060a14; --surface:#0a0f1d; --surface-2:#0f1628; --surface-3:#141d33;
+  --paper:#ffffff; --mist:#f4f6fa;
+  /* texto */
+  --tx:#f3f6fb; --tx-2:#aab4c5; --tx-3:#8692a6;
+  /* traços */
+  --line:#ffffff10; --line-2:#ffffff1c; --line-3:#ffffff2e;
+  /* acento */
+  --blue:#3b74e8; --blue-hi:#8fb3f5; --cobalt:#1b3f87; --ice:#c3d0e3; --violet:#7a6be0; --cyan:#2aa3c4;
+  --accent:#8fb3f5;
+  --ok:#3fcf8e; --warn:#f5b546; --danger:#f0616d;
+  /* gradientes de identidade */
+  --title:linear-gradient(180deg,#ffffff 12%,#dce5f2 58%,#9aabc5 100%);
+  --edge:linear-gradient(180deg,#ffffff2b,#ffffff0d 38%,#ffffff05);
+  --shine:#ffffffcc; --shine-h1:#ffffff;
+  /* tipografia */
+  --display:"Sora",system-ui,sans-serif;
+  --sans:"Geist",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  --t-xs:.8125rem; --t-s:.875rem; --t-m:1rem; --t-b:1.0625rem;
+  --t-lead:clamp(1.0625rem,.98rem + .4vw,1.25rem);
+  --t-h3:clamp(1.125rem,1.04rem + .4vw,1.375rem);
+  --t-h2:clamp(1.6rem,1.1rem + 2.7vw,3.1rem);
+  --t-h1:clamp(2.1rem,1.1rem + 4.4vw,4.5rem);
+  --t-display:clamp(2.6rem,1.6rem + 4.6vw,5rem);
+  /* espaço — múltiplos de 4 */
+  --s1:4px; --s2:8px; --s3:12px; --s4:16px; --s5:20px; --s6:24px; --s8:32px;
+  --s10:40px; --s12:48px; --s14:56px; --s18:72px; --s24:96px;
+  /* raios */
+  --r-xs:6px; --r-s:10px; --r:14px; --r-l:20px; --r-xl:28px; --r-pill:999px;
+  /* elevação */
+  --sh-1:0 1px 2px #0006;
+  --sh-2:0 10px 30px -14px #000a;
+  --sh-3:0 30px 70px -30px #000c;
+  --sh-4:0 60px 120px -50px #000, 0 0 0 1px var(--line);
+  /* medidas */
+  --w:1200px; --measure:66ch;
+  /* origem e força da luz da seção — é isso que faz a luz andar pela página */
+  --lx:50%; --ly:-38%; --lum:1;
+  /* curvas e tempos */
+  --expo:cubic-bezier(.16,1,.3,1); --ease:cubic-bezier(.4,0,.2,1);
+  --t-fast:160ms; --t-mid:260ms; --t-slow:400ms;
+  --hdr:84px;
+}
+/* propriedades registradas: animáveis e com valor inicial garantido */
+@property --a{syntax:"<angle>";inherits:false;initial-value:0deg}
+@property --gx{syntax:"<percentage>";inherits:false;initial-value:50%}
+@property --gy{syntax:"<percentage>";inherits:false;initial-value:0%}
+@property --p{syntax:"<number>";inherits:false;initial-value:0}
+}
+
+/* ══════════════════════════════════════════════════════════════════════
+   CAMADA 2 — BASE */
+@layer base{
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;background:var(--bg);overflow-x:clip;scroll-padding-top:var(--hdr)}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+body{font-family:var(--sans);color:var(--tx-2);
+  font-size:var(--t-b);line-height:1.6;letter-spacing:-.003em;
+  -webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;
+  overflow-x:clip;text-rendering:optimizeLegibility;font-synthesis-weight:none}
+/* grão fino por cima de tudo: dá peso de material ao fundo escuro */
+body::after{content:"";position:fixed;inset:0;z-index:200;pointer-events:none;opacity:.042;mix-blend-mode:overlay;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+/* campo atmosférico contínuo: uma só atmosfera atrás de todas as seções
+   escuras, para a página ser um espaço e não uma pilha de blocos */
+body::before{content:"";position:fixed;inset:-12% -6%;z-index:-3;pointer-events:none;
+  background:
+    radial-gradient(42% 30% at 16% 10%,#1b3f8759,transparent 70%),
+    radial-gradient(38% 28% at 84% 34%,#2aa3c433,transparent 72%),
+    radial-gradient(44% 34% at 46% 68%,#7668d633,transparent 74%),
+    radial-gradient(40% 30% at 78% 92%,#3b74e840,transparent 72%);
+  filter:blur(64px);will-change:transform;
+  animation:fxfield 52s ease-in-out infinite alternate}
+::selection{background:#3b74e855;color:#fff}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0}
+img,svg,video,iframe{max-width:100%;display:block}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:var(--r-xs)}
+:where(h1,h2,h3,.big) .ic{color:var(--tx);-webkit-text-fill-color:currentColor}
+:where(h1,h2,h3,.big){font-family:var(--display);font-weight:600;color:var(--tx);text-wrap:balance;
+  background:var(--title);-webkit-background-clip:text;background-clip:text;color:transparent;
+  -webkit-text-fill-color:transparent;padding-bottom:.06em;margin-bottom:-.06em}
+h1{font-size:var(--t-h1);line-height:1.02;letter-spacing:-.038em;font-weight:600}
+h2{font-size:var(--t-h2);line-height:1.06;letter-spacing:-.032em}
+h3{font-size:var(--t-h3);line-height:1.25;letter-spacing:-.018em;font-weight:600}
+.big{font-size:var(--t-display);line-height:1;letter-spacing:-.04em}
+@media(forced-colors:active){:where(h1,h2,h3,.big){-webkit-text-fill-color:currentColor;color:CanvasText;background:none}}
+p{text-wrap:pretty}
+strong{color:var(--tx);font-weight:500}
+.lead{font-size:var(--t-lead);line-height:1.58;color:var(--tx-2);max-width:var(--measure)}
+.small{font-size:var(--t-s);color:var(--tx-3);line-height:1.5}
+.small a,.privacy a{color:var(--tx-2);text-decoration:underline;text-decoration-color:var(--line-3);text-underline-offset:3px}
+.num,.kpi b,.stat b,.price{font-variant-numeric:tabular-nums;font-feature-settings:"tnum" 1}
+/* ícone de interface: a geometria mora no próprio ícone (.od-icon) */
+.ic{fill:none;stroke:currentColor;stroke-width:1.8px;stroke-linecap:round;stroke-linejoin:round}
+.ic-lg{--od-icon-size:1.25em}
+.skip{position:fixed;left:50%;top:-100px;z-index:400;translate:-50% 0;padding:12px 20px;border-radius:var(--r-s);
+  background:var(--tx);color:#06090f;font-weight:600;transition:top var(--t-mid) var(--expo)}
+.skip:focus{top:12px}
+}
+
+/* ══════════════════════════════════════════════════════════════════════
+   CAMADA 3 — LAYOUT */
+@layer layout{
+.wrap{width:100%;max-width:var(--w);margin:0 auto;padding-inline:clamp(20px,5vw,40px)}
+.sec{position:relative;padding-block:clamp(80px,9vw,128px)}
+.sec>.wrap{position:relative;z-index:1}
+.sec.tight{padding-block:clamp(44px,5vw,68px)}
+.sec.band{padding-block:clamp(28px,3.5vw,44px);overflow:clip}
+.sec.band::before{content:"";position:absolute;top:0;bottom:0;left:0;width:46%;z-index:0;pointer-events:none;
+  background:linear-gradient(90deg,transparent,#8fb3f524 48%,#cfd9ff21 52%,transparent);
+  animation:fxsweepband 12s var(--ease) infinite}
+.head{max-width:760px;margin:0 0 clamp(36px,4.5vw,56px)}
+.head.center{margin-inline:auto;text-align:center}
+.head.center .lead{margin-inline:auto}
+.head .lead{margin-top:var(--s4)}
+.split{display:grid;gap:clamp(40px,5vw,72px);align-items:center}
+@media(min-width:1000px){.split{grid-template-columns:minmax(0,1fr) minmax(0,1.08fr)}
+  .split.top{align-items:start}}
+.grid{display:grid;gap:var(--s5)}
+@media(min-width:760px){.g3{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:1040px){.g3{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(min-width:640px){.g4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:1000px){.g4{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.center{text-align:center}
+/* computador largo: mais respiro e uma coluna de leitura maior */
+@media(min-width:1440px){
+  :root{--w:1320px}
+  .sec{padding-block:clamp(112px,8vw,156px)}
+  .sec.tight{padding-block:clamp(64px,5vw,88px)}
+}
+}
+
+/* ══════════════════════════════════════════════════════════════════════
+   CAMADA 4 — COMPONENTES */
+@layer comp{
+/* ---- seção escura com aurora + grade técnica ---- */
+.glow{isolation:isolate;overflow:clip}
+.glow::before{content:"";position:absolute;z-index:-2;left:var(--lx);top:var(--ly);
+  width:min(1400px,170vw);aspect-ratio:1;
+  translate:-50% 0;pointer-events:none;border-radius:50%;opacity:var(--lum);
+  background:
+    radial-gradient(closest-side at 36% 44%,#3b74e866,transparent 72%),
+    radial-gradient(closest-side at 64% 56%,#2aa3c433,transparent 70%),
+    radial-gradient(closest-side at 54% 34%,#7668d638,transparent 68%);
+  filter:blur(46px);will-change:transform;animation:fxaurora 26s linear infinite}
+.glow::after{content:"";position:absolute;z-index:-1;inset:0;pointer-events:none;
+  background-image:linear-gradient(#ffffff0b 1px,transparent 1px),linear-gradient(90deg,#ffffff0b 1px,transparent 1px);
+  background-size:56px 56px;background-position:center -1px;
+  -webkit-mask-image:radial-gradient(70% 60% at 50% 0%,#000 15%,transparent 75%);
+  mask-image:radial-gradient(70% 60% at 50% 0%,#000 15%,transparent 75%)}
+/* luz vinda de baixo: usada no fechamento, para a página terminar subindo */
+.glow.up::before{top:auto;bottom:-46%}
+.glow.up::after{-webkit-mask-image:radial-gradient(70% 60% at 50% 100%,#000 15%,transparent 75%);
+  mask-image:radial-gradient(70% 60% at 50% 100%,#000 15%,transparent 75%)}
+/* a luz troca de lado a cada seção: de cima para baixo ela atravessa a página */
+.hero{--lx:56%;--ly:-38%}
+.sec.band{--lx:30%}
+.sec.light[aria-labelledby="t-porque"]{--lx:64%}
+#modulos{--lx:24%;--ly:-34%;--lum:.92}
+#contraste{--lx:32%}
+#como{--lx:76%;--ly:-32%;--lum:.86}
+#para-quem{--lx:70%}
+.glow.up{--lx:48%;--lum:1}
+/* costura luminosa: a divisa entre seções é um fio de luz, não um corte */
+.sec+.sec{border-top:1px solid transparent;
+  border-image:linear-gradient(90deg,#ffffff00,#8fb3f540 20%,#cfd9ff73 50%,#8fb3f540 80%,#ffffff00) 1}
+@media(max-width:700px){.glow::before{filter:blur(32px);top:calc(var(--ly) * .55)}.glow.up::before{top:auto;bottom:-24%}}
+
+/* ---- inversão para seções claras: só os tokens mudam ---- */
+.light{background:var(--paper);color:#475166;
+  --tx:#0b1120;--tx-2:#475166;--tx-3:#5c667a;
+  --line:#0b112012;--line-2:#0b11201f;--line-3:#0b11202e;
+  --surface:#ffffff;--surface-2:#f7f9fc;--surface-3:#eef2f8;
+  --accent:#2a5bc4;--shine:#ffffff;
+  --title:linear-gradient(180deg,#0b1120 40%,#2b3650 100%);
+  --edge:linear-gradient(180deg,#0b11201f,#0b112010);
+  --sh-2:0 10px 30px -18px #0b112026;--sh-3:0 26px 60px -34px #0b11202e;
+  --sh-4:0 40px 90px -50px #0b112033,0 0 0 1px var(--line)}
+.light.mist{background:var(--mist);--surface:#ffffff}
+/* a seção clara não é um corte branco: a luz cobalto entra por cima,
+   a grade técnica continua e as duas divisas dissolvem no escuro */
+.light{overflow:clip}
+.light::before{content:"";position:absolute;z-index:0;inset:0;pointer-events:none;
+  background:
+    radial-gradient(74% 46% at var(--lx) 0%,#2a5bc419,transparent 72%),
+    linear-gradient(180deg,#0b112014,transparent 15%),
+    linear-gradient(0deg,#0b112010,transparent 13%)}
+.light::after{content:"";position:absolute;z-index:0;inset:0;pointer-events:none;
+  background-image:linear-gradient(#0b11200d 1px,transparent 1px),linear-gradient(90deg,#0b11200d 1px,transparent 1px);
+  background-size:56px 56px;background-position:center -1px;
+  -webkit-mask-image:radial-gradient(76% 54% at var(--lx) 0%,#000 8%,transparent 74%);
+  mask-image:radial-gradient(76% 54% at var(--lx) 0%,#000 8%,transparent 74%)}
+.light.mist::before{background:
+    radial-gradient(74% 46% at var(--lx) 0%,#2a5bc421,transparent 72%),
+    linear-gradient(180deg,#0b11201c,transparent 17%),
+    linear-gradient(0deg,#0b112016,transparent 15%)}
+
+/* ---- rótulo com borda de luz girando ---- */
+.eyebrow{display:inline-flex;align-items:center;gap:var(--s2);min-height:34px;padding:0 14px;margin-bottom:var(--s5);
+  border-radius:var(--r-pill);border:1px solid transparent;box-shadow:0 8px 24px -12px #3b74e866;
+  font-size:var(--t-xs);font-weight:500;letter-spacing:.02em;color:var(--tx);text-transform:none;
+  background:linear-gradient(#0b1222,#0b1222) padding-box,
+    conic-gradient(from var(--a),#ffffff1a 0 58%,var(--blue-hi) 72%,#cfc8ff 80%,#ffffff1a 92%) border-box;
+  animation:fxspin 5s linear infinite}
+.eyebrow i{width:6px;height:6px;border-radius:50%;background:var(--blue-hi);box-shadow:0 0 0 3px #8fb3f533;flex:none}
+.light .eyebrow{color:#0b1120;background:linear-gradient(#fff,#fff) padding-box,
+  conic-gradient(from var(--a),#0b112019 0 58%,var(--blue) 72%,var(--violet) 80%,#0b112019 92%) border-box}
+
+/* ---- botões ---- */
+.btn{position:relative;isolation:isolate;display:inline-flex;align-items:center;justify-content:center;gap:var(--s2);
+  min-height:48px;padding:0 22px;border-radius:var(--r-s);cursor:pointer;
+  font-family:var(--sans);font-size:var(--t-m);font-weight:500;letter-spacing:-.005em;white-space:nowrap;
+  transition:transform var(--t-fast) var(--ease),background-color var(--t-fast),color var(--t-fast),box-shadow var(--t-fast),border-color var(--t-fast)}
+.btn:active{transform:translateY(1px)}
+.btn .ic{--od-icon-size:1.05em}
+.btn .ic-go{transition:translate var(--t-mid) var(--expo)}
+.btn:hover .ic-go{translate:3px 0}
+.btn-primary{background:linear-gradient(180deg,#f7fafd,#cdd8e8);color:#06090f;
+  box-shadow:0 1px 0 #ffffffb3 inset,0 12px 30px -14px #8fb3f573}
+.btn-primary:hover{background:linear-gradient(180deg,#ffffff,#dde6f3);box-shadow:0 1px 0 #fff inset,0 16px 36px -14px #8fb3f58c}
+.light .btn-primary,.btn-primary.on-light,.form-card .btn-primary{background:linear-gradient(180deg,#1b2436,#0b1120);color:#f6f9fd;
+  box-shadow:0 1px 0 #ffffff26 inset,0 14px 30px -16px #0b112080}
+.light .btn-primary:hover,.btn-primary.on-light:hover,.form-card .btn-primary:hover{background:linear-gradient(180deg,#27324a,#121a2b)}
+.btn-ghost{background:#ffffff08;color:var(--tx);border:1px solid var(--line-2);backdrop-filter:blur(8px)}
+.btn-ghost:hover{background:#ffffff12;border-color:var(--line-3)}
+.light .btn-ghost{background:#0b11200a;color:#0b1120;border-color:var(--line-2)}
+.light .btn-ghost:hover{background:#0b112014}
+.btn-sm{min-height:40px;padding:0 16px;font-size:var(--t-s);border-radius:var(--r-xs)}
+.btn-m{min-height:54px;padding:0 26px;font-size:1.0625rem}
+.btn[disabled]{opacity:.5;cursor:not-allowed;transform:none!important}
+.btn[aria-busy="true"]{color:transparent}
+.btn[aria-busy="true"]::before{content:"";position:absolute;inset:0;margin:auto;width:18px;height:18px;border-radius:50%;
+  border:2px solid currentColor;border-top-color:transparent;color:#06090f;animation:spin .7s linear infinite}
+.cta-row{display:flex;flex-wrap:wrap;gap:var(--s3);margin-top:var(--s8)}
+.center .cta-row{justify-content:center}
+@media(max-width:639px){.cta-row .btn{width:100%}}
+
+/* ---- linha de prova ---- */
+.proof-line{display:flex;flex-wrap:wrap;gap:var(--s3) var(--s6);margin-top:var(--s8);
+  font-size:var(--t-s);color:var(--tx-3)}
+.proof-line>span{display:inline-flex;align-items:center;gap:var(--s2)}
+.proof-line .ic{color:var(--ok)}
+
+/* ---- cabeçalho fixo ---- */
+.top{position:sticky;top:0;z-index:100;background:#03050bd9;backdrop-filter:blur(14px) saturate(140%);
+  border-bottom:1px solid transparent;transition:border-color var(--t-mid),background-color var(--t-mid)}
+.top.scrolled{border-bottom-color:var(--line);background:#03050bf2}
+.top-in{display:flex;align-items:center;gap:var(--s5);min-height:var(--hdr);transition:min-height var(--t-slow) var(--expo)}
+.top.scrolled .top-in{min-height:62px}
+.top .logo{transition:transform var(--t-slow) var(--expo);transform-origin:left center}
+.top.scrolled .logo{transform:scale(.92)}
+.top-in>a:first-child{flex:none;display:block}
+.nav{display:flex;align-items:center;gap:var(--s1);margin-left:auto}
+.nav a{position:relative;padding:10px 14px;border-radius:var(--r-xs);font-size:var(--t-s);color:var(--tx-2);
+  transition:color var(--t-fast),background-color var(--t-fast)}
+.nav a:hover{color:var(--tx);background:#ffffff0a}
+.nav a[aria-current="true"]{color:var(--tx)}
+.nav a[aria-current="true"]::after{content:"";position:absolute;left:14px;right:14px;bottom:4px;height:1.5px;border-radius:2px;
+  background:linear-gradient(90deg,var(--blue),var(--blue-hi))}
+.top-cta{margin-left:var(--s3)}
+.nav-t{display:none;margin-left:auto;width:44px;height:44px;align-items:center;justify-content:center;
+  border-radius:var(--r-xs);border:1px solid var(--line-2);color:var(--tx);cursor:pointer}
+.nav-t .ic{--od-icon-size:1.25em}
+@media(max-width:940px){
+  .nav-t{display:inline-flex}
+  .nav{position:absolute;left:0;right:0;top:100%;margin:0;flex-direction:column;align-items:stretch;gap:0;
+    padding:var(--s3);background:#060a14f7;border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+    backdrop-filter:blur(14px);visibility:hidden;opacity:0;translate:0 -8px;
+    transition:opacity var(--t-mid) var(--ease),translate var(--t-mid) var(--expo),visibility var(--t-mid)}
+  .nav.open{visibility:visible;opacity:1;translate:0 0}
+  .nav a{padding:14px;font-size:var(--t-m);min-height:48px;display:flex;align-items:center}
+  .nav a[aria-current="true"]::after{left:14px;right:auto;width:14px;bottom:10px}
+  .top-cta{display:none}
+}
+
+/* ---- cards ---- */
+.card{position:relative;isolation:isolate;overflow:hidden;padding:var(--s6);border-radius:var(--r-l);
+  background:linear-gradient(180deg,var(--surface),var(--bg-2));border:1px solid var(--line);
+  box-shadow:var(--sh-2);transition:transform var(--t-mid) var(--expo),border-color var(--t-mid),box-shadow var(--t-mid)}
+.card::before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;
+  background:var(--edge);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);
+  -webkit-mask-composite:xor;mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);padding:1px}
+.card:hover{border-color:var(--line-2);box-shadow:var(--sh-3)}
+a.card:hover,.card.lift:hover{transform:translateY(-3px)}
+.light .card{background:var(--surface);border-color:var(--line-2)}
+.card h3{margin-bottom:var(--s3)}
+.card>p{font-size:var(--t-m);line-height:1.6}
+.ico{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;margin-bottom:var(--s5);
+  border-radius:var(--r-s);background:linear-gradient(180deg,#ffffff14,#ffffff05);border:1px solid var(--line-2);color:var(--blue-hi)}
+.ico .ic{--od-icon-size:1.15em}
+.light .ico{background:linear-gradient(180deg,#2a5bc414,#2a5bc405);border-color:#2a5bc42e;color:var(--accent)}
+.more{display:inline-flex;align-items:center;gap:6px;margin-top:var(--s5);font-size:var(--t-s);font-weight:500;color:var(--accent)}
+.more .ic{--od-icon-size:.95em;transition:translate var(--t-mid) var(--expo)}
+.card:hover .more .ic,.tile:hover .more .ic,.more:hover .ic{translate:3px 0}
+
+/* ---- faixa de métricas ---- */
+.stats{--od-cols:2;--od-gap:var(--s6)}
+@media(min-width:900px){.stats{--od-cols:4}}
+.stat{--od-gap:4px;position:relative;padding-left:var(--s4);border-left:1px solid var(--line-2)}
+.stat b{font-family:var(--display);font-size:clamp(1.6rem,1.2rem + 1.4vw,2.25rem);font-weight:600;line-height:1.05;
+  letter-spacing:-.03em;color:var(--tx);background:var(--title);-webkit-background-clip:text;background-clip:text;
+  color:transparent;-webkit-text-fill-color:transparent}
+.stat span{font-size:var(--t-s);color:var(--tx-3);line-height:1.4}
+@media(forced-colors:active){.stat b{-webkit-text-fill-color:currentColor;color:CanvasText}}
+
+/* ---- tira de integrações ---- */
+.strip{display:flex;flex-wrap:wrap;align-items:center;gap:var(--s3) var(--s5);padding:var(--s4) var(--s5);
+  border-radius:var(--r-l);background:#ffffff05;border:1px solid var(--line)}
+.strip>span{font-size:var(--t-xs);color:var(--tx-3);letter-spacing:.04em;text-transform:uppercase}
+.strip b{display:inline-flex;align-items:center;gap:var(--s2);font-size:var(--t-s);font-weight:500;color:var(--tx-2)}
+.strip b .ic{--od-icon-size:1.05em;color:var(--tx-3)}
+@media(min-width:1100px){.strip{gap:var(--s3) var(--s8);padding-inline:var(--s6)}.strip>span{margin-right:auto}}
+
+/* ---- bento de módulos ---- */
+.bento{display:grid;gap:var(--s5)}
+@media(min-width:900px){.bento{grid-template-columns:repeat(6,minmax(0,1fr))}
+  .w4{grid-column:span 4}.w2{grid-column:span 2}.w6{grid-column:1/-1}}
+.tile{position:relative;isolation:isolate;overflow:hidden;display:flex;flex-direction:column;
+  padding:var(--s6);border-radius:var(--r-xl);background:linear-gradient(180deg,var(--surface),var(--bg-2));
+  border:1px solid var(--line);box-shadow:var(--sh-3);
+  transition:border-color var(--t-mid),box-shadow var(--t-mid),transform var(--t-mid) var(--expo)}
+.tile:hover{border-color:var(--line-2);box-shadow:var(--sh-4)}
+.tile h3{margin-bottom:var(--s2)}
+.tile>p{font-size:var(--t-m);max-width:52ch}
+.tile .ico{margin-bottom:var(--s4)}
+.chips{display:flex;flex-wrap:wrap;gap:var(--s2);margin-top:var(--s5)}
+.chip-s{display:inline-flex;align-items:center;gap:6px;padding:5px 11px;border-radius:var(--r-pill);
+  font-size:var(--t-xs);color:var(--tx-2);background:#ffffff0a;border:1px solid var(--line-2)}
+.chip-s.on{color:#d8e6ff;background:#3b74e81f;border-color:#3b74e84d}
+.chip-s.soon{color:var(--warn);background:#f5b5461a;border-color:#f5b54640}
+.tile .more{margin-top:auto;padding-top:var(--s5)}
+.art{margin-top:var(--s6);padding:12px;border-radius:var(--r);overflow:hidden;
+  border:1px solid var(--line);background:#05080f99}
+.art-split{display:grid;gap:var(--s3);min-width:0}
+@media(min-width:760px){.art-split{grid-template-columns:minmax(0,1.35fr) minmax(0,1fr)}}
+}
+
+/* ══════════════════════════════════════════════════════════════════════
+   CAMADA 5 — CONSOLE DO PRODUTO (o herói da página)
+   Interface desenhada em código. Três abas, cada uma com um fluxo que funciona.
+   🖼️ MÍDIA: troque por print real do CRM quando tiver. */
+@layer console{
+.console{position:relative;isolation:isolate;border-radius:var(--r-xl);overflow:hidden;
+  background:linear-gradient(180deg,#0b1222,#05080f 60%,#03050b);
+  border:1px solid var(--line-2);box-shadow:var(--sh-4),0 0 100px -40px #3b74e866;
+  container-type:inline-size}
+.console::before{content:"";position:absolute;inset:0;z-index:3;pointer-events:none;border-radius:inherit;
+  background:var(--edge);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);
+  -webkit-mask-composite:xor;mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);padding:1px}
+/* barra de janela */
+.c-chrome{display:flex;align-items:center;gap:var(--s3);padding:10px 14px;border-bottom:1px solid var(--line);
+  background:#ffffff06}
+.c-dots{display:flex;gap:6px;flex:none}
+.c-dots i{width:9px;height:9px;border-radius:50%;background:#ffffff1f}
+.c-url{flex:1 1 auto;min-width:0;display:inline-flex;align-items:center;justify-content:center;gap:6px;
+  padding:5px 12px;border-radius:var(--r-pill);background:#ffffff08;border:1px solid var(--line);
+  font-size:var(--t-xs);color:var(--tx-3)}
+.c-url .ic{--od-icon-size:.9em;color:var(--ok)}
+.c-url span{overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.c-live{flex:none;display:inline-flex;align-items:center;gap:6px;padding:4px 10px;border-radius:var(--r-pill);
+  font-size:11px;letter-spacing:.03em;color:#9fe8c6;background:#3fcf8e1a;border:1px solid #3fcf8e38}
+.c-live i{width:5px;height:5px;border-radius:50%;background:var(--ok);animation:pulse 2.2s ease-in-out infinite}
+/* abas */
+.c-tabs{display:flex;gap:4px;padding:10px 12px 0;border-bottom:1px solid var(--line);overflow-x:auto;scrollbar-width:none}
+.c-tabs::-webkit-scrollbar{display:none}
+.c-tab{position:relative;flex:none;display:inline-flex;align-items:center;gap:7px;min-height:40px;padding:0 14px 10px;
+  font-size:var(--t-s);font-weight:500;color:var(--tx-3);cursor:pointer;transition:color var(--t-fast)}
+.c-tab .ic{--od-icon-size:1em}
+.c-tab:hover{color:var(--tx-2)}
+.c-tab[aria-selected="true"]{color:var(--tx)}
+.c-tab[aria-selected="true"]::after{content:"";position:absolute;left:10px;right:10px;bottom:-1px;height:2px;border-radius:2px;
+  background:linear-gradient(90deg,var(--blue),var(--blue-hi))}
+.c-tab em{font-style:normal;font-size:10px;letter-spacing:.04em;padding:2px 6px;border-radius:var(--r-xs);
+  color:var(--warn);background:#f5b5461f}
+/* palco: altura reservada para a troca de aba não empurrar a página */
+.c-stage{position:relative;display:grid;min-height:clamp(396px,44vw,480px);padding:var(--s4)}
+@container (min-width:720px){.c-stage{padding:var(--s5)}}
+.c-pane{display:flex;flex-direction:column;gap:var(--s4);height:100%}
+/* rodapé do console: controle real + estado em texto */
+.c-foot{display:flex;flex-wrap:wrap;align-items:center;gap:var(--s3);margin-top:auto;padding-top:var(--s4);
+  border-top:1px solid var(--line)}
+.c-act{display:inline-flex;align-items:center;gap:7px;min-height:38px;padding:0 14px;border-radius:var(--r-xs);
+  font-size:var(--t-s);font-weight:500;color:var(--tx);cursor:pointer;background:#ffffff0d;border:1px solid var(--line-2);
+  transition:background-color var(--t-fast),border-color var(--t-fast),opacity var(--t-fast)}
+.c-act:hover{background:#ffffff16;border-color:var(--line-3)}
+.c-act[disabled]{opacity:.4;cursor:not-allowed}
+.c-act .ic{--od-icon-size:1em;color:var(--blue-hi)}
+.c-st{font-size:var(--t-xs);color:var(--tx-3);display:inline-flex;align-items:center;gap:6px}
+.c-st .ic{--od-icon-size:.95em}
+.c-st.done{color:#9fe8c6}
+.c-st.done .ic{color:var(--ok)}
+
+/* ---- interface: miolo ---- */
+.app{display:flex;flex-direction:column;gap:var(--s3);min-height:0;flex:1 1 auto}
+.app-head{display:flex;align-items:flex-start;gap:var(--s3);flex-wrap:wrap}
+.app-head .od-stat{--od-gap:2px}
+.app-head b{font-family:var(--display);font-size:1rem;font-weight:600;color:var(--tx);letter-spacing:-.01em}
+.app-head span{font-size:var(--t-xs);color:var(--tx-3)}
+.app-act{display:flex;align-items:center;gap:var(--s2);margin-left:auto}
+.sch{display:none;align-items:center;gap:6px;padding:6px 10px;border-radius:var(--r-xs);
+  background:#ffffff08;border:1px solid var(--line);font-size:var(--t-xs);color:var(--tx-3)}
+.sch .ic{--od-icon-size:.95em}
+.nb{display:inline-flex;align-items:center;gap:6px;padding:6px 11px;border-radius:var(--r-xs);
+  background:linear-gradient(180deg,#eaf0f9,#c6d3e6);color:#06090f;font-size:var(--t-xs);font-weight:500}
+.nb .ic{--od-icon-size:.9em}
+@container (min-width:620px){.sch{display:inline-flex}}
+
+/* ---- KPIs ---- */
+.kpis{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s2)}
+@container (min-width:560px){.kpis{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.kpi{--od-gap:3px;padding:10px 12px;border-radius:var(--r-s);background:#ffffff06;border:1px solid var(--line)}
+.kpi span{font-size:11px;color:var(--tx-3);line-height:1.3}
+.kpi b{font-family:var(--display);font-size:1.25rem;font-weight:600;color:var(--tx);line-height:1.1;letter-spacing:-.02em}
+.kpi i{display:inline-flex;align-items:center;gap:4px;font-style:normal;font-size:10px;color:var(--ok)}
+.kpi i .ic{--od-icon-size:.9em}
+
+/* ---- kanban ---- */
+.app-grid{display:grid;gap:var(--s3);min-height:0}
+@container (min-width:860px){.app-grid{grid-template-columns:minmax(0,1.55fr) minmax(0,1fr)}}
+/* celular: as colunas viram um trilho que rola dentro do console — a página
+   nunca rola de lado. A partir de 560px de console, voltam a ser grade. */
+.kb{display:flex;gap:var(--s2);min-width:0;overflow-x:auto;overscroll-behavior-x:contain;
+  scroll-snap-type:x proximity;scrollbar-width:none;padding-bottom:2px}
+.kb::-webkit-scrollbar{display:none}
+.kb>.kb-col{flex:0 0 74%;scroll-snap-align:start}
+@container (min-width:560px){
+  .kb{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));overflow:visible;padding-bottom:0}
+  .kb>.kb-col{flex:none}
+}
+/* quadro ilustrativo dos módulos: 2 colunas no celular, 4 no computador */
+.kb-4{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));overflow:visible;padding-bottom:0}
+.kb-4>.kb-col{flex:none}
+@media(min-width:680px){.kb-4{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.kb-col{display:flex;flex-direction:column;gap:6px;padding:9px;border-radius:var(--r-s);
+  background:#ffffff05;border:1px solid var(--line);min-width:0}
+.kb-col>p{display:flex;align-items:center;justify-content:space-between;gap:6px;
+  font-size:10px;letter-spacing:.06em;text-transform:uppercase;color:var(--tx-3)}
+.kb-col>p em{font-style:normal;font-size:10px;padding:1px 6px;border-radius:var(--r-pill);
+  color:var(--tx-2);background:#ffffff0f}
+.kb-list{display:flex;flex-direction:column;gap:6px;min-height:0}
+.lc{--od-gap:5px;padding:9px;border-radius:var(--r-xs);background:linear-gradient(180deg,#121b2e,#0b1120);
+  border:1px solid var(--line-2);box-shadow:var(--sh-1)}
+.lc b{font-size:var(--t-xs);font-weight:500;color:var(--tx)}
+.lc .od-row{--od-gap:6px;justify-content:space-between}
+.lc .num{font-size:11px;color:var(--tx-2)}
+.lc .meta{font-size:10px;color:var(--tx-3)}
+.lc.hl{border-color:#8fb3f55c;box-shadow:0 0 0 1px #8fb3f52e,0 10px 24px -14px #3b74e8a6}
+.sc{font-size:10px;font-weight:600;padding:1px 6px;border-radius:var(--r-pill);color:var(--tx-2);background:#ffffff0f}
+.sc.h{color:#9fe8c6;background:#3fcf8e1f}
+.av{display:inline-flex;align-items:center;justify-content:center;width:18px;height:18px;border-radius:50%;
+  font-size:9px;font-weight:600;color:#06090f;background:linear-gradient(180deg,#dbe5f3,#aebdd4)}
+.kb-empty{padding:10px 9px;border-radius:var(--r-xs);border:1px dashed var(--line-2);
+  font-size:11px;color:var(--tx-3);text-align:center}
+
+/* ---- painel com gráfico ---- */
+.panel{display:flex;flex-direction:column;gap:var(--s3);padding:var(--s3);border-radius:var(--r-s);
+  background:#ffffff05;border:1px solid var(--line);min-width:0}
+.panel>p{display:flex;align-items:center;justify-content:space-between;gap:6px;font-size:11px;color:var(--tx-3)}
+.panel>p em{font-style:normal;font-size:11px;color:var(--ok)}
+.chart{width:100%;height:84px;overflow:visible}
+.chart .ln{fill:none;stroke:var(--blue-hi);stroke-width:2;stroke-linecap:round;stroke-linejoin:round;
+  stroke-dasharray:100;stroke-dashoffset:100;transition:stroke-dashoffset 1.5s var(--expo)}
+.chart.in .ln{stroke-dashoffset:0}
+.chart .ar{fill:url(#cg);opacity:0;transition:opacity .8s var(--ease) .5s}
+.chart.in .ar{opacity:1}
+.chart .gl{stroke:#ffffff0f;stroke-width:1}
+.rows{display:flex;flex-direction:column;gap:5px}
+.rows div{display:flex;align-items:center;gap:var(--s2);padding:7px 9px;border-radius:var(--r-xs);
+  background:#ffffff06;border:1px solid var(--line)}
+.rows div span{flex:1 1 auto;min-width:0;display:flex;align-items:center;gap:6px;font-size:11px;color:var(--tx-2)}
+.rows div b{flex:none;font-size:11px;color:var(--tx);white-space:nowrap}
+.st{width:6px;height:6px;border-radius:50%;background:var(--c,var(--blue));flex:none}
+
+/* ---- régua de cobrança (aba 2) ---- */
+.tl{position:relative;display:flex;flex-direction:column;gap:var(--s2);padding-left:var(--s6)}
+.tl::before{content:"";position:absolute;left:9px;top:12px;bottom:12px;width:1.5px;background:var(--line-2)}
+.tl::after{content:"";position:absolute;left:9px;top:12px;width:1.5px;height:calc((100% - 24px) * var(--p,0));
+  background:linear-gradient(180deg,var(--blue),var(--ok));transition:height .55s var(--expo)}
+.tl-row{position:relative;display:flex;align-items:center;gap:var(--s3);padding:11px 13px;border-radius:var(--r-s);
+  background:#ffffff05;border:1px solid var(--line);opacity:.42;
+  transition:opacity var(--t-mid) var(--ease),border-color var(--t-mid),background-color var(--t-mid)}
+.tl-row::before{content:"";position:absolute;left:-19px;top:50%;width:9px;height:9px;border-radius:50%;
+  translate:0 -50%;background:#0b1120;border:1.5px solid var(--line-3);
+  transition:border-color var(--t-mid),background-color var(--t-mid)}
+.tl-row.on{opacity:1;border-color:var(--line-2);background:#ffffff09}
+.tl-row.on::before{background:var(--c,var(--blue));border-color:var(--c,var(--blue))}
+.tl-row .od-field{--od-gap:1px;flex:1 1 auto;min-width:0}
+.tl-row em{font-style:normal;font-size:10px;letter-spacing:.06em;color:var(--tx-3)}
+.tl-row strong{font-size:var(--t-xs);font-weight:500;color:var(--tx)}
+.tl-row b{flex:none;font-size:var(--t-xs);color:var(--tx);white-space:nowrap}
+.tl-row .tag{flex:none;font-size:10px;padding:2px 7px;border-radius:var(--r-pill);color:#9fe8c6;background:#3fcf8e1f}
+
+/* ---- base de processos / IA (aba 3) ---- */
+.kn{display:flex;flex-direction:column;gap:var(--s3);min-height:0}
+.ask{display:flex;align-items:center;gap:var(--s2);padding:11px 13px;border-radius:var(--r-s);
+  background:#ffffff08;border:1px solid var(--line-2);font-size:var(--t-xs);color:var(--tx)}
+.ask .ic{--od-icon-size:1em;color:var(--blue-hi);flex:none}
+.ans{display:flex;flex-direction:column;gap:7px;padding:13px;border-radius:var(--r-s);
+  background:linear-gradient(180deg,#0e1730,#080d1a);border:1px solid var(--line)}
+.ans p{display:flex;align-items:flex-start;gap:var(--s2);font-size:var(--t-xs);color:var(--tx-2);line-height:1.5}
+.ans p .ic{--od-icon-size:1em;color:var(--ok);flex:none;margin-top:.15em}
+.ans .ttl{color:var(--tx);font-weight:500}
+.src{display:flex;flex-wrap:wrap;gap:6px;margin-top:5px;padding-top:9px;border-top:1px solid var(--line)}
+.src span{font-size:10px;padding:3px 8px;border-radius:var(--r-pill);color:var(--tx-3);background:#ffffff08}
+.kn-empty{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:var(--s2);
+  padding:var(--s10) var(--s4);border-radius:var(--r-s);border:1px dashed var(--line-2);text-align:center}
+.kn-empty .ic{--od-icon-size:1.6em;color:var(--tx-3)}
+.kn-empty p{font-size:var(--t-xs);color:var(--tx-3);max-width:34ch}
+.files{display:grid;gap:5px}
+@container (min-width:620px){.files{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.files span{display:flex;align-items:center;gap:7px;padding:8px 10px;border-radius:var(--r-xs);
+  background:#ffffff05;border:1px solid var(--line);font-size:11px;color:var(--tx-2)}
+.files span .ic{--od-icon-size:.95em;color:var(--tx-3)}
+}
+
+/* ══════════════════════════════════════════════════════════════════════
+   CAMADA 6 — SEÇÕES */
+@layer sections{
+/* ---- tabela de contraste ---- */
+.vs{overflow:hidden;border-radius:var(--r-l);border:1px solid var(--line-2);background:var(--surface);box-shadow:var(--sh-2)}
+.vs table{width:100%;border-collapse:collapse;text-align:left}
+.vs th,.vs td{padding:var(--s4) var(--s5);vertical-align:top;font-size:var(--t-m);border-bottom:1px solid var(--line)}
+.vs thead th{font-family:var(--display);font-size:var(--t-s);font-weight:600;letter-spacing:-.01em;color:var(--tx);
+  background:var(--surface-3);border-bottom:1px solid var(--line-2);white-space:nowrap}
+.vs tbody tr:last-child th,.vs tbody tr:last-child td{border-bottom:0}
+.vs tbody th{font-weight:500;color:var(--tx);width:30%}
+.vs .bad{color:var(--tx-3)}
+.vs .good{color:var(--tx);background:#2a5bc408}
+.vs .good b,.vs .bad span{display:inline-flex;align-items:flex-start;gap:var(--s2);font-weight:500}
+.vs .bad span{font-weight:400}
+.vs .good .ic{--od-icon-size:1.05em;color:#1a9e68;flex:none;margin-top:.22em}
+.vs .bad .ic{--od-icon-size:1.05em;color:var(--tx-3);flex:none;margin-top:.22em}
+@media(max-width:720px){
+  .vs table,.vs tbody,.vs tr,.vs th,.vs td{display:block;width:auto}
+  .vs thead{display:none}
+  .vs tbody tr{padding:var(--s4) var(--s5);border-bottom:1px solid var(--line)}
+  .vs tbody tr:last-child{border-bottom:0}
+  .vs tbody th{padding:0 0 var(--s3);border:0;font-family:var(--display);width:auto}
+  .vs tbody td{padding:var(--s2) 0 0;border:0;font-size:var(--t-s)}
+  .vs tbody td::before{content:attr(data-l);display:block;margin-bottom:3px;
+    font-size:10px;letter-spacing:.06em;text-transform:uppercase;color:var(--tx-3)}
+  .vs .good{background:none}
+}
+
+/* ---- passos: numero ocupando o lugar do ícone no card ---- */
+ol.grid,ul.grid{list-style:none}
+.ico.n{font-family:var(--display);font-size:1.0625rem;font-weight:600;
+  color:var(--tx);letter-spacing:-.01em;font-variant-numeric:tabular-nums}
+.light .ico.n{color:#0b1120}
+.cta-row.mid{justify-content:center}
+
+/* ---- para quem ---- */
+.compare{display:grid;gap:var(--s5)}
+@media(min-width:800px){.compare{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.compare>div{padding:var(--s6);border-radius:var(--r-l);border:1px solid var(--line-2);background:var(--surface)}
+.compare .no{background:var(--surface-2)}
+.compare .yes{border-color:#2a5bc43d;box-shadow:0 0 0 1px #2a5bc414,var(--sh-2)}
+.compare h3{display:flex;align-items:center;gap:var(--s2);margin-bottom:var(--s4)}
+.compare .no h3 .ic{color:var(--tx-3)}
+.compare .yes h3 .ic{color:#1a9e68}
+.compare ul{list-style:none;display:flex;flex-direction:column;gap:var(--s3)}
+.compare li{display:flex;align-items:flex-start;gap:var(--s3);font-size:var(--t-m);line-height:1.55}
+.compare li .ic{--od-icon-size:1.1em;flex:none;margin-top:.2em}
+.compare .no li .ic{color:var(--tx-3)}
+.compare .yes li .ic{color:#1a9e68}
+
+/* ---- garantias ---- */
+.guarantees{display:grid;gap:var(--s3);margin-bottom:clamp(40px,5vw,60px)}
+@media(min-width:720px){.guarantees{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:1040px){.guarantees{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.gt{--od-gap:6px;padding:var(--s4);border-radius:var(--r);background:#ffffff06;border:1px solid var(--line)}
+.gt .ic{--od-icon-size:1.15em;color:var(--blue-hi)}
+.gt b{font-size:var(--t-s);font-weight:500;color:var(--tx)}
+.gt span{font-size:var(--t-xs);color:var(--tx-3);line-height:1.5}
+
+/* ---- perguntas ---- */
+.faq{display:flex;flex-direction:column;border-radius:var(--r-l);overflow:hidden;
+  border:1px solid var(--line);background:#ffffff05}
+.faq details{border-bottom:1px solid var(--line)}
+.faq details:last-child{border-bottom:0}
+.faq summary{display:flex;align-items:center;justify-content:space-between;gap:var(--s4);
+  padding:var(--s4) var(--s5);min-height:60px;cursor:pointer;list-style:none;
+  font-family:var(--display);font-size:var(--t-s);font-weight:500;letter-spacing:-.01em;color:var(--tx);
+  transition:background-color var(--t-fast)}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::marker{content:""}
+.faq summary:hover{background:#ffffff06}
+.faq summary .ic{--od-icon-size:1.1em;flex:none;color:var(--tx-3);
+  transition:rotate var(--t-mid) var(--expo),color var(--t-fast)}
+.faq details[open] summary .ic{rotate:135deg;color:var(--blue-hi)}
+.faq details>p{padding:0 var(--s5) var(--s5);font-size:var(--t-s);line-height:1.6;max-width:62ch}
+
+/* ---- formulário ---- */
+.form-card{position:relative;isolation:isolate;overflow:hidden;border-radius:var(--r-xl);background:var(--paper);
+  color:#475166;box-shadow:var(--sh-4),0 0 80px -40px #3b74e866;
+  --tx:#0b1120;--tx-2:#475166;--tx-3:#5c667a;--line:#0b112012;--line-2:#0b11201f;--line-3:#0b11202e;--accent:#2a5bc4;
+  --title:linear-gradient(180deg,#0b1120 40%,#2b3650 100%)}
+.fh{display:flex;align-items:center;justify-content:space-between;gap:var(--s3);padding:var(--s5) var(--s6) var(--s4)}
+.fh b{font-family:var(--display);font-size:1.0625rem;font-weight:600;color:#0b1120;letter-spacing:-.015em}
+.fh span{display:inline-flex;align-items:center;gap:6px;font-size:var(--t-xs);color:#5c667a;white-space:nowrap}
+.fh span .ic{--od-icon-size:.95em}
+.prog{height:3px;background:#0b112012;overflow:hidden}
+.prog i{display:block;height:100%;width:100%;transform-origin:0 50%;transform:scaleX(var(--p,.333));
+  background:linear-gradient(90deg,#1b3f87,#3b74e8 60%,#8fb3f5);transition:transform var(--t-slow) var(--expo)}
+.prog-t{display:block;padding:var(--s3) var(--s6) 0;font-size:11px;letter-spacing:.05em;text-transform:uppercase;color:#5c667a}
+.prog-t:empty{display:none}
+.fx-form{padding:var(--s4) var(--s6) var(--s6)}
+.fx-form fieldset{border:0}
+.fx-form legend{font-family:var(--display);font-size:var(--t-h3);font-weight:600;color:#0b1120;
+  letter-spacing:-.02em;line-height:1.25}
+.hint{margin:6px 0 var(--s5);font-size:var(--t-s);color:#5c667a}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.fld{display:grid;gap:6px;margin-bottom:var(--s4)}
+.fld label{font-size:var(--t-s);font-weight:500;color:#0b1120}
+.fld input{width:100%;min-height:50px;padding:0 14px;border-radius:var(--r-s);
+  background:#f7f9fc;border:1px solid #0b112021;color:#0b1120;font:inherit;font-size:var(--t-m);
+  transition:border-color var(--t-fast),box-shadow var(--t-fast),background-color var(--t-fast)}
+.fld input::placeholder{color:#8e98aa}
+.fld input:hover{border-color:#0b112033}
+.fld input:focus{outline:0;background:#fff;border-color:#3b74e8;box-shadow:0 0 0 3px #3b74e82e}
+.fld input[aria-invalid="true"]{border-color:#c8323f;background:#fff6f6}
+.opts{display:grid;gap:var(--s2)}
+.opt{display:flex;align-items:center;gap:var(--s3);min-height:52px;padding:0 16px;border-radius:var(--r-s);
+  background:#f7f9fc;border:1px solid #0b112021;cursor:pointer;font-size:var(--t-m);color:#0b1120;
+  transition:border-color var(--t-fast),background-color var(--t-fast),transform var(--t-mid) var(--expo),box-shadow var(--t-fast)}
+.opt:hover{background:#fff;border-color:#0b112038;transform:translateX(3px)}
+.opt input{appearance:none;flex:none;width:19px;height:19px;border-radius:50%;border:1.5px solid #0b112038;
+  background:#fff;transition:border-color var(--t-fast),border-width var(--t-fast)}
+.opt input:checked{border-color:#3b74e8;border-width:6px}
+.opt:has(input:checked){background:#f2f6fe;border-color:#3b74e866;box-shadow:0 0 0 1px #3b74e833}
+.opt:focus-within{border-color:#3b74e8;box-shadow:0 0 0 3px #3b74e82e}
+.err{margin-top:var(--s3);font-size:var(--t-s);font-weight:500;color:#c8323f}
+.err:empty{display:none}
+.nav-f{display:flex;align-items:center;gap:var(--s3);margin-top:var(--s5)}
+.back{min-height:44px;padding:0 14px;border-radius:var(--r-xs);font-size:var(--t-s);color:#5c667a;cursor:pointer;
+  transition:color var(--t-fast),background-color var(--t-fast)}
+.back:hover{color:#0b1120;background:#0b11200a}
+.privacy{display:flex;align-items:flex-start;gap:var(--s2);margin-top:var(--s5);font-size:var(--t-xs);
+  line-height:1.5;color:#5c667a}
+.privacy .ic{--od-icon-size:1em;flex:none;margin-top:.15em}
+.done{text-align:center;padding:var(--s6) 0 var(--s2)}
+.done .ok{display:inline-flex;align-items:center;justify-content:center;width:56px;height:56px;margin-bottom:var(--s5);
+  border-radius:50%;background:#3fcf8e26;color:#157a51}
+.done .ok .ic{--od-icon-size:1.6em;stroke-width:2.4px}
+.done h3{margin-bottom:var(--s3)}
+.done p{font-size:var(--t-m);color:#475166;max-width:42ch;margin-inline:auto}
+.done .btn{margin-top:var(--s5)}
+.cal-txt{font-size:var(--t-m)}
+.cal-ph{margin-top:var(--s4);padding:var(--s3);border-radius:var(--r-xs);background:#fff9e6;
+  border:1px solid #f5b54666;font-size:var(--t-xs);color:#7a5c12}
+
+/* ---- rodapé e barra móvel ---- */
+.mini-foot{padding:var(--s8) 0;border-top:1px solid var(--line);background:var(--bg-2)}
+.mini-foot .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:var(--s3) var(--s5)}
+.mini-foot .small{margin-right:auto}
+.mini-foot a:hover{color:var(--tx)}
+.mbar{position:fixed;left:0;right:0;bottom:0;z-index:150;display:none;
+  padding:10px 16px calc(10px + env(safe-area-inset-bottom));
+  background:#03050bf2;backdrop-filter:blur(14px);border-top:1px solid var(--line);
+  translate:0 110%;transition:translate var(--t-slow) var(--expo)}
+.mbar.show{translate:0 0}
+.mbar .btn{width:100%}
+@media(max-width:900px){.mbar{display:block}body.has-mbar .mini-foot{padding-bottom:calc(var(--s8) + 78px)}}
+
+/* ---- modo rascunho ---- */
+.draft-bar{display:none}
+.draft .draft-bar{display:block;padding:10px 16px;background:#f5b546;color:#2a1f05;
+  font-size:var(--t-xs);font-weight:500;text-align:center}
+.draft [data-draft]{outline:1px dashed #f5b546;outline-offset:3px}
+html:not(.draft) [data-draft]{display:none}
+}
+
+/* ══════════════════════════════════════════════════════════════════════
+   CAMADA 7 — EFEITOS */
+@layer fx{
+@keyframes spin{to{rotate:360deg}}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+@keyframes fxaurora{0%{transform:rotate(0) scale(1)}50%{transform:rotate(180deg) scale(1.14)}100%{transform:rotate(360deg) scale(1)}}
+@keyframes fxfield{from{transform:translate3d(-2%,-1%,0) scale(1.02)}to{transform:translate3d(2%,2%,0) scale(1.12)}}
+@keyframes fxsweepband{0%{transform:translateX(-115%)}58%,100%{transform:translateX(235%)}}
+@keyframes fxbloom{from{opacity:calc(var(--lum) * .2);scale:.86}to{opacity:var(--lum);scale:1}}
+@keyframes fxspin{to{--a:360deg}}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+/* entrada que nao toca em `transform`, para nao anular a inclinacao 3D */
+@keyframes riseZ{from{opacity:0;translate:0 16px}to{opacity:1;translate:0 0}}
+@keyframes fxread{to{transform:scaleX(1)}}
+@keyframes fxblade{0%{background-position:170% 0,150% 0,0 0}
+  26%{background-position:-70% 0,150% 0,0 0}
+  44%,100%{background-position:-70% 0,-60% 0,0 0}}
+@keyframes fxpop{from{transform:scale(.6);opacity:0}to{transform:none;opacity:1}}
+@keyframes fxdraw{to{stroke-dashoffset:0}}
+@keyframes fxshake{0%,100%{transform:none}20%{transform:translateX(-7px)}40%{transform:translateX(6px)}60%{transform:translateX(-4px)}80%{transform:translateX(2px)}}
+
+/* barra de leitura guiada pela rolagem, sem JS onde houver suporte */
+.readbar{position:fixed;left:0;top:0;width:100%;height:2px;z-index:300;pointer-events:none;
+  transform-origin:0 50%;transform:scaleX(0);
+  background:linear-gradient(90deg,var(--cobalt),var(--blue) 45%,var(--blue-hi) 75%,#cfc8ff)}
+@supports (animation-timeline:scroll()){.readbar{animation:fxread linear both;animation-timeline:scroll(root)}}
+
+/* entrada por rolagem: o filho é que se esconde, nunca a área observada */
+.reveal{--rv-y:26px;--rv-blur:10px;--rv-dur:1.05s;--rv-step:90ms}
+.js .reveal>*{opacity:0;transform:translateY(var(--rv-y));filter:blur(var(--rv-blur));
+  transition:opacity var(--rv-dur) var(--expo),transform var(--rv-dur) var(--expo),filter var(--rv-dur) var(--expo)}
+.js .reveal.on>*{opacity:1;transform:none;filter:none}
+.js .reveal[data-stagger].on>*{transition-delay:calc(var(--i,0) * var(--rv-step))}
+
+/* título palavra por palavra, com brilho metálico atravessando */
+.fx-split{background:none!important;-webkit-text-fill-color:initial;color:inherit}
+/* a palavra sobe desfocada e devagar; depois duas luzes a atravessam:
+   uma lâmina estreita de borda viva (navalhado) e um brilho largo e suave */
+.fx-split .w{display:inline-block;white-space:pre;color:transparent;-webkit-text-fill-color:transparent;
+  background:
+    linear-gradient(104deg,transparent 46.5%,var(--blade,#fff) 49.2%,var(--blade,#fff) 50.8%,transparent 53.5%) 170% 0/320% 100% no-repeat,
+    linear-gradient(100deg,transparent 36%,var(--shine) 50%,transparent 64%) 150% 0/300% 100% no-repeat,
+    var(--title);
+  -webkit-background-clip:text;background-clip:text;-webkit-box-decoration-break:clone;box-decoration-break:clone;
+  padding-bottom:.08em;margin-bottom:-.08em;opacity:0;transform:translateY(.62em);filter:blur(7px);
+  transition:opacity 1.15s var(--expo),transform 1.25s var(--expo),filter 1.15s var(--expo);
+  transition-delay:calc(var(--i) * 110ms)}
+.fx-split.in .w{opacity:1;transform:none;filter:none;
+  animation:fxblade 9.5s ease-in-out calc(2.1s + var(--i) * 190ms) infinite}
+h1.fx-split.in .w{--shine:var(--shine-h1);--blade:#fff;animation-duration:12s}
+@media(forced-colors:active){.fx-split .w{-webkit-text-fill-color:currentColor;color:CanvasText;background:none;opacity:1}}
+
+/* holofote que segue o ponteiro, só onde existe ponteiro */
+.glare{position:absolute;inset:0;border-radius:inherit;pointer-events:none;z-index:4;opacity:0;
+  transition:opacity var(--t-slow) var(--ease);mix-blend-mode:screen;
+  background:radial-gradient(380px circle at var(--gx) var(--gy),#8fb3f52e,transparent 60%)}
+.light .glare,.form-card .glare{mix-blend-mode:normal;
+  background:radial-gradient(380px circle at var(--gx) var(--gy),#3b74e817,transparent 60%)}
+@media(hover:hover){.has-glare:hover>.glare{opacity:1}}
+/* usa ::after para não anular o fio de borda que o card desenha no ::before */
+.spot::after{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;opacity:0;
+  transition:opacity var(--t-slow) var(--ease);
+  background:radial-gradient(60% 60% at 50% 0%,#3b74e824,transparent 70%)}
+@media(hover:hover){.spot:hover::after{opacity:1}}
+.tile>*:not(.fx-orb):not(.fx-edge):not(.glare){position:relative;z-index:1}
+
+/* a aurora de cada seção floresce conforme a seção entra na tela: é o que
+   liga o fim de uma seção ao começo da seguinte. Sem suporte, fica estática. */
+@supports (animation-timeline:view()){
+  @media(prefers-reduced-motion:no-preference){
+    .glow::before{
+      animation-name:fxaurora,fxbloom;
+      animation-duration:26s,auto;
+      animation-timing-function:linear,var(--expo);
+      animation-iteration-count:infinite,1;
+      animation-fill-mode:none,both;
+      animation-timeline:auto,view();
+      animation-range:normal,entry 0% cover 42%}
+  }
+}
+
+/* profundidade do console */
+.side-shot .console{animation:riseZ 1s var(--expo) .15s both}
+
+/* sublinhado que cresce */
+.mini-foot a,.privacy a{background-image:linear-gradient(currentColor,currentColor);
+  background-repeat:no-repeat;background-position:0 calc(100% - 2px);background-size:0 1px;
+  transition:background-size var(--t-slow) var(--expo),color var(--t-fast)}
+.mini-foot a:hover,.privacy a:hover{background-size:100% 1px}
+
+/* feedback do formulário */
+.shake{animation:fxshake .42s cubic-bezier(.36,.07,.19,.97)}
+.done:not([hidden]) .ok{animation:fxpop .5s var(--expo) both}
+.done:not([hidden]) .ok .ic{stroke-dasharray:26;stroke-dashoffset:26;animation:fxdraw .6s var(--expo) .25s forwards}
+.hero .eyebrow{animation:rise .9s var(--expo) both,fxspin 5s linear infinite}
+
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;
+    transition-duration:.01ms!important}
+  .glow::before,.eyebrow,.c-live i,.hero .eyebrow,
+  body::before,.sec.band::before{animation:none!important}
+  .fx-split .w{opacity:1!important;transform:none!important;filter:none!important;animation:none!important}
+  .js .reveal>*{opacity:1!important;transform:none!important;filter:none!important}
+  .readbar{display:none}
+  .opt:hover,a.card:hover,.card.lift:hover{transform:none}
+  .side-shot .console{animation:none}
+  .chart .ln{stroke-dashoffset:0}
+  .chart .ar{opacity:1}
+}
+}
+
+/* ══════════════════════════════════════════════════════════════════════
+   CAMADA 8 — UTILITÁRIOS */
+@layer utils{
+.vh{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;
+  clip-path:inset(50%);white-space:nowrap;border:0}
+.mxa{margin-inline:auto}
+.w900{max-width:900px}
+.w760{max-width:760px}
+}
+
+/* ══════════════════════════════════════════════════════════════════════
+   CAMADA 9 — EFEITOS DE ROLAGEM, BLOCOS EM DESTAQUE E VIDRO
+   Entra depois de `fx` e antes de `utils`: ajusta o que já existe sem
+   reescrever as camadas anteriores. Tudo aqui anima transform/opacity
+   ou pintura em faixas de 1px, e desliga em movimento reduzido. */
+@layer fxpro{
+
+/* ─── 1 · pesos da entrada por rolagem, por tipo de bloco ─────────── */
+.head.reveal,.vs.reveal,.form-card.reveal,.side-shot.reveal{--rv-y:38px;--rv-blur:14px;--rv-dur:1.25s;--rv-step:110ms}
+.strip.reveal,.proof-line.reveal,.chips.reveal,.cta-row.reveal{--rv-y:16px;--rv-blur:6px;--rv-dur:.85s;--rv-step:60ms}
+.faq.reveal,.guarantees.reveal,.stats.reveal{--rv-step:120ms}
+
+/* ─── 2 · blocos de benefício e prova: sombra com brilho ──────────── */
+.fx-block{position:relative;overflow:hidden;
+  box-shadow:var(--sh-2),0 22px 56px -36px #3b74e84d;
+  transition:box-shadow var(--t-mid) var(--ease),border-color var(--t-mid),transform var(--t-mid) var(--expo)}
+.tile.fx-block{box-shadow:var(--sh-3),0 30px 74px -40px #3b74e866}
+.light .fx-block{box-shadow:var(--sh-2),0 20px 50px -34px #2a5bc440}
+.form-card.fx-block{box-shadow:var(--sh-4),0 0 90px -38px #3b74e880}
+@media(hover:hover){
+  .fx-block:hover{box-shadow:var(--sh-3),0 30px 70px -30px #3b74e880;border-color:var(--line-2)}
+  .tile.fx-block:hover{box-shadow:var(--sh-4),0 38px 90px -34px #3b74e899}
+  .light .fx-block:hover{box-shadow:var(--sh-3),0 26px 60px -30px #2a5bc466}
+}
+
+/* ─── 3 · linha degradê com brilho percorrendo a borda do bloco ───── */
+.fx-edge{--edge-c:#8fb3f5;--edge-hi:#ffffff;--edge-glow:#8fb3f566;
+  position:absolute;left:0;right:0;top:0;height:1px;z-index:3;pointer-events:none;
+  background:linear-gradient(90deg,transparent 0,var(--edge-c) 34%,var(--edge-hi) 50%,var(--edge-c) 66%,transparent 100%) 150% 0/240% 100% no-repeat;
+  box-shadow:0 0 12px -1px var(--edge-glow);
+  animation:fxedge 7.5s var(--ease) infinite;
+  animation-delay:calc(var(--e,0) * -850ms)}
+.light .fx-edge{--edge-c:#2a5bc4;--edge-hi:#6f96e8;--edge-glow:#2a5bc44d}
+.form-card>.fx-edge{--edge-c:#2a5bc4;--edge-hi:#7fa6f0;--edge-glow:#2a5bc459}
+.stat>.fx-edge{top:auto;bottom:0}
+@keyframes fxedge{0%{background-position:150% 0}55%,100%{background-position:-70% 0}}
+
+/* ─── 4 · ícones em movimento ─────────────────────────────────────── */
+.fx-block .ico{animation:fxfloat 5.6s ease-in-out infinite;
+  animation-delay:calc(var(--e,0) * -430ms);
+  transition:transform var(--t-mid) var(--expo),color var(--t-fast),border-color var(--t-fast)}
+.gt .ic,.strip b .ic,.chip-s .ic{transition:transform var(--t-mid) var(--expo),color var(--t-fast)}
+.gt .ic{animation:fxfloat 6.2s ease-in-out infinite;animation-delay:calc(var(--e,0) * -510ms)}
+@media(hover:hover){
+  .fx-block:hover .ico{transform:translateY(-3px) rotate(-6deg) scale(1.07);color:#dbe8ff;border-color:var(--line-3)}
+  .light .fx-block:hover .ico{color:#1f49a8;border-color:#2a5bc44d}
+  .gt:hover .ic,.strip b:hover .ic,.chip-s:hover .ic{transform:scale(1.14) rotate(-8deg)}
+}
+@keyframes fxfloat{0%,100%{translate:0 0}50%{translate:0 -4px}}
+
+/* ─── 5 · faixa de números: painel de vidro, costuras e contagem ──── */
+.stats-panel{position:relative;overflow:hidden;border-radius:var(--r-xl);
+  background:linear-gradient(180deg,#0a1222bf,#05080fd9);
+  border:1px solid var(--line-2);
+  -webkit-backdrop-filter:blur(18px) saturate(170%);backdrop-filter:blur(18px) saturate(170%);
+  box-shadow:var(--sh-3),0 0 80px -44px #3b74e880}
+.stats-panel::before{content:"";position:absolute;left:0;right:0;top:0;height:1px;z-index:2;pointer-events:none;
+  background:linear-gradient(90deg,transparent,#ffffff40 18%,#dce8ff8c 50%,#ffffff40 82%,transparent)}
+.stats{--od-cols:2;--od-gap:1px;padding:0;background:var(--line)}
+@media(min-width:900px){.stats{--od-cols:4}}
+.stat{--od-gap:6px;padding:var(--s5);border-left:0;background:#0a122259;
+  transition:background-color var(--t-mid) var(--ease)}
+@media(hover:hover){.stat:hover{background:#13203a8c}}
+.stat b{font-size:clamp(1.9rem,1.3rem + 2vw,2.9rem);letter-spacing:-.035em;
+  transition:text-shadow .45s var(--ease)}
+.stat b.counting{text-shadow:0 0 22px #8fb3f580;animation:fxcalc .22s linear infinite}
+.stat b.settled{text-shadow:0 0 16px #8fb3f54d;animation:fxsettle .55s var(--expo) both}
+@keyframes fxcalc{0%,100%{translate:0 0}50%{translate:0 -1.5px}}
+@keyframes fxsettle{0%{scale:1.035}60%{scale:.995}100%{scale:1}}
+
+/* ─── 6 · barra do topo: vidro 3D que encolhe ao rolar ───────────── */
+.top{border-bottom:0;
+  background:
+    radial-gradient(420px 130px at var(--gx) 0%,#8fb3f52b,transparent 70%),
+    linear-gradient(180deg,#0a1222a6,#04070ecc);
+  -webkit-backdrop-filter:blur(22px) saturate(180%) brightness(1.06);
+  backdrop-filter:blur(22px) saturate(180%) brightness(1.06);
+  transition:background var(--t-mid) var(--ease),box-shadow var(--t-mid) var(--ease),
+    -webkit-backdrop-filter var(--t-mid),backdrop-filter var(--t-mid)}
+.top::before{content:"";position:absolute;left:0;right:0;top:0;height:1px;z-index:2;pointer-events:none;
+  background:linear-gradient(90deg,transparent,#ffffff4d 18%,#dce8ff8c 50%,#ffffff4d 82%,transparent)}
+.top::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;z-index:2;pointer-events:none;opacity:0;
+  background:linear-gradient(90deg,transparent,#8fb3f559 20%,#cfd9ff99 50%,#8fb3f559 80%,transparent);
+  box-shadow:0 10px 30px -10px #3b74e873;transition:opacity var(--t-mid) var(--ease)}
+.top.scrolled{
+  background:
+    radial-gradient(420px 130px at var(--gx) 0%,#8fb3f533,transparent 70%),
+    linear-gradient(180deg,#0a1222d9,#04070ef5);
+  -webkit-backdrop-filter:blur(30px) saturate(200%) brightness(1.12);
+  backdrop-filter:blur(30px) saturate(200%) brightness(1.12);
+  box-shadow:0 20px 44px -28px #000d}
+.top.scrolled::after{opacity:1}
+.top.scrolled .top-in{min-height:58px}
+.top.scrolled .logo{transform:scale(.88)}
+.top.scrolled .nav a{padding-block:8px}
+
+/* ─── 7 · as 3 barras: vidro e virada em X ────────────────────────── */
+.nav-t{border-radius:var(--r-s);border-color:var(--line-2);
+  background:linear-gradient(180deg,#ffffff17,#ffffff07);
+  -webkit-backdrop-filter:blur(14px) saturate(170%);backdrop-filter:blur(14px) saturate(170%);
+  box-shadow:0 1px 0 #ffffff26 inset,0 10px 22px -16px #000c;
+  transition:background var(--t-fast),border-color var(--t-fast),box-shadow var(--t-fast),
+    transform var(--t-fast) var(--ease)}
+.nav-t:hover{background:linear-gradient(180deg,#ffffff26,#ffffff0f);border-color:var(--line-3);
+  box-shadow:0 1px 0 #ffffff33 inset,0 12px 26px -14px #000c,0 0 0 4px #3b74e81f}
+.nav-t:active{transform:scale(.95)}
+.bars{position:relative;display:block;width:18px;height:12px}
+.bars i{position:absolute;left:0;right:0;height:1.6px;border-radius:2px;background:currentColor;
+  transition:transform var(--t-mid) var(--expo),opacity var(--t-fast) var(--ease)}
+.bars i:nth-child(1){top:0}
+.bars i:nth-child(2){top:5.2px}
+.bars i:nth-child(3){top:10.4px}
+.nav-t[aria-expanded="true"] .bars i:nth-child(1){transform:translateY(5.2px) rotate(45deg)}
+.nav-t[aria-expanded="true"] .bars i:nth-child(2){opacity:0;transform:scaleX(.35)}
+.nav-t[aria-expanded="true"] .bars i:nth-child(3){transform:translateY(-5.2px) rotate(-45deg)}
+
+/* ─── 8 · fim da página também em vidro ───────────────────────────── */
+.mini-foot{position:relative;border-top:0;
+  background:linear-gradient(180deg,#070c18f0,#03060d);
+  -webkit-backdrop-filter:blur(16px) saturate(150%);backdrop-filter:blur(16px) saturate(150%)}
+.mini-foot::before{content:"";position:absolute;left:0;right:0;top:0;height:1px;pointer-events:none;
+  background:linear-gradient(90deg,transparent,#8fb3f54d 20%,#cfd9ff80 50%,#8fb3f54d 80%,transparent);
+  box-shadow:0 -10px 34px -12px #3b74e859}
+.mbar{border-top:0;
+  background:linear-gradient(180deg,#0a1222de,#04070ef7);
+  -webkit-backdrop-filter:blur(26px) saturate(190%);backdrop-filter:blur(26px) saturate(190%);
+  box-shadow:0 -22px 54px -28px #000e}
+.mbar::before{content:"";position:absolute;left:0;right:0;top:0;height:1px;pointer-events:none;
+  background:linear-gradient(90deg,transparent,#ffffff40 20%,#dce8ff80 50%,#ffffff40 80%,transparent)}
+
+/* ─── 9 · movimento reduzido ──────────────────────────────────────── */
+@media(prefers-reduced-motion:reduce){
+  .fx-edge,.fx-block .ico,.gt .ic,.stat b.counting,.stat b.settled,.fx-split.in .w{animation:none!important}
+  .fx-block:hover .ico,.gt:hover .ic,.strip b:hover .ic,.chip-s:hover .ic,.nav-t:active{transform:none}
+}
+}
+
+/* ══════════════════════════════════════════════════════════════════════
+   CAMADA 10 — MOVIMENTO 3D DOS BLOCOS
+   O bloco inclina seguindo o ponteiro e sobe em Z com perspectiva própria,
+   ou seja, sai para fora da página. O conteúdo interno desloca em camadas
+   de profundidade diferentes e um orbe de luz flutua no fundo. No toque o
+   bloco afunda ao ser pressionado e, onde o navegador suporta, inclina
+   conforme passa pela tela durante a rolagem. */
+@layer fx3d{
+
+/* ─── 1 · o bloco em perspectiva própria ──────────────────────────── */
+.fx-3d{--rx:0deg;--ry:0deg;--px:0;--py:0;--tz:0px;--tsc:1;--persp:900px;
+  transform:perspective(var(--persp)) rotateX(var(--rx)) rotateY(var(--ry))
+    translateZ(var(--tz)) scale(var(--tsc));
+  transition:transform .55s var(--expo),box-shadow var(--t-mid) var(--ease)}
+.fx-3d.tilting{transition:transform .08s linear,box-shadow var(--t-mid) var(--ease);
+  will-change:transform;z-index:5;--tz:16px;--tsc:1.012}
+.fx-3d.pressing{animation:none;transition:transform .13s var(--ease);
+  --tz:-7px;--tsc:.985;--rx:0deg;--ry:0deg}
+
+/* o console já nasce inclinado: o ponteiro só modula ao redor do repouso */
+@media(min-width:1000px) and (hover:hover){
+  .side-shot .console.fx-3d{--persp:1500px;--rx:6deg;--ry:-2deg}
+  .side-shot:hover .console.fx-3d:not(.tilting){--rx:3deg;--ry:0deg}
+}
+
+/* ─── 2 · o conteúdo sai para fora, em camadas ────────────────────── */
+.fx-3d>*:not(.fx-orb):not(.fx-edge):not(.glare){position:relative;z-index:1}
+.fx-3d .glare{z-index:4}
+.fx-3d .ico{--lift:20px}
+.fx-3d>h3{--lift:13px}
+.fx-3d .chips,.fx-3d .more{--lift:9px}
+.fx-3d>p,.fx-3d>ul{--lift:7px}
+.fx-3d .art,.fx-3d table,.fx-3d .fh,.fx-3d .fx-form{--lift:5px}
+.fx-3d .ico,.fx-3d>h3,.fx-3d>p,.fx-3d>ul,.fx-3d .chips,.fx-3d .more,
+.fx-3d .art,.fx-3d table,.fx-3d .fh,.fx-3d .fx-form{transition:translate .5s var(--expo)}
+.fx-3d.tilting .ico{animation:none}
+.fx-3d.tilting .ico,.fx-3d.tilting>h3,.fx-3d.tilting>p,.fx-3d.tilting>ul,
+.fx-3d.tilting .chips,.fx-3d.tilting .more,.fx-3d.tilting .art,
+.fx-3d.tilting table,.fx-3d.tilting .fh,.fx-3d.tilting .fx-form{
+  translate:calc(var(--px) * var(--lift,8px)) calc(var(--py) * var(--lift,8px));
+  transition:translate .1s linear}
+
+/* ─── 3 · orbe de luz flutuando no fundo do bloco ─────────────────── */
+.fx-orb{position:absolute;z-index:0;pointer-events:none;
+  left:var(--ox,4%);top:var(--oy,-18%);width:66%;aspect-ratio:1;
+  border-radius:50%;filter:blur(40px);opacity:.42;
+  background:radial-gradient(closest-side,#3b74e873,#2aa3c42e 52%,transparent 72%);
+  animation:fxorb 19s ease-in-out infinite alternate;
+  animation-delay:calc(var(--e,0) * -2.6s);
+  transition:opacity var(--t-slow) var(--ease)}
+.light .fx-orb{background:radial-gradient(closest-side,#2a5bc438,#2a5bc414 52%,transparent 72%);opacity:.5}
+.form-card>.fx-orb{background:radial-gradient(closest-side,#2a5bc42b,#7668d614 52%,transparent 72%);opacity:.6}
+@keyframes fxorb{from{transform:translate3d(-9%,-5%,0) scale(.9)}
+  to{transform:translate3d(14%,11%,0) scale(1.16)}}
+@media(hover:hover){.fx-block:hover .fx-orb{opacity:.82}}
+/* com o ponteiro em cima, o orbe para de vagar e passa a seguir a mão */
+.fx-3d.tilting .fx-orb{opacity:.85;animation-play-state:paused;
+  translate:calc(var(--px) * 34px) calc(var(--py) * 30px);
+  transition:translate .3s var(--expo),opacity var(--t-mid) var(--ease)}
+
+/* ─── 4 · botões e controles reagem ao clique e ao toque ──────────── */
+.btn,.c-act,.chip-s,.c-tab,.opt{transition:transform var(--t-fast) var(--ease),
+  background-color var(--t-fast),color var(--t-fast),
+  box-shadow var(--t-fast),border-color var(--t-fast)}
+@media(hover:hover){.btn:hover{transform:translateY(-2px)}}
+.btn:active,.c-act:active{transform:translateY(1px) scale(.985)}
+
+/* ─── 5 · no toque: o bloco inclina conforme atravessa a tela ─────── */
+@keyframes fxpass{
+  0%{transform:perspective(900px) rotateX(5.5deg) translateZ(-14px) scale(.982)}
+  48%,56%{transform:perspective(900px) rotateX(0deg) translateZ(14px) scale(1)}
+  100%{transform:perspective(900px) rotateX(-5.5deg) translateZ(-14px) scale(.982)}}
+@supports (animation-timeline:view()){
+  @media (hover:none) and (prefers-reduced-motion:no-preference){
+    .fx-3d:not(.pressing){animation:fxpass linear both;
+      animation-timeline:view();animation-range:entry 12% exit 88%}
+  }
+}
+
+/* ─── 5b · console do herói: dois orbes de luz atrás da interface ──────
+   O console tem fundo opaco e interface densa, então um orbe só sumia ali.
+   Aqui são dois, girando em sentidos opostos e puxados para os cantos, para
+   não levantar a luminância atrás dos textos de 10–11px do painel. */
+.console>.fx-orb{left:-14%;top:-30%;width:88%;opacity:.55;filter:blur(58px);
+  background:radial-gradient(closest-side,#3b74e899,#2aa3c436 50%,transparent 72%);
+  animation-duration:24s}
+.console::after{content:"";position:absolute;z-index:0;pointer-events:none;
+  right:-18%;bottom:-26%;width:76%;aspect-ratio:1;border-radius:50%;
+  filter:blur(54px);opacity:.42;
+  background:radial-gradient(closest-side,#7668d673,#3b74e82b 52%,transparent 74%);
+  animation:fxorb2 31s ease-in-out infinite alternate}
+@keyframes fxorb2{from{transform:translate3d(8%,6%,0) scale(1.06)}
+  to{transform:translate3d(-10%,-8%,0) scale(.92)}}
+/* com o ponteiro em cima, os dois orbes param de vagar e seguem a mão,
+   em sentidos opostos — é isso que dá a leitura de profundidade */
+.console.fx-3d.tilting>.fx-orb{opacity:.78}
+.console.fx-3d.tilting::after{opacity:.6;animation-play-state:paused;
+  translate:calc(var(--px) * -28px) calc(var(--py) * -24px);
+  transition:translate .3s var(--expo),opacity var(--t-mid) var(--ease)}
+
+/* ─── 6 · movimento reduzido ──────────────────────────────────────── */
+@media(prefers-reduced-motion:reduce){
+  .fx-3d{transform:none!important}
+  .fx-orb,.console::after{animation:none!important;translate:none!important}
+  .fx-3d.tilting .ico,.fx-3d.tilting>h3,.fx-3d.tilting>p,.fx-3d.tilting>ul,
+  .fx-3d.tilting .chips,.fx-3d.tilting .more,.fx-3d.tilting .art,
+  .fx-3d.tilting table,.fx-3d.tilting .fh,.fx-3d.tilting .fx-form{translate:none!important}
+  .btn:hover,.btn:active,.c-act:active{transform:none}
+}
+}
+
+/* ══════════════════════════════════════════════════════════════════════
+   CAMADA 11 — BOTÃO COM BORDA VIVA E O ÚNICO BLOCO CLARO DA PÁGINA
+   ══════════════════════════════════════════════════════════════════════ */
+@layer fxlux{
+
+/* ─── 1 · botões: um fio de luz percorre o contorno ────────────────────
+   O anel é desenhado por máscara (caixa da borda menos o conteúdo), então
+   só a faixa de 1,5px é pintada. Gira sempre, devagar; no hover acende e
+   acelera. Nada de sombra pulsando: o movimento é só no fio. */
+.btn{--ring:1.5px;--ring-a:#8fb3f5;--ring-b:#ffffff}
+.btn::after{content:"";position:absolute;inset:calc(var(--ring) * -1);z-index:2;
+  border-radius:calc(var(--r-s) + var(--ring));padding:var(--ring);pointer-events:none;
+  background:conic-gradient(from var(--a),
+    transparent 0 46%,var(--ring-a) 60%,var(--ring-b) 70%,var(--ring-a) 80%,transparent 94%);
+  -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);
+  -webkit-mask-composite:xor;
+  mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);
+  opacity:.5;animation:fxspin 6.5s linear infinite;
+  transition:opacity var(--t-mid) var(--ease)}
+.btn-sm::after{border-radius:calc(var(--r-xs) + var(--ring))}
+.btn[disabled]::after{display:none}
+@media(hover:hover){.btn:hover::after{opacity:1;animation-duration:2.2s}}
+.btn:active::after{opacity:1}
+/* cada variante tem o seu metal: gelo no escuro, cobalto no claro */
+.btn-ghost{--ring-a:#ffffff3d;--ring-b:#dce8ff}
+.light .btn-primary,.btn-primary.on-light,.form-card .btn-primary{--ring-a:#3b74e8;--ring-b:#cfd9ff}
+.light .btn-ghost{--ring-a:#0b112033;--ring-b:#2a5bc4}
+
+/* ─── 2 · faixa de números: o único bloco claro da página ──────────────
+   Inverte tudo — papel branco, tipografia e efeitos no grafite da página.
+   Nenhum outro bloco usa este tratamento, e é isso que o destaca. É menor
+   que o resto, e o número não entra desfocado como no restante: ele sobe
+   por trás de uma linha, revelado por máscara, como um marcador mecânico. */
+.stats-panel{
+  --tx:#0b1120;--tx-2:#475166;--tx-3:#5c667a;
+  --line:#0b112014;--line-2:#0b11201f;--line-3:#0b11202e;
+  border-radius:var(--r-l);
+  background:linear-gradient(180deg,#ffffff,#eef2f8);
+  border:1px solid #ffffff2e;
+  -webkit-backdrop-filter:none;backdrop-filter:none;
+  box-shadow:0 2px 0 #ffffff inset,0 34px 70px -34px #00000085,
+    0 0 0 1px #0b11201a,0 0 100px -46px #8fb3f58c}
+/* a linha do topo deixa de ser brilho e passa a ser uma régua grafite */
+.stats-panel::before{height:2px;
+  background:linear-gradient(90deg,transparent,#0b112012 16%,#0b1120 50%,#0b112012 84%,transparent)}
+.stats-panel .stats{--od-gap:1px;padding:0;background:#0b112014}
+.stats-panel .stat{--od-gap:3px;background:transparent;
+  padding:var(--s4) var(--s4) calc(var(--s4) + 2px)}
+@media(hover:hover){.stats-panel .stat:hover{background:#0b112008}}
+
+/* menor, grafite, numerais tabulares */
+.stats-panel .stat b{font-family:var(--display);font-weight:700;
+  font-size:clamp(1.3rem,1rem + .95vw,1.75rem);line-height:1.05;letter-spacing:-.04em;
+  background:none;-webkit-text-fill-color:#0b1120;color:#0b1120;
+  font-variant-numeric:tabular-nums}
+.stats-panel .stat span{font-size:.75rem;line-height:1.35;color:#3f4859;letter-spacing:.01em}
+.stats-panel .stat b.counting{text-shadow:0 0 16px #2a5bc44d;animation:fxcalc .22s linear infinite}
+.stats-panel .stat b.settled{text-shadow:0 0 10px #2a5bc433}
+
+/* os efeitos herdados invertem junto: fio, orbe e sombra */
+.stats-panel .fx-edge{--edge-c:#0b1120;--edge-hi:#2a5bc4;--edge-glow:#2a5bc43d}
+/* o orbe minusculo dentro de cada celula sai de cena: recortado, nao aparecia */
+.stats-panel .fx-orb{display:none}
+/* o brilho passa a atravessar o painel inteiro, por tras das quatro celulas */
+.stats-panel .stats{position:relative;z-index:1}
+.stats-panel::after{content:"";position:absolute;z-index:0;pointer-events:none;
+  left:-6%;top:-42%;width:46%;aspect-ratio:1;border-radius:50%;
+  filter:blur(46px);opacity:.34;
+  background:radial-gradient(closest-side,#2a5bc44a,#7668d621 52%,transparent 74%);
+  animation:fxorb3 22s ease-in-out infinite alternate}
+@keyframes fxorb3{from{transform:translate3d(0,0,0) scale(.95)}
+  to{transform:translate3d(190%,20%,0) scale(1.18)}}
+.stats-panel .stat.fx-block{box-shadow:none}
+@media(hover:hover){.stats-panel .stat.fx-block:hover{box-shadow:none}}
+
+/* entrada própria: fora da revelação desfocada da página.
+   Sem JS, tudo aparece normalmente — o estado oculto depende da classe .js */
+.js .stats-panel .reveal>*{opacity:1;transform:none;filter:none;transition:none}
+.js .stats-panel .stat>b{
+  -webkit-mask-image:linear-gradient(180deg,transparent 0 46%,#000 54% 100%);
+  mask-image:linear-gradient(180deg,transparent 0 46%,#000 54% 100%);
+  -webkit-mask-size:100% 210%;mask-size:100% 210%;
+  -webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;
+  -webkit-mask-position:0 0;mask-position:0 0;
+  opacity:0;translate:0 .22em;
+  transition:-webkit-mask-position 1.05s var(--expo),mask-position 1.05s var(--expo),
+    translate 1.05s var(--expo),opacity .5s var(--ease);
+  transition-delay:calc(var(--i,0) * 130ms)}
+.js .stats-panel .stats.on .stat>b{
+  -webkit-mask-position:0 100%;mask-position:0 100%;opacity:1;translate:0 0}
+.js .stats-panel .stat>span{opacity:0;translate:-8px 0;
+  transition:opacity .6s var(--ease),translate .7s var(--expo);
+  transition-delay:calc(260ms + var(--i,0) * 130ms)}
+.js .stats-panel .stats.on .stat>span{opacity:1;translate:0 0}
+
+/* ─── 3 · movimento reduzido ──────────────────────────────────────── */
+@media(prefers-reduced-motion:reduce){
+  .btn::after{animation:none!important;opacity:.6}
+  .stats-panel::after{animation:none!important}
+  .js .stats-panel .stat>b{-webkit-mask-position:0 0!important;mask-position:0 0!important;
+    translate:none!important}
+  .js .stats-panel .stat>span{opacity:1!important;translate:none!important}
+  .stats-panel .stat b.counting{animation:none!important}
+}
+}
+
+/* ══════════════════════════════════════════════════════════════════════
+   CAMADA 12 — POPUP DE QUALIFICAÇÃO E BLOCO DE NÚMEROS RECONSTRUÍDO
+   ══════════════════════════════════════════════════════════════════════ */
+@layer fxpop{
+
+/* ─── 1 · o popup ─────────────────────────────────────────────────────
+   Diálogo nativo: o navegador já entrega foco preso, camada por cima de
+   tudo e tecla Esc. O fundo escurece e desfoca a página inteira. */
+dialog.pop{position:relative;width:min(560px,100%);max-width:100%;max-height:100%;margin:auto;
+  padding:0;border:0;background:none;color:var(--tx-2);overflow:visible}
+dialog.pop::backdrop{background:#02040ae6;
+  -webkit-backdrop-filter:blur(12px) saturate(120%);backdrop-filter:blur(12px) saturate(120%)}
+html.pop-on,html.pop-on body{overflow:hidden}
+@keyframes fxpopin{from{opacity:0;transform:translateY(20px) scale(.97)}to{opacity:1;transform:none}}
+@keyframes fxpopsheet{from{opacity:0;transform:translateY(100%)}to{opacity:1;transform:none}}
+@keyframes fxbackin{from{opacity:0}to{opacity:1}}
+dialog.pop[open]{animation:fxpopin .42s var(--expo) both}
+dialog.pop[open]::backdrop{animation:fxbackin .32s var(--ease) both}
+/* o cartao cresce ate caber na tela e rola por dentro quando precisa */
+dialog.pop .form-card{max-height:min(92dvh,760px);overflow-y:auto;overscroll-behavior:contain}
+/* botao de fechar: reaproveita o glifo de mais, girado em X */
+.pop-x{position:absolute;top:12px;right:12px;z-index:6;width:40px;height:40px;
+  display:inline-flex;align-items:center;justify-content:center;border-radius:50%;cursor:pointer;
+  color:#5c667a;background:#0b11200f;border:1px solid #0b11201f;rotate:45deg;
+  transition:background-color var(--t-fast),color var(--t-fast),rotate var(--t-mid) var(--expo)}
+.pop-x:hover{background:#0b11201f;color:#0b1120;rotate:135deg}
+.pop-x .ic{--od-icon-size:1.15em}
+/* no celular sobe como folha a partir da base */
+@media(max-width:640px){
+  dialog.pop{width:100%;margin:auto 0 0}
+  dialog.pop[open]{animation:fxpopsheet .44s var(--expo) both}
+  dialog.pop .form-card{border-radius:var(--r-xl) var(--r-xl) 0 0;
+    max-height:94dvh;padding-bottom:env(safe-area-inset-bottom)}
+  .pop-x{top:10px;right:10px}
+}
+
+/* ─── 2 · bloco de números: hierarquia em vez de quatro células iguais ─
+   O valor de maior peso vira figura principal; o segundo número fica como
+   apoio; e "2 rodando / 1 em construção" deixam de ser numerais soltos e
+   passam a ser pastilhas de estado, que é o que esses dois fatos são. */
+.stats-panel .stats{display:grid;gap:1px;background:#0b112014;padding:0}
+@media(min-width:900px){.stats-panel .stats{grid-template-columns:1.15fr .85fr 1.15fr}}
+@media(min-width:620px) and (max-width:899px){
+  .stats-panel .stats{grid-template-columns:1fr 1fr}
+  .stats-panel .stat-state{grid-column:1/-1}
+}
+.stats-panel .stat{display:grid;align-content:center;gap:3px;background:transparent;
+  padding:var(--s5) var(--s4)}
+.stats-panel .stat-hero>b{font-size:clamp(2rem,1.3rem + 2.7vw,3.3rem);letter-spacing:-.045em}
+.stats-panel .stat-hero>span{font-size:.8125rem;color:#3f4859}
+.stats-panel .stat-state{display:flex;flex-direction:column;gap:var(--s2);justify-content:center}
+
+/* pastilhas de estado: o ponto nunca é a única pista — o texto diz o estado */
+.pill{display:grid;grid-template-columns:auto 1fr;gap:1px var(--s3);align-items:start;
+  padding:10px 13px;border-radius:var(--r-s);background:#0b112008;border:1px solid #0b112014}
+.pill i{grid-row:1/3;width:9px;height:9px;border-radius:50%;margin-top:6px}
+.pill.on i{background:#157a51;box-shadow:0 0 0 3px #157a5126}
+.pill.soon i{background:#8a5e0c;box-shadow:0 0 0 3px #8a5e0c26}
+.pill b{font-family:var(--display);font-size:.9375rem;font-weight:600;color:#0b1120;letter-spacing:-.015em}
+.pill span{font-size:.75rem;line-height:1.3;color:#3f4859}
+
+/* a revelação por máscara vale só para os numerais diretos da célula;
+   as pastilhas entram com o seu próprio deslize */
+.js .stats-panel .pill{opacity:0;translate:0 10px;
+  transition:opacity .6s var(--ease),translate .7s var(--expo)}
+.js .stats-panel .pill:nth-of-type(1){transition-delay:.42s}
+.js .stats-panel .pill:nth-of-type(2){transition-delay:.55s}
+.js .stats-panel .stats.on .pill{opacity:1;translate:0 0}
+
+/* ─── 3 · movimento reduzido ──────────────────────────────────────── */
+@media(prefers-reduced-motion:reduce){
+  dialog.pop[open],dialog.pop[open]::backdrop{animation:none!important}
+  .pop-x:hover{rotate:45deg}
+  .js .stats-panel .pill{opacity:1!important;translate:none!important}
+}
+}
+</style>
+<script>(function(d){var h=d.documentElement;h.classList.add('js');if(location.protocol==='file:'||/^(localhost|127\.0\.0\.1)$/.test(location.hostname))h.classList.add('draft')})(document);</script>
+</head>
+<body>
+<a class="skip" href="#conteudo">Ir para o conteúdo</a>
+<div class="readbar" aria-hidden="true"></div>
+<noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=1127997753074983&ev=PageView&noscript=1"></noscript>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs><path id="fx-word" d="M7.1000000000000005 0.0V-70.0H51.800000000000004V-60.300000000000004H19.1V-39.800000000000004H45.800000000000004V-30.3H19.1V0.0Z M76.9 1.2000000000000002Q70.8 1.2000000000000002 66.45 -1.25Q62.1 -3.7 59.8 -8.65Q57.5 -13.600000000000001 57.5 -20.900000000000002V-50.400000000000006H69.5V-22.1Q69.5 -15.600000000000001 72.25 -12.25Q75.0 -8.9 80.6 -8.9Q84.2 -8.9 87.05000000000001 -10.600000000000001Q89.9 -12.3 91.55000000000001 -15.55Q93.2 -18.8 93.2 -23.5V-50.400000000000006H105.2V0.0H94.6L93.7 -8.4Q91.4 -4.0 87.05000000000001 -1.4Q82.7 1.2000000000000002 76.9 1.2000000000000002Z M115.10000000000001 0.0V-72.0H127.10000000000001V0.0Z M137.0 0.0V-72.0H149.0V0.0Z M167.70000000000002 0.0V-56.300000000000004L155.3 -53.1V-62.400000000000006L172.50000000000003 -70.0H180.00000000000003V0.0Z M218.50000000000003 1.2000000000000002Q209.00000000000003 1.2000000000000002 202.20000000000005 -3.35Q195.40000000000003 -7.9 191.75000000000003 -16.05Q188.10000000000002 -24.200000000000003 188.10000000000002 -35.0Q188.10000000000002 -45.800000000000004 191.75000000000003 -53.95Q195.40000000000003 -62.1 202.20000000000005 -66.65Q209.00000000000003 -71.2 218.50000000000003 -71.2Q227.90000000000003 -71.2 234.65000000000003 -66.65Q241.40000000000003 -62.1 245.05000000000004 -53.95Q248.70000000000005 -45.800000000000004 248.70000000000005 -35.0Q248.70000000000005 -24.200000000000003 245.05000000000004 -16.05Q241.40000000000003 -7.9 234.65000000000003 -3.35Q227.90000000000003 1.2000000000000002 218.50000000000003 1.2000000000000002ZM218.40000000000003 -9.600000000000001Q223.70000000000005 -9.600000000000001 227.80000000000004 -12.650000000000002Q231.90000000000003 -15.700000000000001 234.15000000000003 -21.400000000000002Q236.40000000000003 -27.1 236.40000000000003 -35.0Q236.40000000000003 -42.900000000000006 234.15000000000003 -48.60000000000001Q231.90000000000003 -54.300000000000004 227.80000000000004 -57.35000000000001Q223.70000000000005 -60.400000000000006 218.40000000000003 -60.400000000000006Q213.10000000000002 -60.400000000000006 209.00000000000003 -57.35000000000001Q204.90000000000003 -54.300000000000004 202.65000000000003 -48.60000000000001Q200.40000000000003 -42.900000000000006 200.40000000000003 -35.0Q200.40000000000003 -27.1 202.65000000000003 -21.400000000000002Q204.90000000000003 -15.700000000000001 209.00000000000003 -12.650000000000002Q213.10000000000002 -9.600000000000001 218.40000000000003 -9.600000000000001Z M253.3 0.0 275.1 -35.4 253.10000000000002 -70.0H266.90000000000003L282.8 -44.900000000000006L297.5 -70.0H311.1L289.3 -34.9L311.5 0.0H297.70000000000005L281.6 -25.400000000000002L266.90000000000003 0.0Z"/></defs>
+<symbol id="i-arrow" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></symbol>
+<symbol id="i-plus" viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></symbol>
+<symbol id="i-lock" viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></symbol>
+<symbol id="i-play" viewBox="0 0 24 24"><polygon points="7 4 20 12 7 20 7 4"/></symbol>
+<symbol id="i-menu" viewBox="0 0 24 24"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></symbol>
+<symbol id="i-crm" viewBox="0 0 24 24"><rect x="3" y="4" width="5" height="16" rx="1.5"/><rect x="10" y="4" width="5" height="11" rx="1.5"/><rect x="17" y="4" width="4" height="7" rx="1.5"/></symbol>
+<symbol id="i-pay" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2.5"/><line x1="2" y1="10" x2="22" y2="10"/><line x1="6" y1="15" x2="10" y2="15"/></symbol>
+<symbol id="i-ops" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></symbol>
+<symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><line x1="8" y1="9" x2="16" y2="9"/><line x1="8" y1="13" x2="13" y2="13"/></symbol>
+<symbol id="i-book" viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></symbol>
+<symbol id="i-video" viewBox="0 0 24 24"><rect x="2" y="6" width="14" height="12" rx="2"/><path d="m16 10 6-3.5v11L16 14"/></symbol>
+<symbol id="i-cal" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></symbol>
+<symbol id="i-layers" viewBox="0 0 24 24"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></symbol>
+<symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></symbol>
+<symbol id="i-down" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></symbol>
+<symbol id="i-whats" viewBox="0 0 24 24"><path d="M21 11.5a8.4 8.4 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.4 8.4 0 0 1-3.8-.9L3 21l1.9-5.7a8.4 8.4 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.4 8.4 0 0 1 3.8-.9h.5a8.5 8.5 0 0 1 8 8v.5z"/></symbol>
+<symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.6" y2="16.6"/></symbol>
+<symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.9"/><path d="M16 3.1a4 4 0 0 1 0 7.8"/></symbol>
+<symbol id="i-chart" viewBox="0 0 24 24"><polyline points="3 17 9 11 13 15 21 7"/><polyline points="14 7 21 7 21 14"/></symbol>
+<symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15 14"/></symbol>
+<symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3l1.9 5.6L19.5 10.5l-5.6 1.9L12 18l-1.9-5.6L4.5 10.5l5.6-1.9z"/></symbol>
+<symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><line x1="3" y1="12" x2="21" y2="12"/><path d="M12 3a14 14 0 0 1 0 18 14 14 0 0 1 0-18z"/></symbol>
+<symbol id="i-pix" viewBox="0 0 24 24"><path d="M12 2.5 21.5 12 12 21.5 2.5 12z"/><path d="M8 12l4-4 4 4-4 4z"/></symbol>
+<symbol id="i-zap" viewBox="0 0 24 24"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></symbol>
+<symbol id="i-file" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></symbol>
+<symbol id="i-home" viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></symbol>
+<symbol id="i-left" viewBox="0 0 24 24"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></symbol>
+</svg>
+<p class="draft-bar"><b>MODO RASCUNHO</b>: só você vê isto. Fundo amarelo = dado a preencher. Blocos com <code>data-draft</code> ficam ocultos no ar até você preencher.</p>
+
+<header class="top">
+  <div class="wrap top-in">
+    <a href="/institucional/" aria-label="Full10X, página inicial"><svg class="logo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 590 150" height="30" width="118" role="img" aria-label="Full10X"><g transform="scale(0.292969)"><defs><linearGradient id="ft10" gradientUnits="userSpaceOnUse" x1="273.5" y1="216.7" x2="238.5" y2="295.3"><stop offset="0" stop-color="#ffffff"/><stop offset="0.12" stop-color="#f1f5fa"/><stop offset="0.6" stop-color="#cdd7e4"/><stop offset="1" stop-color="#98a6ba"/></linearGradient><linearGradient id="bt10" gradientUnits="userSpaceOnUse" x1="234.5" y1="218.8" x2="277.5" y2="293.2"><stop offset="0" stop-color="#c9d3e0"/><stop offset="0.12" stop-color="#b3bfcf"/><stop offset="0.6" stop-color="#8692a6"/><stop offset="1" stop-color="#5d6880"/></linearGradient><mask id="mt10" maskUnits="userSpaceOnUse" x="0" y="0" width="512" height="512"><rect width="512" height="512" fill="#fff"/><polygon points="60.0,121.7 452.0,296.2 452.0,390.3 60.0,215.8" fill="#000" stroke="#000" stroke-width="24" stroke-linejoin="miter"/></mask></defs><polygon points="60.0,319.5 452.0,93.2 452.0,192.5 60.0,418.8" fill="url(#bt10)" mask="url(#mt10)"/><polygon points="60.0,121.7 452.0,296.2 452.0,390.3 60.0,215.8" fill="url(#ft10)"/></g><g transform="translate(182 118.75) scale(1.25)"><use href="#fx-word" fill="#f3f6fa"/></g></svg></a>
+    <button class="nav-t" type="button" aria-expanded="false" aria-controls="nav-main" aria-label="Abrir menu de seções">
+      <span class="bars" aria-hidden="true"><i></i><i></i><i></i></span>
+    </button>
+    <nav class="nav" id="nav-main" aria-label="Seções desta página">
+      <a href="#modulos" data-go="#modulos">Módulos</a>
+      <a href="#contraste" data-go="#contraste">Diferença</a>
+      <a href="#como" data-go="#como">Como funciona</a>
+      <a href="#para-quem" data-go="#para-quem">Para quem é</a>
+      <a href="#faq" data-go="#faq">Perguntas</a>
+    </nav>
+    <!-- 🔗 LINK: botão do topo -->
+    <button class="btn btn-primary btn-sm top-cta" type="button" data-pop data-pos="topo">Pedir demonstração</button>
+  </div>
+</header>
+
+<main id="conteudo">
+
+<!-- ══ HERÓI ══════════════════════════════════════════════════════════ -->
+<section class="sec hero glow" aria-labelledby="t-hero">
+  <div class="wrap split">
+    <div>
+      <span class="eyebrow"><i aria-hidden="true"></i>Acesso antecipado ao white label</span>
+      <h1 id="t-hero">Revenda o CRM que roda na nossa agência. Com a sua marca.</h1>
+      <p class="lead">O CRM e o sistema de cobrança que usamos para vender e cobrar na Full10X vão ganhar versão com o seu logo e as suas cores, para você oferecer aos seus clientes. O white label ainda não está à venda. Peça a demonstração e entre na lista da primeira leva.</p>
+      <div class="cta-row" data-hero-cta>
+        <button class="btn btn-primary btn-m" type="button" data-pop data-pos="hero">Pedir demonstração<svg class="od-icon ic ic-go" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+        <a class="btn btn-ghost btn-m" href="#modulos" data-go="#modulos" data-pos="hero-modulos">Ver o que já roda</a>
+      </div>
+      <p class="proof-line">
+        <span><svg class="od-icon ic" aria-hidden="true"><use href="#i-check"/></svg>+R$10 milhões em tráfego gerenciado</span>
+        <span><svg class="od-icon ic" aria-hidden="true"><use href="#i-check"/></svg>+2.300 clientes de serviço gerados</span>
+        <span><svg class="od-icon ic" aria-hidden="true"><use href="#i-check"/></svg>CRM e cobrança próprios, rodando na nossa agência</span>
+      </p>
+    </div>
+
+    <!-- 🖼️ MÍDIA: console desenhado em código, com "Sua Agência" no lugar da marca.
+         Três abas, cada uma com um fluxo que o visitante pode acionar.
+         Troque por print real do CRM quando tiver. -->
+    <div class="side-shot">
+      <div class="console has-glare" data-console>
+        <span class="glare" aria-hidden="true"></span>
+
+        <div class="c-chrome">
+          <span class="c-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span class="c-url"><svg class="od-icon ic" aria-hidden="true"><use href="#i-lock"/></svg><span>app.suaagencia.com.br/pipeline</span></span>
+          <span class="c-live"><i aria-hidden="true"></i>em uso na Full10X</span>
+        </div>
+
+        <div class="c-tabs" role="tablist" aria-label="Módulos do sistema">
+          <button class="c-tab" type="button" role="tab" id="tab-crm" aria-controls="pane-crm" aria-selected="true" data-pane="crm"><svg class="od-icon ic" aria-hidden="true"><use href="#i-crm"/></svg>CRM</button>
+          <button class="c-tab" type="button" role="tab" id="tab-pay" aria-controls="pane-pay" aria-selected="false" tabindex="-1" data-pane="pay"><svg class="od-icon ic" aria-hidden="true"><use href="#i-pay"/></svg>Cobrança</button>
+          <button class="c-tab" type="button" role="tab" id="tab-ia" aria-controls="pane-ia" aria-selected="false" tabindex="-1" data-pane="ia"><svg class="od-icon ic" aria-hidden="true"><use href="#i-ops"/></svg>IA <em>prévia</em></button>
+        </div>
+
+        <div class="c-stage">
+          <!-- aba 1 · CRM -->
+          <div class="c-pane" role="tabpanel" id="pane-crm" aria-labelledby="tab-crm" tabindex="0">
+            <div class="app">
+              <div class="app-head">
+                <span class="od-stat"><b>Pipeline comercial</b><span>Outubro · atualizado agora</span></span>
+                <span class="app-act">
+                  <span class="sch"><svg class="od-icon ic" aria-hidden="true"><use href="#i-search"/></svg>Buscar lead…</span>
+                  <span class="nb"><svg class="od-icon ic" aria-hidden="true"><use href="#i-plus"/></svg>Novo lead</span>
+                </span>
+              </div>
+
+              <div class="kpis">
+                <span class="kpi od-stat"><span>Leads no mês</span><b class="num" data-to="312" data-fmt="int">312</b><i><svg class="od-icon ic" aria-hidden="true"><use href="#i-chart"/></svg>+18% vs. set.</i></span>
+                <span class="kpi od-stat"><span>Qualificados</span><b class="num" data-to="128" data-fmt="int">128</b><i><svg class="od-icon ic" aria-hidden="true"><use href="#i-chart"/></svg>+12% vs. set.</i></span>
+                <span class="kpi od-stat"><span>Taxa de fechamento</span><b class="num" data-to="31" data-fmt="pct">31%</b><i><svg class="od-icon ic" aria-hidden="true"><use href="#i-chart"/></svg>+4 p.p. vs. set.</i></span>
+                <span class="kpi od-stat"><span>Recebido</span><b class="num" data-to="48200" data-fmt="brl">R$ 48.200</b><i><svg class="od-icon ic" aria-hidden="true"><use href="#i-chart"/></svg>+9% vs. set.</i></span>
+              </div>
+
+              <div class="app-grid">
+                <div class="kb" data-kb>
+                  <div class="kb-col" data-col="novo">
+                    <p>Novo<em class="num" data-count>2</em></p>
+                    <div class="kb-list" data-list>
+                      <article class="lc od-stat" data-card="norte">
+                        <b>Agência Norte</b>
+                        <span class="od-row"><span class="num od-nowrap">R$ 3.500/mês</span><em class="sc h">92</em></span>
+                        <span class="od-row"><span class="av" aria-hidden="true">AN</span><span class="meta">há 2 h</span></span>
+                      </article>
+                      <article class="lc od-stat" data-card="pixel">
+                        <b>Studio Pixel</b>
+                        <span class="od-row"><span class="num od-nowrap">R$ 2.800/mês</span><em class="sc">78</em></span>
+                        <span class="od-row"><span class="av" aria-hidden="true">SP</span><span class="meta">há 3 h</span></span>
+                      </article>
+                    </div>
+                  </div>
+                  <div class="kb-col" data-col="proposta">
+                    <p>Proposta<em class="num" data-count>1</em></p>
+                    <div class="kb-list" data-list>
+                      <article class="lc od-stat hl" data-card="nexo" style="--vt:card-nexo">
+                        <b>Nexo Ads</b>
+                        <span class="od-row"><span class="num od-nowrap">R$ 5.400/mês</span><em class="sc h">95</em></span>
+                        <span class="od-row"><span class="av" aria-hidden="true">NA</span><span class="meta">há 7 h</span></span>
+                      </article>
+                    </div>
+                    <p class="kb-empty" data-empty hidden>Sem propostas abertas</p>
+                  </div>
+                  <div class="kb-col" data-col="fechado">
+                    <p>Fechado<em class="num" data-count>2</em></p>
+                    <div class="kb-list" data-list>
+                      <article class="lc od-stat" data-card="atlas">
+                        <b>Atlas Growth</b>
+                        <span class="od-row"><span class="num od-nowrap">R$ 4.800/mês</span><em class="sc h">90</em></span>
+                        <span class="od-row"><span class="av" aria-hidden="true">AG</span><span class="meta">há 8 h</span></span>
+                      </article>
+                      <article class="lc od-stat" data-card="orbe">
+                        <b>Orbe Mídia</b>
+                        <span class="od-row"><span class="num od-nowrap">R$ 3.200/mês</span><em class="sc h">81</em></span>
+                        <span class="od-row"><span class="av" aria-hidden="true">OM</span><span class="meta">há 6 h</span></span>
+                      </article>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="panel">
+                  <p>Recebido no mês<em>+9%</em></p>
+                  <svg class="chart" viewBox="0 0 300 84" preserveAspectRatio="none" role="img" aria-label="Recebido no mês: curva de crescimento de março a outubro">
+                    <defs><linearGradient id="cg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3b74e8" stop-opacity=".40"/><stop offset="1" stop-color="#3b74e8" stop-opacity="0"/></linearGradient></defs>
+                    <line class="gl" x1="0" y1="21" x2="300" y2="21" vector-effect="non-scaling-stroke"/>
+                    <line class="gl" x1="0" y1="42" x2="300" y2="42" vector-effect="non-scaling-stroke"/>
+                    <line class="gl" x1="0" y1="63" x2="300" y2="63" vector-effect="non-scaling-stroke"/>
+                    <path class="ar" d="M0 68 L43 61 L86 64 L129 50 L171 44 L214 33 L257 26 L300 14 L300 84 L0 84 Z"/>
+                    <path class="ln" pathLength="100" d="M0 68 L43 61 L86 64 L129 50 L171 44 L214 33 L257 26 L300 14" vector-effect="non-scaling-stroke"/>
+                  </svg>
+                  <div class="rows">
+                    <div style="--c:#3fcf8e"><span><i class="st" aria-hidden="true"></i>Agência Norte · Pix</span><b class="od-nowrap">R$ 3.500,00</b></div>
+                    <div style="--c:#3b74e8"><span><i class="st" aria-hidden="true"></i>Studio Pixel · boleto</span><b class="od-nowrap">R$ 2.800,00</b></div>
+                    <div style="--c:#3fcf8e"><span><i class="st" aria-hidden="true"></i>Grupo Vértice · cartão</span><b class="od-nowrap">R$ 6.000,00</b></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="c-foot">
+              <button class="c-act" type="button" data-act="advance"><svg class="od-icon ic" aria-hidden="true"><use href="#i-arrow"/></svg>Mover proposta para Fechado</button>
+              <span class="c-st" data-st role="status">1 proposta aguardando decisão.</span>
+            </div>
+          </div>
+
+          <!-- aba 2 · Cobrança -->
+          <div class="c-pane" role="tabpanel" id="pane-pay" aria-labelledby="tab-pay" tabindex="0" hidden>
+            <div class="app">
+              <div class="app-head">
+                <span class="od-stat"><b>Régua de cobrança</b><span>Agência Norte · mensalidade de outubro</span></span>
+                <span class="app-act"><span class="nb"><svg class="od-icon ic" aria-hidden="true"><use href="#i-whats"/></svg>WhatsApp</span></span>
+              </div>
+              <div class="tl" data-tl style="--p:0">
+                <div class="tl-row" data-step style="--c:#3fcf8e"><span class="od-field"><em>D-3</em><strong>Lembrete enviado</strong></span><b class="od-nowrap">R$ 2.400,00</b></div>
+                <div class="tl-row" data-step style="--c:#3fcf8e"><span class="od-field"><em>D0</em><strong>Pix gerado</strong></span><b class="od-nowrap">R$ 2.400,00</b></div>
+                <div class="tl-row" data-step style="--c:#3b74e8"><span class="od-field"><em>D+2</em><strong>Cobrança no WhatsApp</strong></span><span class="tag">Pago</span></div>
+                <div class="tl-row" data-step style="--c:#ffffff40"><span class="od-field"><em>D+5</em><strong>Aviso de suspensão</strong></span><b class="od-nowrap">—</b></div>
+              </div>
+              <div class="rows">
+                <div style="--c:#3fcf8e"><span><i class="st" aria-hidden="true"></i>Agência Norte · Pix</span><b class="od-nowrap">R$ 3.500,00</b></div>
+                <div style="--c:#3b74e8"><span><i class="st" aria-hidden="true"></i>Studio Pixel · boleto</span><b class="od-nowrap">R$ 2.800,00</b></div>
+                <div style="--c:#3fcf8e"><span><i class="st" aria-hidden="true"></i>Grupo Vértice · cartão</span><b class="od-nowrap">R$ 6.000,00</b></div>
+              </div>
+            </div>
+            <div class="c-foot">
+              <button class="c-act" type="button" data-act="runtl"><svg class="od-icon ic" aria-hidden="true"><use href="#i-play"/></svg>Rodar a régua</button>
+              <span class="c-st" data-st role="status">Régua parada. Rode para ver os quatro avisos.</span>
+            </div>
+          </div>
+
+          <!-- aba 3 · IA operacional -->
+          <div class="c-pane" role="tabpanel" id="pane-ia" aria-labelledby="tab-ia" tabindex="0" hidden>
+            <div class="kn">
+              <p class="ask"><svg class="od-icon ic" aria-hidden="true"><use href="#i-spark"/></svg>Como faço o onboarding de um cliente novo?</p>
+              <div class="kn-empty" data-ia-empty>
+                <svg class="od-icon ic" aria-hidden="true"><use href="#i-book"/></svg>
+                <p>A base guarda os processos da agência. Toque em Perguntar para ver a resposta que o time de entrega recebe.</p>
+              </div>
+              <div class="ans" data-ia-ans hidden>
+                <p class="ttl">Onboarding de cliente · 3 passos</p>
+                <p><svg class="od-icon ic" aria-hidden="true"><use href="#i-check"/></svg>Envie o formulário de briefing em até 24 h.</p>
+                <p><svg class="od-icon ic" aria-hidden="true"><use href="#i-check"/></svg>Crie a pasta e o grupo do cliente.</p>
+                <p><svg class="od-icon ic" aria-hidden="true"><use href="#i-check"/></svg>Agende a call de kickoff com o gestor.</p>
+                <div class="src"><span>Processo · Onboarding v3</span><span>Checklist · Kickoff</span></div>
+              </div>
+              <div class="files">
+                <span><svg class="od-icon ic" aria-hidden="true"><use href="#i-file"/></svg>Onboarding de cliente</span>
+                <span><svg class="od-icon ic" aria-hidden="true"><use href="#i-file"/></svg>Relatório semanal</span>
+                <span><svg class="od-icon ic" aria-hidden="true"><use href="#i-file"/></svg>Troca de criativos</span>
+                <span><svg class="od-icon ic" aria-hidden="true"><use href="#i-file"/></svg>Cancelamento</span>
+              </div>
+            </div>
+            <div class="c-foot">
+              <button class="c-act" type="button" data-act="ask"><svg class="od-icon ic" aria-hidden="true"><use href="#i-spark"/></svg>Perguntar</button>
+              <span class="c-st" data-st role="status">Protótipo. Fica fora da primeira leva do white label.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ FAIXA DE NÚMEROS + INTEGRAÇÕES ════════════════════════════════ -->
+<section class="sec band" aria-label="Números e integrações">
+  <div class="wrap">
+    <div class="stats-panel">
+      <div class="stats reveal" data-stagger>
+        <div class="stat stat-hero">
+          <b class="num" data-to="10" data-pre="+R$ " data-suf=" mi">+R$ 10 mi</b>
+          <span>em tráfego gerenciado</span>
+        </div>
+        <div class="stat">
+          <b class="num" data-to="2300" data-pre="+">+2.300</b>
+          <span>clientes de serviço gerados</span>
+        </div>
+        <div class="stat stat-state">
+          <p class="pill on"><i aria-hidden="true"></i><b>2 módulos rodando</b><span>CRM e cobrança, na nossa agência</span></p>
+          <p class="pill soon"><i aria-hidden="true"></i><b>1 em construção</b><span>a IA operacional</span></p>
+        </div>
+      </div>
+    </div>
+    <div class="strip reveal" style="margin-top:var(--s6)">
+      <span>Funciona com o que sua agência já usa</span>
+      <b><svg class="od-icon ic" aria-hidden="true"><use href="#i-whats"/></svg>WhatsApp</b>
+      <b><svg class="od-icon ic" aria-hidden="true"><use href="#i-pix"/></svg>Pix e boleto (Asaas)</b>
+      <b><svg class="od-icon ic" aria-hidden="true"><use href="#i-chart"/></svg>Meta Ads</b>
+      <b><svg class="od-icon ic" aria-hidden="true"><use href="#i-cal"/></svg>Google Agenda</b>
+      <b><svg class="od-icon ic" aria-hidden="true"><use href="#i-zap"/></svg>Webhooks · n8n</b>
+    </div>
+  </div>
+</section>
+
+<!-- ══ POR QUE ASSIM ═════════════════════════════════════════════════ -->
+<section class="sec light" aria-labelledby="t-porque">
+  <div class="wrap">
+    <div class="head center reveal">
+      <h2 id="t-porque">Primeiro roda na nossa agência. Depois leva a sua marca.</h2>
+      <p class="lead">Software com o seu nome é mais um motivo para o cliente continuar com você. Por isso ele precisa funcionar antes de chegar até ele.</p>
+    </div>
+    <div class="grid g3">
+      <article class="card spot has-glare lift reveal">
+        <span class="glare" aria-hidden="true"></span>
+        <span class="ico"><svg class="od-icon ic" aria-hidden="true"><use href="#i-layers"/></svg></span>
+        <h3>O problema do white label comum</h3>
+        <p>O fornecedor nunca usou o sistema para vender nem para cobrar. Quem encontra as falhas é o seu cliente, com a sua marca na tela.</p>
+      </article>
+      <article class="card spot has-glare lift reveal">
+        <span class="glare" aria-hidden="true"></span>
+        <span class="ico"><svg class="od-icon ic" aria-hidden="true"><use href="#i-crm"/></svg></span>
+        <h3>O que já roda aqui</h3>
+        <p>O CRM e o sistema de cobrança foram construídos para a operação da Full10X e são usados nela. Você vê a tela, não a teoria.</p>
+      </article>
+      <article class="card spot has-glare lift reveal">
+        <span class="glare" aria-hidden="true"></span>
+        <span class="ico"><svg class="od-icon ic" aria-hidden="true"><use href="#i-clock"/></svg></span>
+        <h3>Por que lista, e não venda</h3>
+        <p>A versão com a sua marca só abre quando estiver pronta para o seu cliente usar. Até lá, mostramos o que roda e guardamos o seu lugar.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ══ MÓDULOS (BENTO) ═══════════════════════════════════════════════ -->
+<section class="sec glow" id="modulos" aria-labelledby="t-modulos">
+  <div class="wrap">
+    <div class="head center reveal">
+      <h2 id="t-modulos">O que já roda e o que ainda estamos construindo.</h2>
+      <p class="lead">A primeira leva do white label é o CRM e a cobrança. A IA operacional entra quando sair do protótipo.</p>
+    </div>
+    <div class="bento">
+
+      <article class="tile spot has-glare w4 reveal">
+        <span class="glare" aria-hidden="true"></span>
+        <span class="ico"><svg class="od-icon ic" aria-hidden="true"><use href="#i-crm"/></svg></span>
+        <h3>CRM</h3>
+        <p>Em uso na nossa operação. O comercial da agência vive aqui, do lead novo ao fechamento.</p>
+        <div class="chips">
+          <span class="chip-s on"><svg class="od-icon ic" aria-hidden="true"><use href="#i-check"/></svg>Pipeline por etapa</span>
+          <span class="chip-s on"><svg class="od-icon ic" aria-hidden="true"><use href="#i-check"/></svg>Formulário que pontua o lead</span>
+          <span class="chip-s on"><svg class="od-icon ic" aria-hidden="true"><use href="#i-check"/></svg>Tarefas do SDR e do closer</span>
+          <span class="chip-s on"><svg class="od-icon ic" aria-hidden="true"><use href="#i-check"/></svg>WhatsApp dentro do CRM</span>
+        </div>
+        <div class="art">
+          <div class="kb kb-4">
+            <div class="kb-col"><p>Novo<em class="num">18</em></p><div class="kb-list">
+              <article class="lc od-stat"><b>Agência Norte</b><span class="od-row"><span class="num od-nowrap">R$ 3.500/mês</span><em class="sc h">92</em></span></article>
+              <article class="lc od-stat"><b>Studio Pixel</b><span class="od-row"><span class="num od-nowrap">R$ 2.800/mês</span><em class="sc">78</em></span></article>
+            </div></div>
+            <div class="kb-col"><p>Qualificado<em class="num">9</em></p><div class="kb-list">
+              <article class="lc od-stat"><b>Lumen Digital</b><span class="od-row"><span class="num od-nowrap">R$ 4.200/mês</span><em class="sc">64</em></span></article>
+              <article class="lc od-stat"><b>Grupo Vértice</b><span class="od-row"><span class="num od-nowrap">R$ 6.000/mês</span><em class="sc h">88</em></span></article>
+            </div></div>
+            <div class="kb-col"><p>Proposta<em class="num">5</em></p><div class="kb-list">
+              <article class="lc od-stat hl"><b>Nexo Ads</b><span class="od-row"><span class="num od-nowrap">R$ 5.400/mês</span><em class="sc h">95</em></span></article>
+            </div></div>
+            <div class="kb-col"><p>Fechado<em class="num">7</em></p><div class="kb-list">
+              <article class="lc od-stat"><b>Atlas Growth</b><span class="od-row"><span class="num od-nowrap">R$ 4.800/mês</span><em class="sc h">90</em></span></article>
+              <article class="lc od-stat"><b>Orbe Mídia</b><span class="od-row"><span class="num od-nowrap">R$ 3.200/mês</span><em class="sc h">81</em></span></article>
+            </div></div>
+          </div>
+        </div>
+        <button class="more" type="button" data-pop data-pos="modulo-crm">Quero ver na demonstração<svg class="od-icon ic" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+      </article>
+
+      <article class="tile spot has-glare w2 reveal">
+        <span class="glare" aria-hidden="true"></span>
+        <span class="ico"><svg class="od-icon ic" aria-hidden="true"><use href="#i-pay"/></svg></span>
+        <h3>Sistema de cobrança</h3>
+        <p>Construído para a nossa agência, roda sobre o Asaas. Lembra e cobra o cliente pelo WhatsApp.</p>
+        <div class="chips">
+          <span class="chip-s on"><svg class="od-icon ic" aria-hidden="true"><use href="#i-check"/></svg>Régua de cobrança por WhatsApp</span>
+          <span class="chip-s on"><svg class="od-icon ic" aria-hidden="true"><use href="#i-check"/></svg>Integrado ao Asaas</span>
+          <span class="chip-s on"><svg class="od-icon ic" aria-hidden="true"><use href="#i-check"/></svg>Atraso acima de 30 dias sinalizado</span>
+        </div>
+        <div class="art">
+          <div class="tl" style="--p:.72">
+            <div class="tl-row on" style="--c:#3fcf8e"><span class="od-field"><em>D-3</em><strong>Lembrete enviado</strong></span><b class="od-nowrap">R$ 2.400,00</b></div>
+            <div class="tl-row on" style="--c:#3fcf8e"><span class="od-field"><em>D0</em><strong>Pix gerado</strong></span><b class="od-nowrap">R$ 2.400,00</b></div>
+            <div class="tl-row on" style="--c:#3b74e8"><span class="od-field"><em>D+2</em><strong>Cobrança no WhatsApp</strong></span><span class="tag">Pago</span></div>
+            <div class="tl-row" style="--c:#ffffff40"><span class="od-field"><em>D+5</em><strong>Aviso de suspensão</strong></span><b class="od-nowrap">—</b></div>
+          </div>
+        </div>
+        <button class="more" type="button" data-pop data-pos="modulo-pay">Quero ver na demonstração<svg class="od-icon ic" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+      </article>
+
+      <article class="tile spot has-glare w6 reveal">
+        <span class="glare" aria-hidden="true"></span>
+        <span class="ico"><svg class="od-icon ic" aria-hidden="true"><use href="#i-ops"/></svg></span>
+        <h3>IA operacional (em construção)</h3>
+        <p>Protótipo, fora da primeira leva do white label. Uma base com os processos da agência que responde as dúvidas do time de entrega.</p>
+        <div class="chips">
+          <span class="chip-s soon"><svg class="od-icon ic" aria-hidden="true"><use href="#i-clock"/></svg>Protótipo em teste</span>
+          <span class="chip-s"><svg class="od-icon ic" aria-hidden="true"><use href="#i-book"/></svg>Base de processos</span>
+          <span class="chip-s"><svg class="od-icon ic" aria-hidden="true"><use href="#i-users"/></svg>Responde o time</span>
+        </div>
+        <div class="art">
+          <div class="art-split">
+            <div class="kn">
+              <p class="ask"><svg class="od-icon ic" aria-hidden="true"><use href="#i-spark"/></svg>Como faço o onboarding de um cliente novo?</p>
+              <div class="ans">
+                <p><svg class="od-icon ic" aria-hidden="true"><use href="#i-check"/></svg>Envie o formulário de briefing em até 24 h.</p>
+                <p><svg class="od-icon ic" aria-hidden="true"><use href="#i-check"/></svg>Crie a pasta e o grupo do cliente.</p>
+                <p><svg class="od-icon ic" aria-hidden="true"><use href="#i-check"/></svg>Agende a call de kickoff com o gestor.</p>
+                <div class="src"><span>Processo · Onboarding v3</span><span>Checklist · Kickoff</span></div>
+              </div>
+            </div>
+            <div class="ans" style="background:#ffffff05">
+              <p class="ttl">Base de processos</p>
+              <p><svg class="od-icon ic" aria-hidden="true"><use href="#i-file"/></svg>Onboarding de cliente</p>
+              <p><svg class="od-icon ic" aria-hidden="true"><use href="#i-file"/></svg>Relatório semanal</p>
+              <p><svg class="od-icon ic" aria-hidden="true"><use href="#i-file"/></svg>Troca de criativos</p>
+              <p><svg class="od-icon ic" aria-hidden="true"><use href="#i-file"/></svg>Cancelamento</p>
+            </div>
+          </div>
+        </div>
+        <button class="more" type="button" data-pop data-pos="modulo-ops">Quero ver na demonstração<svg class="od-icon ic" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══ CONTRASTE ═════════════════════════════════════════════════════ -->
+<section class="sec light mist" id="contraste" aria-labelledby="t-contraste">
+  <div class="wrap">
+    <div class="head center reveal">
+      <h2 id="t-contraste">O problema do white label comum — e o que muda aqui.</h2>
+      <p class="lead">A diferença não está na tela. Está em quem usou o sistema antes de você colocar o seu nome nele.</p>
+    </div>
+    <div class="vs w900 mxa reveal">
+      <table>
+        <caption class="vh">Comparação entre o white label comum e o white label da Full10X</caption>
+        <thead>
+          <tr><th scope="col">Ponto</th><th scope="col">White label comum</th><th scope="col">Full10X</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">Quem usou o sistema primeiro</th>
+            <td class="bad" data-l="White label comum"><span><svg class="od-icon ic" aria-hidden="true"><use href="#i-plus"/></svg>O fornecedor nunca usou para vender nem para cobrar.</span></td>
+            <td class="good" data-l="Full10X"><b><svg class="od-icon ic" aria-hidden="true"><use href="#i-check"/></svg>O comercial da Full10X vive nele, do lead novo ao fechamento.</b></td>
+          </tr>
+          <tr>
+            <th scope="row">Quem encontra as falhas</th>
+            <td class="bad" data-l="White label comum"><span><svg class="od-icon ic" aria-hidden="true"><use href="#i-plus"/></svg>Seu cliente, com a sua marca na tela.</span></td>
+            <td class="good" data-l="Full10X"><b><svg class="od-icon ic" aria-hidden="true"><use href="#i-check"/></svg>A nossa operação, antes de o sistema chegar ao seu cliente.</b></td>
+          </tr>
+          <tr>
+            <th scope="row">O que você mostra na venda</th>
+            <td class="bad" data-l="White label comum"><span><svg class="od-icon ic" aria-hidden="true"><use href="#i-plus"/></svg>Uma tela de apresentação.</span></td>
+            <td class="good" data-l="Full10X"><b><svg class="od-icon ic" aria-hidden="true"><use href="#i-check"/></svg>O sistema rodando, na demonstração, do jeito que usamos.</b></td>
+          </tr>
+          <tr>
+            <th scope="row">Quando a sua marca entra</th>
+            <td class="bad" data-l="White label comum"><span><svg class="od-icon ic" aria-hidden="true"><use href="#i-plus"/></svg>Antes de o sistema estar pronto para o cliente usar.</span></td>
+            <td class="good" data-l="Full10X"><b><svg class="od-icon ic" aria-hidden="true"><use href="#i-check"/></svg>Só quando a versão estiver pronta. Até lá, você fica na lista.</b></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- ══ COMO FUNCIONA ═════════════════════════════════════════════════ -->
+<section class="sec glow" id="como" aria-labelledby="t-como">
+  <div class="wrap">
+    <div class="head center reveal">
+      <h2 id="t-como">Como funciona o acesso antecipado.</h2>
+      <p class="lead">Três passos, menos de um minuto para o primeiro.</p>
+    </div>
+    <ol class="grid g3" role="list">
+      <li class="card spot has-glare lift reveal">
+        <span class="glare" aria-hidden="true"></span>
+        <span class="ico n" aria-hidden="true">1</span>
+        <h3>Você responde 3 perguntas</h3>
+        <p>Contato, tamanho da carteira e o que quer revender primeiro. Leva menos de um minuto.</p>
+      </li>
+      <li class="card spot has-glare lift reveal">
+        <span class="glare" aria-hidden="true"></span>
+        <span class="ico n" aria-hidden="true">2</span>
+        <h3>O time mostra o sistema rodando</h3>
+        <p>O CRM e a cobrança como usamos na nossa operação, e como ficariam para os seus clientes.</p>
+      </li>
+      <li class="card spot has-glare lift reveal">
+        <span class="glare" aria-hidden="true"></span>
+        <span class="ico n" aria-hidden="true">3</span>
+        <h3>Quando abrir, você é chamado primeiro</h3>
+        <p>A Full10X faz a configuração com a sua marca. O preço que você cobra do seu cliente é decisão sua.</p>
+      </li>
+    </ol>
+    <div class="cta-row mid reveal">
+      <button class="btn btn-primary btn-m" type="button" data-pop data-pos="como">Pedir demonstração<svg class="od-icon ic ic-go" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+    </div>
+  </div>
+</section>
+
+<!-- ══ PARA QUEM ═════════════════════════════════════════════════════ -->
+<section class="sec light mist" id="para-quem" aria-labelledby="t-paraquem">
+  <div class="wrap">
+    <div class="head center reveal"><h2 id="t-paraquem">Para quem é a lista.</h2></div>
+    <div class="compare w900 mxa">
+      <div class="no reveal">
+        <h3><svg class="od-icon ic" aria-hidden="true"><use href="#i-plus"/></svg>Não é para você se</h3>
+        <ul>
+          <li><svg class="od-icon ic" aria-hidden="true"><use href="#i-plus"/></svg>Precisa do sistema com a sua marca funcionando este mês.</li>
+          <li><svg class="od-icon ic" aria-hidden="true"><use href="#i-plus"/></svg>Procura uma IA que atende e vende sozinha no WhatsApp.</li>
+          <li><svg class="od-icon ic" aria-hidden="true"><use href="#i-plus"/></svg>Ainda não tem clientes pagando todo mês.</li>
+        </ul>
+      </div>
+      <div class="yes reveal">
+        <h3><svg class="od-icon ic" aria-hidden="true"><use href="#i-check"/></svg>É para você se</h3>
+        <ul>
+          <li><svg class="od-icon ic" aria-hidden="true"><use href="#i-check"/></svg>Tem agência ou consultoria com clientes recorrentes.</li>
+          <li><svg class="od-icon ic" aria-hidden="true"><use href="#i-check"/></svg>Quer vender software junto com o serviço.</li>
+          <li><svg class="od-icon ic" aria-hidden="true"><use href="#i-check"/></svg>Prefere esperar a versão pronta a revender uma tela de apresentação.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ FECHAMENTO: GARANTIAS + PERGUNTAS + FORMULÁRIO ════════════════ -->
+<section class="sec glow up" aria-labelledby="t-cta">
+  <div class="wrap">
+    <div class="guarantees reveal" data-stagger>
+      <span class="od-stat gt"><svg class="od-icon ic" aria-hidden="true"><use href="#i-shield"/></svg><b>Entrar não custa nada</b><span>A lista e a demonstração são gratuitas. O preço do white label ainda não está definido.</span></span>
+      <span class="od-stat gt"><svg class="od-icon ic" aria-hidden="true"><use href="#i-layers"/></svg><b>Configuração por nossa conta</b><span>Você não precisa saber programar: a configuração é feita pela Full10X.</span></span>
+      <span class="od-stat gt"><svg class="od-icon ic" aria-hidden="true"><use href="#i-chart"/></svg><b>O preço ao seu cliente é seu</b><span>Você define quanto cobra do cliente final.</span></span>
+      <span class="od-stat gt"><svg class="od-icon ic" aria-hidden="true"><use href="#i-lock"/></svg><b>Dados separados por agência</b><span>Roda em nuvem com separação de dados conferida por teste automático. LGPD e backup por escrito antes de contrato.</span></span>
+    </div>
+    <div class="head center reveal" style="margin-bottom:clamp(40px,5vw,60px)">
+      <h2 id="t-cta">Veja o sistema antes de colocar o seu nome nele.</h2>
+      <p class="lead">Na demonstração você vê o CRM e a cobrança que rodam na nossa agência e tira as dúvidas sobre o white label.</p>
+      <div class="cta-row mid">
+        <button class="btn btn-primary btn-m" type="button" data-pop data-pos="fechamento">Pedir demonstração<svg class="od-icon ic ic-go" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+      </div>
+    </div>
+    <div class="faq w760 mxa" id="faq">
+        <details>
+          <summary>Já posso contratar o white label?<svg class="od-icon ic" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+          <p>Ainda não. Hoje o CRM e a cobrança rodam na nossa agência. Quem entra na lista vê o sistema na demonstração e é chamado primeiro quando a versão com a sua marca abrir.</p>
+        </details>
+        <details>
+          <summary>Quanto vai custar?<svg class="od-icon ic" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+          <p>O preço ainda não está definido. Entrar na lista e ver a demonstração não custa nada.</p>
+        </details>
+        <details>
+          <summary>Preciso saber programar?<svg class="od-icon ic" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+          <p>Não. A configuração é feita pela Full10X.</p>
+        </details>
+        <details>
+          <summary>Posso cobrar o que eu quiser do meu cliente?<svg class="od-icon ic" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+          <p>Sim. Você define o preço que cobra do seu cliente.</p>
+        </details>
+        <details>
+          <summary>Meus dados e os dos meus clientes ficam seguros?<svg class="od-icon ic" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+          <p>O CRM roda em nuvem e separa os dados de cada agência. Um teste automático no código confere essa separação. Os termos de privacidade (LGPD) e de backup vão por escrito antes de qualquer contrato.</p>
+        </details>
+        <details>
+          <summary>E a IA que atende o lead no WhatsApp?<svg class="od-icon ic" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+          <p>Não existe hoje, por isso fica fora do white label. Aqui só entra o que já roda.</p>
+        </details>
+      </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="mini-foot"><div class="wrap"><svg class="logo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 590 150" height="22" width="87" role="img" aria-label="Full10X"><g transform="scale(0.292969)"><defs><linearGradient id="ff10" gradientUnits="userSpaceOnUse" x1="273.5" y1="216.7" x2="238.5" y2="295.3"><stop offset="0" stop-color="#ffffff"/><stop offset="0.12" stop-color="#f1f5fa"/><stop offset="0.6" stop-color="#cdd7e4"/><stop offset="1" stop-color="#98a6ba"/></linearGradient><linearGradient id="bf10" gradientUnits="userSpaceOnUse" x1="234.5" y1="218.8" x2="277.5" y2="293.2"><stop offset="0" stop-color="#c9d3e0"/><stop offset="0.12" stop-color="#b3bfcf"/><stop offset="0.6" stop-color="#8692a6"/><stop offset="1" stop-color="#5d6880"/></linearGradient><mask id="mf10" maskUnits="userSpaceOnUse" x="0" y="0" width="512" height="512"><rect width="512" height="512" fill="#fff"/><polygon points="60.0,121.7 452.0,296.2 452.0,390.3 60.0,215.8" fill="#000" stroke="#000" stroke-width="24" stroke-linejoin="miter"/></mask></defs><polygon points="60.0,319.5 452.0,93.2 452.0,192.5 60.0,418.8" fill="url(#bf10)" mask="url(#mf10)"/><polygon points="60.0,121.7 452.0,296.2 452.0,390.3 60.0,215.8" fill="url(#ff10)"/></g><g transform="translate(182 118.75) scale(1.25)"><use href="#fx-word" fill="#f3f6fa"/></g></svg><span class="small">© <span data-ano>2026</span> Full10X. Todos os direitos reservados.</span><span class="small"><a href="#" rel="nofollow">Política de privacidade</a></span></div></footer>
+<div class="mbar"><button class="btn btn-primary" type="button" data-pop data-pos="barra-celular">Pedir demonstração<svg class="od-icon ic ic-go" aria-hidden="true"><use href="#i-arrow"/></svg></button></div>
+<script>
+/* ══════════════════════════════════════════════════════════════════════
+   FULL10X · comportamento da página
+   Controladores independentes. Cada um é montado dentro de um try: se um
+   falhar, os outros continuam ligados e nada fica sem comportamento.
+   ══════════════════════════════════════════════════════════════════════ */
+(function(){
+'use strict';
+var d=document,w=window,C=w.CONFIG||{};
+var RM=!!(w.matchMedia&&w.matchMedia('(prefers-reduced-motion: reduce)').matches);
+var HOVER=!!(w.matchMedia&&w.matchMedia('(hover:hover)').matches);
+var IO='IntersectionObserver' in w;
+var DRAFT=d.documentElement.classList.contains('draft');
+function $(s,r){return (r||d).querySelector(s)}
+function $$(s,r){return [].slice.call((r||d).querySelectorAll(s))}
+
+/* ── rastreio ─────────────────────────────────────────────────────── */
+var STD={Lead:1,CompleteRegistration:1,Schedule:1,ViewContent:1,SubmitApplication:1,Contact:1,PageView:1};
+function track(ev,p,id){
+  try{if(w.fbq){var o=id?{eventID:id}:undefined;STD[ev]?w.fbq('track',ev,p||{},o):w.fbq('trackCustom',ev,p||{},o)}}catch(e){}
+  try{(w.dataLayer=w.dataLayer||[]).push(Object.assign({event:ev,event_id:id||undefined,pagina:C.PAGINA},p||{}))}catch(e){}
+}
+w.fxTrack=track;
+function uid(){try{return crypto.randomUUID()}catch(e){return Date.now().toString(36)+Math.random().toString(36).slice(2)}}
+function cookie(n){var m=d.cookie.match(new RegExp('(?:^|; )'+n+'=([^;]*)'));return m?decodeURIComponent(m[1]):''}
+function sget(k){try{return sessionStorage.getItem(k)}catch(e){return null}}
+function sset(k,v){try{sessionStorage.setItem(k,v)}catch(e){}}
+
+/* número de WhatsApp só vale se for 55 + DDD + número e não for repetição */
+var WA=/^55\d{10,11}$/.test(C.WHATSAPP||'')&&!/^55(\d)\1{10,11}$/.test(C.WHATSAPP)&&!/^550{8,}/.test(C.WHATSAPP)?C.WHATSAPP:'';
+
+/* ── 1 · cabeçalho, ano, menu ──────────────────────────────────────── */
+function initChrome(){
+  $$('[data-ano]').forEach(function(e){e.textContent=new Date().getFullYear()});
+  $$('[data-wa]').forEach(function(a){if(!WA)a.hidden=true});
+
+  var top=$('.top');
+  if(top){
+    var ticking=false;
+    var onScroll=function(){
+      if(ticking)return;
+      ticking=true;
+      requestAnimationFrame(function(){top.classList.toggle('scrolled',w.scrollY>12);ticking=false});
+    };
+    w.addEventListener('scroll',onScroll,{passive:true});
+    onScroll();
+    if(HOVER&&!RM)top.addEventListener('pointermove',function(e){
+      top.style.setProperty('--gx',(e.clientX/Math.max(1,w.innerWidth)*100).toFixed(1)+'%');
+    },{passive:true});
+  }
+
+  var tgl=$('.nav-t'),nav=$('.nav');
+  if(tgl&&nav){
+    var close=function(){nav.classList.remove('open');tgl.setAttribute('aria-expanded','false')};
+    w.fxCloseNav=close;
+    tgl.addEventListener('click',function(){
+      var open=!nav.classList.contains('open');
+      nav.classList.toggle('open',open);
+      tgl.setAttribute('aria-expanded',open?'true':'false');
+      if(open){var a=$('a',nav);if(a)a.focus()}
+    });
+    d.addEventListener('keydown',function(e){
+      if(e.key==='Escape'&&nav.classList.contains('open')){close();tgl.focus()}
+    });
+    d.addEventListener('click',function(e){
+      if(!nav.classList.contains('open'))return;
+      if(nav.contains(e.target)||tgl.contains(e.target))return;
+      close();
+    });
+    if(w.matchMedia){
+      var mq=w.matchMedia('(min-width:941px)');
+      var onMQ=function(){if(mq.matches)close()};
+      mq.addEventListener?mq.addEventListener('change',onMQ):mq.addListener(onMQ);
+    }
+  }
+}
+
+/* ── 2 · entrada por rolagem ───────────────────────────────────────── */
+/* Todo bloco de conteudo entra desfocado. A marcacao so marca o que quer
+   tratar a mao; o resto e encontrado aqui, secao por secao. */
+var RV_SEL='.head,.card,.tile,.gt,.stat,.compare>div,.strip,.vs,.faq,'
+  +'.form-card,.proof-line,.cta-row,.stats,.bento,.grid,.guarantees,.mini-foot .wrap';
+function initReveal(){
+  $$('main section,footer').forEach(function(sec){
+    $$(RV_SEL,sec).forEach(function(el){
+      if(el.closest('.console'))return;
+      if(el.classList.contains('reveal'))return;
+      if(el.parentElement&&el.parentElement.closest('.reveal'))return;
+      if(el.querySelector('.reveal'))return;
+      if(!el.children.length)return;
+      el.classList.add('reveal');
+      if(el.children.length>1)el.setAttribute('data-stagger','');
+    });
+  });
+  var items=$$('.reveal');
+  if(!items.length)return;
+  items.forEach(function(el){
+    if(!el.hasAttribute('data-stagger'))return;
+    var k=0;
+    [].forEach.call(el.children,function(c){
+      if(c.classList.contains('fx-edge')||c.classList.contains('fx-orb'))return;
+      c.style.setProperty('--i',k++);
+    });
+  });
+  if(!IO){items.forEach(function(el){el.classList.add('on')});return}
+  var io=new IntersectionObserver(function(es){
+    es.forEach(function(e){
+      if(e.isIntersecting||e.boundingClientRect.top<0){e.target.classList.add('on');io.unobserve(e.target)}
+    });
+  },{rootMargin:'0px 0px -10% 0px'});
+  items.forEach(function(el){io.observe(el)});
+}
+
+/* ── 3 · barra fixa do celular ─────────────────────────────────────── */
+function initMbar(){
+  var mbar=$('.mbar');
+  if(!mbar)return;
+  d.body.classList.add('has-mbar');
+  var anchor=$('[data-hero-cta]');
+  if(!anchor||!IO){mbar.classList.add('show');return}
+  new IntersectionObserver(function(es){
+    var e=es[0];
+    mbar.classList.toggle('show',!e.isIntersecting&&e.boundingClientRect.top<0);
+  },{threshold:0}).observe(anchor);
+}
+
+/* ── 4 · seção ativa no menu ───────────────────────────────────────── */
+function initSpy(){
+  var links=$$('.nav a[href^="#"]');
+  if(!links.length||!IO)return;
+  var byId={},targets=[];
+  links.forEach(function(a){
+    var t=d.getElementById(a.getAttribute('href').slice(1));
+    if(t){byId[t.id]=a;targets.push(t)}
+  });
+  if(!targets.length)return;
+  var io=new IntersectionObserver(function(es){
+    es.forEach(function(e){
+      if(!e.isIntersecting)return;
+      links.forEach(function(a){a.removeAttribute('aria-current')});
+      var a=byId[e.target.id];
+      if(a)a.setAttribute('aria-current','true');
+    });
+  },{rootMargin:'-45% 0px -50% 0px'});
+  targets.forEach(function(t){io.observe(t)});
+}
+
+/* ── 5 · âncoras com rolagem suave (delegado do documento) ─────────── */
+function initGo(){
+  d.addEventListener('click',function(e){
+    var b=e.target.closest?e.target.closest('[data-go]'):null;
+    if(!b)return;
+    var g=b.dataset.go||'';
+    if(g.charAt(0)!=='#')return;
+    var t=d.querySelector(g);
+    if(!t)return;
+    e.preventDefault();
+    if(w.fxCloseNav)w.fxCloseNav();
+    t.scrollIntoView({behavior:RM?'auto':'smooth',block:'start'});
+    track('CliqueCTA',{destino:g,posicao:b.dataset.pos||''});
+    var f=t.querySelector('input:not([type=hidden]),select,textarea');
+    if(f&&HOVER)setTimeout(function(){try{f.focus({preventScroll:true})}catch(err){}},RM?0:640);
+  });
+}
+
+/* ── 6 · títulos palavra por palavra ──────────────────────────────── */
+function initSplit(){
+  var heads=$$('h1,h2').filter(function(h){
+    return !h.closest('.form-card,.done,.console')&&!h.querySelector('.w');
+  });
+  if(!heads.length)return;
+  heads.forEach(function(h){
+    h.setAttribute('aria-label',h.textContent.replace(/\s+/g,' ').trim());
+    var i=0;
+    (function walk(node){
+      [].slice.call(node.childNodes).forEach(function(c){
+        if(c.nodeType===3){
+          var frag=d.createDocumentFragment();
+          c.nodeValue.split(/(\s+)/).forEach(function(part){
+            if(!part)return;
+            if(/^\s+$/.test(part)){frag.appendChild(d.createTextNode(part));return}
+            var s=d.createElement('span');
+            s.className='w';
+            s.style.setProperty('--i',i++);
+            s.textContent=part;
+            frag.appendChild(s);
+          });
+          node.replaceChild(frag,c);
+        }else if(c.nodeType===1&&c.className.indexOf('w')!==0){
+          walk(c);
+        }
+      });
+    })(h);
+    h.classList.add('fx-split');
+  });
+  if(!IO){heads.forEach(function(h){h.classList.add('in')});return}
+  var io=new IntersectionObserver(function(es){
+    es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}});
+  },{rootMargin:'0px 0px -8% 0px'});
+  heads.forEach(function(h){io.observe(h)});
+}
+
+/* ── 7 · holofote que segue o ponteiro ─────────────────────────────── */
+function initGlare(){
+  if(!HOVER||RM)return;
+  $$('.has-glare').forEach(function(el){
+    el.addEventListener('pointermove',function(e){
+      var r=el.getBoundingClientRect();
+      if(!r.width||!r.height)return;
+      el.style.setProperty('--gx',((e.clientX-r.left)/r.width*100).toFixed(1)+'%');
+      el.style.setProperty('--gy',((e.clientY-r.top)/r.height*100).toFixed(1)+'%');
+    },{passive:true});
+  });
+}
+
+/* ── 8 · números que contam ────────────────────────────────────────── */
+var NF=w.Intl?new Intl.NumberFormat('pt-BR'):null;
+function fmtNum(v,kind){
+  var n=Math.round(v);
+  var s=NF?NF.format(n):String(n);
+  if(kind==='pct')return n+'%';
+  if(kind==='brl')return 'R$ '+s;
+  return s;
+}
+function countUp(el){
+  var to=parseFloat(el.dataset.to);
+  if(!isFinite(to))return;
+  var kind=el.dataset.fmt||'int',pre=el.dataset.pre||'',suf=el.dataset.suf||'';
+  var put=function(v){el.textContent=pre+fmtNum(v,kind)+suf};
+  if(RM){put(to);return}
+  el.classList.add('counting');
+  var t0=0,dur=1500;
+  requestAnimationFrame(function step(ts){
+    if(!t0)t0=ts;
+    var p=Math.min(1,(ts-t0)/dur),e=1-Math.pow(1-p,3);
+    put(to*e);
+    if(p<1){requestAnimationFrame(step);return}
+    put(to);
+    el.classList.remove('counting');
+    el.classList.add('settled');
+    setTimeout(function(){el.classList.remove('settled')},620);
+  });
+}
+
+/* Blocos em destaque: beneficios, prova social e os blocos que explicam o
+   produto recebem a mesma decoracao — fio degrade percorrendo a borda,
+   sombra com brilho e icone em movimento. O fio e injetado aqui para a
+   marcacao ficar limpa. A faixa de numeros conta quando entra na tela. */
+var FX_SEL='.card,.tile,.gt,.stat,.compare>div,.strip,.vs,.faq,.form-card';
+function initBlocks(){
+  $$(FX_SEL).forEach(function(el,i){
+    if(el.closest('.console')||el.classList.contains('fx-block'))return;
+    el.classList.add('fx-block');
+    el.style.setProperty('--e',i%7);
+    var line=d.createElement('i');
+    line.className='fx-edge';
+    line.setAttribute('aria-hidden','true');
+    el.insertBefore(line,el.firstChild);
+  });
+  var nums=$$('.stat b[data-to]');
+  if(!nums.length)return;
+  if(!IO){nums.forEach(countUp);return}
+  var anchor=nums[0].closest('.stats-panel')||nums[0];
+  var io=new IntersectionObserver(function(es){
+    if(!es[0].isIntersecting)return;
+    io.disconnect();
+    nums.forEach(function(b,k){setTimeout(function(){countUp(b)},k*150)});
+  },{threshold:.3});
+  io.observe(anchor);
+}
+
+/* 8c · movimento 3D dos blocos
+   O bloco inclina seguindo o ponteiro e sobe em Z com perspectiva propria,
+   ou seja, sai para fora da pagina. O conteudo interno desloca em camadas
+   de profundidade e o orbe de luz para de vagar para seguir a mao. No dedo,
+   o bloco afunda ao toque e volta com impulso. A leitura do retangulo e a
+   escrita das variaveis acontecem no mesmo quadro, por requestAnimationFrame.
+   O cartao do formulario fica de fora da inclinacao de proposito: inclinar
+   um formulario enquanto a pessoa mira um campo atrapalha o preenchimento. */
+var ORB_SEL='.card,.tile,.compare>div,.gt,.form-card,.vs,.faq,.stat,.console';
+var TILT_SEL='.card,.tile,.compare>div,.gt,.vs,.console';
+function initTilt(){
+  $$(ORB_SEL).forEach(function(el,i){
+    if(el.classList.contains('has-orb'))return;
+    el.classList.add('has-orb');
+    var orb=d.createElement('i');
+    orb.className='fx-orb';
+    orb.setAttribute('aria-hidden','true');
+    orb.style.setProperty('--ox',(2+(i%6)*8)+'%');
+    orb.style.setProperty('--oy',(-28+(i%4)*7)+'%');
+    el.insertBefore(orb,el.firstChild);
+  });
+
+  var els=$$(TILT_SEL);
+  if(!els.length)return;
+  els.forEach(function(el){el.classList.add('fx-3d')});
+  if(RM)return;
+
+  var frame=0,next=null;
+  function apply(){
+    frame=0;
+    var q=next;next=null;
+    if(!q)return;
+    var r=q.el.getBoundingClientRect();
+    if(!r.width||!r.height)return;
+    var px=(q.x-r.left)/r.width-.5,py=(q.y-r.top)/r.height-.5;
+    px=Math.max(-.5,Math.min(.5,px));
+    py=Math.max(-.5,Math.min(.5,py));
+    q.el.style.setProperty('--ry',(px*12).toFixed(2)+'deg');
+    q.el.style.setProperty('--rx',(-py*12).toFixed(2)+'deg');
+    q.el.style.setProperty('--px',px.toFixed(3));
+    q.el.style.setProperty('--py',py.toFixed(3));
+  }
+  function onMove(e){
+    var el=e.currentTarget;
+    next={el:el,x:e.clientX,y:e.clientY};
+    if(!el.classList.contains('tilting'))el.classList.add('tilting');
+    if(!frame)frame=requestAnimationFrame(apply);
+  }
+  function rest(e){
+    var el=e.currentTarget;
+    el.classList.remove('tilting');
+    el.classList.remove('pressing');
+    el.style.removeProperty('--rx');
+    el.style.removeProperty('--ry');
+    el.style.setProperty('--px',0);
+    el.style.setProperty('--py',0);
+  }
+  els.forEach(function(el){
+    if(HOVER){
+      el.addEventListener('pointermove',onMove,{passive:true});
+      el.addEventListener('pointerleave',rest,{passive:true});
+    }
+    el.addEventListener('pointerdown',function(){el.classList.add('pressing')},{passive:true});
+    ['pointerup','pointercancel','pointerleave'].forEach(function(t){
+      el.addEventListener(t,function(){el.classList.remove('pressing')},{passive:true});
+    });
+  });
+}
+
+/* ── 9 · console do produto ────────────────────────────────────────────
+   Três abas com teclado completo. Cada ação muda o estado de verdade e
+   os números são lidos de volta do próprio DOM, nunca fixados na mão. */
+function initConsole(){
+  var root=$('[data-console]');
+  if(!root)return;
+  var tabs=$$('.c-tab',root),bar=$('.c-tabs',root),panes={},played={};
+  tabs.forEach(function(t){
+    var p=d.getElementById(t.getAttribute('aria-controls'));
+    if(p)panes[t.dataset.pane]=p;
+  });
+  if(!tabs.length)return;
+
+  function play(name){
+    if(played[name])return;
+    played[name]=true;
+    if(name==='crm'&&panes.crm){
+      $$('.kpi b[data-to]',panes.crm).forEach(countUp);
+      var ch=$('.chart',panes.crm);
+      if(ch)ch.classList.add('in');
+    }
+  }
+
+  function select(name,moveFocus){
+    tabs.forEach(function(t){
+      var on=t.dataset.pane===name;
+      t.setAttribute('aria-selected',on?'true':'false');
+      t.tabIndex=on?0:-1;
+      var p=panes[t.dataset.pane];
+      if(p)p.hidden=!on;
+      if(on&&moveFocus)t.focus();
+    });
+    play(name);
+    track('ConsoleAba',{aba:name});
+  }
+
+  tabs.forEach(function(t){t.addEventListener('click',function(){select(t.dataset.pane,false)})});
+  if(bar)bar.addEventListener('keydown',function(e){
+    var i=tabs.indexOf(d.activeElement);
+    if(i<0)return;
+    var n=-1;
+    if(e.key==='ArrowRight')n=(i+1)%tabs.length;
+    else if(e.key==='ArrowLeft')n=(i-1+tabs.length)%tabs.length;
+    else if(e.key==='Home')n=0;
+    else if(e.key==='End')n=tabs.length-1;
+    else return;
+    e.preventDefault();
+    select(tabs[n].dataset.pane,true);
+  });
+
+  /* ---- aba CRM: mover a proposta e recontar as colunas ---- */
+  var crm=panes.crm;
+  if(crm){
+    var advBtn=$('[data-act="advance"]',crm),advSt=$('[data-st]',crm);
+    var colProp=$('[data-col="proposta"]',crm),colFech=$('[data-col="fechado"]',crm);
+    var recount=function(){
+      $$('.kb-col',crm).forEach(function(col){
+        var n=$$('.lc',col).length;
+        var c=$('[data-count]',col);
+        if(c)c.textContent=n;
+        var empty=$('[data-empty]',col);
+        if(empty)empty.hidden=n>0;
+      });
+    };
+    var syncAdv=function(){
+      var n=colProp?$$('.lc',colProp).length:0;
+      if(advBtn)advBtn.disabled=n===0;
+      if(advSt){
+        advSt.textContent=n
+          ?(n+' proposta'+(n>1?'s':'')+' aguardando decisão.')
+          :'Nenhuma proposta aberta. Pipeline fechado no mês.';
+        advSt.classList.toggle('done',n===0);
+      }
+    };
+    if(advBtn&&colProp&&colFech)advBtn.addEventListener('click',function(){
+      var card=$('.lc',colProp),dest=$('[data-list]',colFech);
+      if(!card||!dest)return;
+      var apply=function(){
+        dest.insertBefore(card,dest.firstChild);
+        card.classList.remove('hl');
+        recount();
+        syncAdv();
+      };
+      if(!RM&&d.startViewTransition){try{d.startViewTransition(apply)}catch(e){apply()}}
+      else apply();
+      track('ConsoleAvancoLead',{});
+    });
+    recount();
+    syncAdv();
+  }
+
+  /* ---- aba Cobrança: rodar a régua passo a passo ---- */
+  var pay=panes.pay;
+  if(pay){
+    var tl=$('[data-tl]',pay),rows=$$('[data-step]',pay);
+    var runBtn=$('[data-act="runtl"]',pay),runSt=$('[data-st]',pay),timer=null;
+    var label=function(el,txt){
+      if(!el)return;
+      var t=el.lastChild;
+      if(t&&t.nodeType===3)t.nodeValue=txt;else el.textContent=txt;
+    };
+    var settle=function(){
+      if(runBtn){runBtn.disabled=false;label(runBtn,'Rodar de novo')}
+      if(runSt){runSt.textContent='Régua concluída · pago no D+2, sem aviso de suspensão.';runSt.classList.add('done')}
+    };
+    var reset=function(){
+      rows.forEach(function(r){r.classList.remove('on')});
+      if(tl)tl.style.setProperty('--p',0);
+      if(runSt){runSt.textContent='Régua parada. Rode para ver os quatro avisos.';runSt.classList.remove('done')}
+    };
+    if(runBtn&&rows.length)runBtn.addEventListener('click',function(){
+      if(timer)return;
+      reset();
+      track('ConsoleRegua',{});
+      if(RM){
+        rows.forEach(function(r){r.classList.add('on')});
+        if(tl)tl.style.setProperty('--p',1);
+        settle();
+        return;
+      }
+      runBtn.disabled=true;
+      var i=0;
+      var tick=function(){
+        rows[i].classList.add('on');
+        if(tl)tl.style.setProperty('--p',((i+1)/rows.length).toFixed(3));
+        i++;
+        if(i<rows.length)timer=setTimeout(tick,620);
+        else{timer=null;settle()}
+      };
+      tick();
+    });
+  }
+
+  /* ---- aba IA: resposta e estado vazio nunca aparecem juntos ---- */
+  var ia=panes.ia;
+  if(ia){
+    var iaEmpty=$('[data-ia-empty]',ia),iaAns=$('[data-ia-ans]',ia);
+    var iaBtn=$('[data-act="ask"]',ia),iaSt=$('[data-st]',ia);
+    if(iaBtn&&iaAns&&iaEmpty)iaBtn.addEventListener('click',function(){
+      var showing=!iaAns.hidden;
+      iaAns.hidden=showing;
+      iaEmpty.hidden=!showing;
+      var t=iaBtn.lastChild;
+      var txt=showing?'Perguntar':'Limpar resposta';
+      if(t&&t.nodeType===3)t.nodeValue=txt;else iaBtn.textContent=txt;
+      if(iaSt){
+        iaSt.textContent=showing
+          ?'Protótipo. Fica fora da primeira leva do white label.'
+          :'Resposta montada a partir da base de processos da agência.';
+        iaSt.classList.toggle('done',!showing);
+      }
+      if(!showing)track('ConsoleIA',{});
+    });
+  }
+
+  if(IO){
+    var io=new IntersectionObserver(function(es){
+      if(es[0].isIntersecting){play('crm');io.disconnect()}
+    },{threshold:.2});
+    io.observe(root);
+  }else play('crm');
+}
+
+/* ── 10 · formulário em etapas ─────────────────────────────────────── */
+function initForms(){
+  var forms=$$('form.fx-form');
+  if(!forms.length)return;
+
+  forms.forEach(function(form){
+    var steps=$$('fieldset[data-step]',form),N=steps.length;
+    if(!N)return;
+    var cur=1,started=false,sentParcial=false,enviado=false,pointer=false,pid=uid();
+    var card=form.closest('.form-card');
+    var prog=card?$('.prog i',card):null,progT=card?$('.prog-t',card):null;
+    var next=$('[data-next]',form),back=$('[data-back]',form),navf=$('.nav-f',form);
+
+    function vals(){var o={};new FormData(form).forEach(function(v,k){o[k]=String(v).trim()});return o}
+    function label(el,txt){
+      if(!el)return;
+      var t=el.firstChild;
+      if(t&&t.nodeType===3)t.nodeValue=txt;else el.textContent=txt;
+    }
+    function show(n){
+      cur=n;
+      steps.forEach(function(f){f.hidden=+f.dataset.step!==n});
+      if(back)back.hidden=n===1;
+      label(next,n===N?(form.dataset.final||'Enviar'):'Continuar');
+      if(prog)prog.style.setProperty('--p',(n/N).toFixed(3));
+      if(progT)progT.textContent=N>1?('Pergunta '+n+' de '+N):'';
+    }
+    function msg(n,t){var e=$('.err',steps[n-1]);if(e)e.textContent=t||''}
+    function shake(el){
+      if(!el||RM)return;
+      el.classList.remove('shake');
+      void el.offsetWidth;
+      el.classList.add('shake');
+      setTimeout(function(){el.classList.remove('shake')},520);
+    }
+    function fieldOk(i){
+      var v=i.value.trim();
+      if(i.hasAttribute('required')&&!v)return false;
+      if(!v)return true;
+      if(i.type==='email')return /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v);
+      if(i.type==='tel')return /^[1-9]\d(9\d{8}|[2-5]\d{7})$/.test(v.replace(/\D/g,''));
+      return true;
+    }
+    function valid(n){
+      var f=steps[n-1],bad=null;
+      msg(n,'');
+      $$('input[required],textarea[required],select[required]',f).forEach(function(i){
+        if(bad||i.type==='radio')return;
+        var ok=fieldOk(i);
+        i.setAttribute('aria-invalid',ok?'false':'true');
+        if(!ok)bad=i;
+      });
+      if(bad){
+        msg(n,bad.dataset.err||'Confira este campo.');
+        shake(bad.closest('.fld')||f);
+        bad.focus();
+        return false;
+      }
+      var groups={};
+      $$('input[type=radio][required]',f).forEach(function(r){groups[r.name]=1});
+      for(var g in groups){
+        if(!$('input[name="'+g+'"]:checked',f)){
+          msg(n,'Escolha uma opção.');
+          var a=$('input[name="'+g+'"]',f);
+          if(a){shake(a.closest('.opt')||f);a.focus()}
+          return false;
+        }
+      }
+      return true;
+    }
+    function score(){var s=0;$$('input:checked',form).forEach(function(r){s+=+r.dataset.s||0});return s}
+    function payload(status){
+      var o=vals();
+      delete o.empresa_site;
+      Object.keys(o).forEach(function(k){o[k]=o[k].slice(0,500)});
+      if(w.fxAttr)Object.assign(o,w.fxAttr());
+      var fbclid=o.fbclid;
+      o.fbp=cookie('_fbp');
+      o.fbc=cookie('_fbc')||(fbclid?'fb.1.'+Date.now()+'.'+fbclid:'');
+      o.status=status;
+      o.lead_id=pid;
+      o.pagina=C.PAGINA;
+      o.funil=form.dataset.funil||C.PAGINA;
+      o.url=location.href.split('#')[0];
+      o.data=new Date().toISOString();
+      return o;
+    }
+    function post(o){
+      if(!C.WEBHOOK_URL)return Promise.resolve('demo');
+      var ac=w.AbortController?new AbortController():null;
+      var tm=ac?setTimeout(function(){ac.abort()},10000):null;
+      return fetch(C.WEBHOOK_URL,{
+        method:'POST',mode:'no-cors',
+        headers:{'Content-Type':'text/plain;charset=UTF-8'},
+        body:JSON.stringify(o),keepalive:true,
+        signal:ac?ac.signal:undefined
+      }).then(function(r){if(tm)clearTimeout(tm);return r})
+        .catch(function(err){if(tm)clearTimeout(tm);throw err});
+    }
+    function parcial(){
+      if(sentParcial)return;
+      sentParcial=true;
+      if(vals().empresa_site)return;
+      post(payload('parcial')).catch(function(){});
+      track('LeadParcial',{funil:form.dataset.funil});
+    }
+    function go(){
+      if(!valid(cur))return;
+      if($('input[type=tel],input[type=email]',steps[cur-1]))parcial();
+      if(cur<N){
+        track('EtapaFormulario',{etapa:cur,funil:form.dataset.funil});
+        show(cur+1);
+      }else submit();
+    }
+    function submit(){
+      if(enviado)return;
+      enviado=true;
+      var o=payload('completo');
+      if(new FormData(form).get('empresa_site'))return finish(true,o);
+      var s=score();
+      var corte=form.dataset.corte?+form.dataset.corte:null;
+      var qual=corte===null?true:s>=corte;
+      var id=uid();
+      o.pontuacao=s;o.qualificado=qual;o.event_id=id;
+      if(next){next.disabled=true;next.setAttribute('aria-busy','true')}
+      post(o).then(function(){
+        track(form.dataset.evento||'Lead',{funil:o.funil,pontuacao:s},id);
+        if(corte!==null&&qual)track('LeadQualificado',{funil:o.funil,pontuacao:s},'q-'+id);
+        finish(qual,o);
+      }).catch(function(){
+        enviado=false;
+        finish(null,o);
+      }).then(function(){
+        if(next){next.disabled=false;next.removeAttribute('aria-busy')}
+      });
+    }
+    function finish(qual,o){
+      if(navf)navf.hidden=true;
+      steps.forEach(function(f){f.hidden=true});
+      var pv=$('.privacy',form);
+      if(pv)pv.hidden=true;
+      if(prog)prog.style.setProperty('--p',1);
+      if(progT)progT.textContent='Concluído';
+      var key=qual===null?'fail':(qual?'ok':'nok');
+      var box=$('[data-done="'+key+'"]',form)||$('[data-done="ok"]',form);
+      if(!box)return;
+      box.hidden=false;
+      box.setAttribute('tabindex','-1');
+      try{box.focus({preventScroll:true})}catch(e){box.focus()}
+      var cal=$('[data-calendly]',box);
+      if(cal)calendly(cal,o);
+      var wa=$('[data-wa]',box);
+      if(wa){
+        if(WA){
+          wa.hidden=false;
+          wa.href='https://wa.me/'+WA+'?text='+encodeURIComponent('Olá! Acabei de preencher o formulário do white label.');
+        }else wa.hidden=true;
+      }
+    }
+    function retry(){
+      enviado=false;
+      $$('[data-done]',form).forEach(function(b){b.hidden=true});
+      if(navf)navf.hidden=false;
+      var pv=$('.privacy',form);
+      if(pv)pv.hidden=false;
+      show(N);
+    }
+
+    form.addEventListener('pointerdown',function(){pointer=true});
+    form.addEventListener('keydown',function(){pointer=false},true);
+    $$('[data-retry]',form).forEach(function(b){b.addEventListener('click',retry)});
+    if(next)next.addEventListener('click',go);
+    if(back)back.addEventListener('click',function(){if(cur>1)show(cur-1)});
+    form.addEventListener('submit',function(e){e.preventDefault();go()});
+    form.addEventListener('keydown',function(e){
+      if(e.key==='Enter'&&e.target.tagName==='INPUT'&&e.target.type!=='radio'){e.preventDefault();go()}
+    });
+    form.addEventListener('focusin',function(){
+      if(started)return;
+      started=true;
+      track('AbriuFormulario',{funil:form.dataset.funil});
+    });
+    /* validação ao sair do campo, não a cada tecla */
+    form.addEventListener('focusout',function(e){
+      var i=e.target;
+      if(!i||i.tagName!=='INPUT'||i.type==='radio'||i.name==='empresa_site')return;
+      if(!i.value.trim()){i.removeAttribute('aria-invalid');return}
+      var ok=fieldOk(i);
+      i.setAttribute('aria-invalid',ok?'false':'true');
+      msg(cur,ok?'':(i.dataset.err||'Confira este campo.'));
+    });
+    /* etapa só de opções avança sozinha quando escolhida com o dedo ou o mouse */
+    form.addEventListener('change',function(e){
+      if(e.target.type!=='radio'||!pointer)return;
+      var fs=e.target.closest?e.target.closest('fieldset'):null;
+      if(!fs||$('textarea,input:not([type=radio]):not([type=hidden])',fs))return;
+      setTimeout(function(){if(+fs.dataset.step===cur)go()},260);
+    });
+    /* máscara do telefone */
+    $$('input[type=tel]',form).forEach(function(i){
+      i.addEventListener('input',function(){
+        var v=i.value.replace(/\D/g,'').slice(0,11);
+        i.value=v.length>10?'('+v.slice(0,2)+') '+v.slice(2,7)+'-'+v.slice(7)
+          :v.length>6?'('+v.slice(0,2)+') '+v.slice(2,6)+'-'+v.slice(6)
+          :v.length>2?'('+v.slice(0,2)+') '+v.slice(2):v;
+      });
+    });
+
+    show(1);
+  });
+
+  /* confirmação de agendamento vinda do Calendly */
+  w.addEventListener('message',function(e){
+    if(e.origin!=='https://calendly.com')return;
+    if(!e.data||e.data.event!=='calendly.event_scheduled')return;
+    track('Schedule',{funil:C.PAGINA});
+    if(C.POS_AGENDAMENTO_URL)setTimeout(function(){location.href=C.POS_AGENDAMENTO_URL},1500);
+  });
+}
+
+/* ── 11 · agenda (Calendly) ────────────────────────────────────────── */
+function calendly(el,o){
+  var url=C.CALENDLY_URL;
+  el.textContent='';
+  if(!url){
+    /* sem agenda configurada: confirmação em texto, sem evento Schedule */
+    var p=d.createElement('p');
+    p.className='cal-txt';
+    p.textContent='Recebemos seus dados. O time fala com você em até 24 horas úteis.';
+    el.appendChild(p);
+    if(DRAFT){
+      var ph=d.createElement('div');
+      ph.className='cal-ph';
+      ph.textContent='Rascunho: preencha CALENDLY_URL no bloco CONFIG para mostrar a agenda aqui.';
+      el.appendChild(ph);
+    }
+    return;
+  }
+  var u=url+(url.indexOf('?')>-1?'&':'?')+'hide_gdpr_banner=1'
+    +'&name='+encodeURIComponent(o.nome||'')
+    +'&email='+encodeURIComponent(o.email||'')
+    +'&a1='+encodeURIComponent(o.whatsapp||'')
+    +'&utm_source='+encodeURIComponent(o.utm_source||'')
+    +'&utm_campaign='+encodeURIComponent(o.utm_campaign||'');
+  el.classList.add('cal');
+  var box=d.createElement('div');
+  box.className='calendly-inline-widget';
+  box.setAttribute('data-url',u);
+  box.style.minWidth='280px';
+  box.style.height='680px';
+  el.appendChild(box);
+  var s=d.createElement('script');
+  s.src='https://assets.calendly.com/assets/external/widget.js';
+  s.async=true;
+  d.body.appendChild(s);
+}
+
+/* 12b · popup de qualificacao
+   Dialogo nativo: o navegador cuida do foco preso, da camada e da tecla Esc.
+   Fecha por Esc, clique no fundo, botao de fechar e botao voltar do celular.
+   O voltar e sinalizado para o backredirect nao levar a pessoa embora
+   quando ela so quis fechar o popup. */
+function initPop(){
+  var pop=d.getElementById('pop');
+  if(!pop)return;
+  var origem=null;
+  function abrir(src){
+    if(pop.open)return;
+    origem=src||d.activeElement;
+    if(pop.showModal)pop.showModal();else pop.setAttribute('open','');
+    d.documentElement.classList.add('pop-on');
+    try{history.pushState({pop:1},'',location.href)}catch(e){}
+    var campo=pop.querySelector('fieldset:not([hidden]) input:not([type=hidden])');
+    setTimeout(function(){if(campo)try{campo.focus({preventScroll:true})}catch(e){}},RM?0:280);
+    track('AbriuPopup',{origem:(src&&src.dataset&&src.dataset.pos)||''});
+  }
+  function fechar(){
+    if(!pop.open)return;
+    d.documentElement.classList.remove('pop-on');
+    if(pop.close)pop.close();else pop.removeAttribute('open');
+    if(origem&&origem.isConnected)try{origem.focus({preventScroll:true})}catch(e){}
+  }
+  w.fxAbrirPopup=abrir;
+  d.addEventListener('click',function(e){
+    if(!e.target.closest)return;
+    var b=e.target.closest('[data-pop]');
+    if(b){e.preventDefault();abrir(b);return}
+    if(e.target.closest('[data-pop-close]')){e.preventDefault();fechar()}
+  });
+  pop.addEventListener('click',function(e){if(e.target===pop)fechar()});
+  pop.addEventListener('cancel',function(e){e.preventDefault();fechar()});
+  w.addEventListener('popstate',function(){if(pop.open){w.fxPopBack=1;fechar()}});
+}
+
+/* 12c · intencao de saida
+   O popup abre sozinho quando a pessoa sinaliza que vai embora. No
+   computador, quando o ponteiro deixa a pagina pela borda de cima, na
+   direcao das abas. No celular nao existe ponteiro, entao o sinal e a
+   rolagem rapida para cima perto do topo — o gesto de quem vai buscar a
+   barra de endereco. O botao voltar nao e usado aqui: ele ja pertence ao
+   backredirect e a fechar o popup.
+   Travas para nao incomodar: uma vez por sessao, nunca nos primeiros 6
+   segundos, nunca antes de a pessoa ter lido 15% da pagina, nunca com o
+   popup aberto e nunca depois de o formulario ter sido enviado.
+   Para desligar, ponha POPUP_SAIDA:0 no bloco CONFIG do topo. */
+function initExit(){
+  var pop=d.getElementById('pop');
+  if(!pop||!w.fxAbrirPopup)return;
+  if(String(C.POPUP_SAIDA)==='0')return;
+  if(sget('fx_saida'))return;
+  var nasceu=Date.now(),ESPERA=6000,LIDO=.15;
+  function leuOBastante(){
+    var alt=Math.max(1,d.documentElement.scrollHeight-w.innerHeight);
+    return (w.scrollY/alt)>=LIDO;
+  }
+  function pode(){
+    if(pop.open)return false;
+    if(Date.now()-nasceu<ESPERA)return false;
+    if(sget('fx_saida'))return false;
+    if(pop.querySelector('[data-done]:not([hidden])'))return false;
+    return leuOBastante();
+  }
+  function disparar(motivo){
+    if(!pode())return;
+    sset('fx_saida','1');
+    track('PopupSaida',{motivo:motivo});
+    w.fxAbrirPopup(null);
+  }
+  if(HOVER){
+    d.addEventListener('mouseout',function(e){
+      if(e.relatedTarget||e.toElement)return;
+      if(e.clientY>0)return;
+      disparar('ponteiro-topo');
+    });
+  }else{
+    var ultimoY=w.scrollY,ultimoT=Date.now();
+    w.addEventListener('scroll',function(){
+      var y=w.scrollY,agora=Date.now(),dt=agora-ultimoT;
+      if(dt<40)return;
+      var vel=(ultimoY-y)/dt;
+      ultimoY=y;ultimoT=agora;
+      if(vel>1.1&&y<420)disparar('rolagem-topo');
+    },{passive:true});
+  }
+}
+
+/* ── 12 · backredirect ─────────────────────────────────────────────── */
+function initBack(){
+  if(!C.BACK_URL||sget('fx_back'))return;
+  if(d.referrer&&d.referrer.indexOf(C.BACK_URL.replace(/\/$/,''))>-1)return;
+  try{
+    var q=w.fxUTM?w.fxUTM():{};
+    var qs=Object.keys(q).map(function(k){return encodeURIComponent(k)+'='+encodeURIComponent(q[k])}).join('&');
+    var bk=C.BACK_URL+(qs?(C.BACK_URL.indexOf('?')>-1?'&':'?')+qs:'');
+    history.pushState({fx:1},'',location.href);
+    w.addEventListener('popstate',function(){
+      if(w.fxPopBack){w.fxPopBack=0;return}
+      sset('fx_back','1');
+      track('BackRedirect',{destino:C.BACK_URL});
+      location.replace(bk);
+    });
+  }catch(e){}
+}
+
+/* ── montagem ──────────────────────────────────────────────────────── */
+function boot(){
+  [initBlocks,initTilt,initChrome,initReveal,initMbar,initSpy,initGo,initSplit,initGlare,initConsole,initForms,initPop,initExit,initBack]
+    .forEach(function(fn){
+      try{fn()}catch(e){if(DRAFT&&w.console&&w.console.warn)w.console.warn('[full10x] '+fn.name+' falhou:',e)}
+    });
+}
+if(d.readyState==='loading')d.addEventListener('DOMContentLoaded',boot);else boot();
+})();
+</script>
+<!-- 🔗 POPUP DE QUALIFICACAO: todos os botoes de acao da pagina abrem este
+     dialogo. Seis telas, uma pergunta por vez. O fundo escurece e desfoca. -->
+<dialog class="pop" id="pop" aria-label="Pedir demonstração">
+  <div class="form-card has-glare">
+      <span class="glare" aria-hidden="true"></span>
+      <div class="fh">
+        <b>Peça sua demonstração</b>
+        <span><svg class="od-icon ic" aria-hidden="true"><use href="#i-lock"/></svg>Seguro · 1 min</span>
+      </div>
+      <div class="prog" aria-hidden="true"><i></i></div>
+      <span class="prog-t" aria-live="polite"></span>
+      <form class="fx-form" novalidate data-funil="software-whitelabel" data-corte="7" data-final="Pedir demonstração" data-evento="Lead">
+        <div class="hp" aria-hidden="true"><label>Não preencha<input type="text" name="empresa_site" tabindex="-1" autocomplete="off"></label></div>
+        <noscript><p class="err">Ative o JavaScript para enviar este formulário.</p></noscript>
+<fieldset data-step="1"><legend>Seu contato</legend><p class="hint">Para o time falar com você sobre a demonstração.</p><div class="fld"><label for="f-nome">Seu nome</label><input id="f-nome" name="nome" type="text" placeholder="" required autocomplete="given-name" data-err="Escreva seu nome."></div><div class="fld"><label for="f-email">E-mail</label><input id="f-email" name="email" type="email" placeholder="voce@agencia.com" required autocomplete="email" data-err="Confira o e-mail."></div><div class="fld"><label for="f-whatsapp">WhatsApp com DDD</label><input id="f-whatsapp" name="whatsapp" type="tel" placeholder="(11) 91234-5678" required autocomplete="tel-national" data-err="Confira o WhatsApp: DDD + número." inputmode="tel"></div><div class="fld"><label for="f-empresa">Nome da agência ou consultoria</label><input id="f-empresa" name="empresa" type="text" placeholder="" required data-err="Escreva o nome da empresa."></div><p class="err" role="alert"></p></fieldset><fieldset data-step="2" hidden><legend>Você já tem clientes pagando todo mês?</legend><p class="hint">A recorrência é o que faz o software fazer sentido para você.</p><div class="opts"><label class="opt"><input type="radio" name="recorrencia" value="sim" data-s="3" required>Sim, todo mês</label><label class="opt"><input type="radio" name="recorrencia" value="as-vezes" data-s="2" required>Às vezes, por projeto</label><label class="opt"><input type="radio" name="recorrencia" value="nao" data-s="0" required>Ainda não</label></div><p class="err" role="alert"></p></fieldset><fieldset data-step="3" hidden><legend>Quantos clientes você atende hoje?</legend><p class="hint">Ajuda a mostrar o sistema no volume da sua carteira.</p><div class="opts"><label class="opt"><input type="radio" name="clientes" value="ate-10" data-s="1" required>Até 10</label><label class="opt"><input type="radio" name="clientes" value="11-30" data-s="2" required>11 a 30</label><label class="opt"><input type="radio" name="clientes" value="31-100" data-s="3" required>31 a 100</label><label class="opt"><input type="radio" name="clientes" value="100+" data-s="3" required>Mais de 100</label></div><p class="err" role="alert"></p></fieldset><fieldset data-step="4" hidden><legend>O que você quer revender primeiro?</legend><p class="hint">Escolha o principal. O resto entra na conversa.</p><div class="opts"><label class="opt"><input type="radio" name="modulo" value="crm" data-s="1" required>CRM</label><label class="opt"><input type="radio" name="modulo" value="pagamento" data-s="1" required>Sistema de cobrança (régua por WhatsApp)</label><label class="opt"><input type="radio" name="modulo" value="ia-op" data-s="1" required>IA operacional (em construção)</label><label class="opt"><input type="radio" name="modulo" value="ia-com" data-s="1" required>IA comercial (ainda não existe)</label><label class="opt"><input type="radio" name="modulo" value="todos" data-s="2" required>CRM e cobrança juntos</label></div><p class="err" role="alert"></p></fieldset><fieldset data-step="5" hidden><legend>Quando quer começar a oferecer?</legend><p class="hint">Serve para o time saber a ordem da fila.</p><div class="opts"><label class="opt"><input type="radio" name="prazo" value="na-abertura" data-s="3" required>Assim que abrir</label><label class="opt"><input type="radio" name="prazo" value="3-meses" data-s="2" required>Nos próximos 3 meses</label><label class="opt"><input type="radio" name="prazo" value="explorando" data-s="1" required>Só explorando por agora</label></div><p class="err" role="alert"></p></fieldset><fieldset data-step="6" hidden><legend>Quantas pessoas no seu time comercial?</legend><p class="hint">Última pergunta. Define como mostramos o CRM na demonstração.</p><div class="opts"><label class="opt"><input type="radio" name="time" value="so-voce" data-s="1" required>Só você</label><label class="opt"><input type="radio" name="time" value="2-5" data-s="2" required>2 a 5 pessoas</label><label class="opt"><input type="radio" name="time" value="5+" data-s="3" required>Mais de 5</label></div><p class="err" role="alert"></p></fieldset>
+            <div class="nav-f">
+          <button type="button" class="back" data-back hidden>Voltar</button>
+          <button type="button" class="btn btn-primary on-light" data-next style="margin-left:auto">Continuar</button>
+        </div>
+        <p class="privacy"><svg class="od-icon ic" aria-hidden="true"><use href="#i-lock"/></svg><span>Usamos seus dados só para responder a este pedido (LGPD). Sem spam. <a href="#" rel="nofollow">Política de privacidade</a></span></p>
+        <div class="done" data-done="ok" hidden>
+          <div class="ok"><svg class="od-icon ic" aria-hidden="true"><use href="#i-check"/></svg></div>
+          <h3>Vamos montar sua demonstração.</h3>
+          <p>O time fala com você em até 24 horas úteis.</p>
+          <div data-calendly></div>
+          <a class="btn btn-ghost" style="width:100%;margin-top:10px" data-wa href="#" target="_blank" rel="noopener noreferrer" hidden>Ou fale pelo WhatsApp</a>
+        </div>
+        <div class="done" data-done="fail" hidden>
+          <h3>Não conseguimos registrar.</h3>
+          <p>A conexão falhou. Suas respostas continuam aqui: tente de novo em alguns segundos.</p>
+          <button type="button" class="btn btn-primary on-light" data-retry>Tentar de novo</button>
+        </div>
+      </form>
+  </div>
+  <button class="pop-x" type="button" data-pop-close aria-label="Fechar">
+    <svg class="od-icon ic" aria-hidden="true"><use href="#i-plus"/></svg>
+  </button>
+</dialog>
+</body>
+</html>

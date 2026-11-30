@@ -1,0 +1,65 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "rewrites": [
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "mentoria.fullxmarketing.com"
+        }
+      ],
+      "destination": "/mentoria/index.html"
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "mentoria.fullxmarketing.com"
+        }
+      ],
+      "destination": "/mentoria/:path*"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "whitelabel.fullxmarketing.com"
+        }
+      ],
+      "destination": "/whitelabel/index.html"
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "whitelabel.fullxmarketing.com"
+        }
+      ],
+      "destination": "/whitelabel/:path*"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "portfolio.fullxmarketing.com"
+        }
+      ],
+      "destination": "/portfolio/index.html"
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "portfolio.fullxmarketing.com"
+        }
+      ],
+      "destination": "/portfolio/:path*"
+    }
+  ]
+}
