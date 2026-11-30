@@ -1494,6 +1494,8 @@ function del(t,k){var s=store(t);try{if(s)s.removeItem(k)}catch(e){}}
 
 var STD={Lead:1,PageView:1,Schedule:1};
 function track(ev,params,id){
+  /* Funil Full10X: todo lead qualificado também vira o evento final "Forms Lead MQL" */
+  if(/^LeadQualificado/.test(ev)){var mp=Object.assign({oferta:'mentoria'},arguments[1]||{});try{if(w.fbq)w.fbq('trackCustom','Forms Lead MQL',mp,{eventID:(arguments[2]||Date.now())+'-mql'})}catch(e){}try{(w.dataLayer=w.dataLayer||[]).push(Object.assign({event:'Forms Lead MQL'},mp))}catch(e){}}
   try{if(w.fbq){var o=id?{eventID:id}:undefined;STD[ev]?w.fbq('track',ev,params||{},o):w.fbq('trackCustom',ev,params||{},o)}}catch(e){}
   try{(w.dataLayer=w.dataLayer||[]).push(Object.assign({event:ev,event_id:id||undefined},params||{}))}catch(e){}
 }
@@ -1868,5 +1870,7 @@ function initPop(){
   }
 })(window,document);
 </script>
+<script>/* Funil Full10X: ViewContent ao rolar metade da página (uma vez) */
+(function(w,d){var done=false;function chk(){if(done)return;var h=d.documentElement;if((w.scrollY+w.innerHeight)/h.scrollHeight>=0.5){done=true;w.removeEventListener('scroll',chk);try{w.fbq&&w.fbq('track','ViewContent',{content_name:'mentoria',content_category:'landing'})}catch(e){}}}w.addEventListener('scroll',chk,{passive:true})})(window,document);</script>
 </body>
 </html>
