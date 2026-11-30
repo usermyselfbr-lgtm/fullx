@@ -1,65 +1,65 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "rewrites": [
+  "routes": [
     {
-      "source": "/",
+      "src": "^/$",
       "has": [
         {
           "type": "host",
           "value": "mentoria.fullxmarketing.com"
         }
       ],
-      "destination": "/mentoria/index.html"
+      "dest": "/mentoria/index.html"
     },
     {
-      "source": "/:path*",
+      "src": "^/(?!mentoria/)(.*)$",
       "has": [
         {
           "type": "host",
           "value": "mentoria.fullxmarketing.com"
         }
       ],
-      "destination": "/mentoria/:path*"
+      "dest": "/mentoria/$1"
     },
     {
-      "source": "/",
+      "src": "^/$",
       "has": [
         {
           "type": "host",
           "value": "whitelabel.fullxmarketing.com"
         }
       ],
-      "destination": "/whitelabel/index.html"
+      "dest": "/whitelabel/index.html"
     },
     {
-      "source": "/:path*",
+      "src": "^/(?!whitelabel/)(.*)$",
       "has": [
         {
           "type": "host",
           "value": "whitelabel.fullxmarketing.com"
         }
       ],
-      "destination": "/whitelabel/:path*"
+      "dest": "/whitelabel/$1"
     },
     {
-      "source": "/",
+      "src": "^/$",
       "has": [
         {
           "type": "host",
           "value": "portfolio.fullxmarketing.com"
         }
       ],
-      "destination": "/portfolio/index.html"
+      "dest": "/portfolio/index.html"
     },
     {
-      "source": "/:path*",
+      "src": "^/(?!portfolio/)(.*)$",
       "has": [
         {
           "type": "host",
           "value": "portfolio.fullxmarketing.com"
         }
       ],
-      "destination": "/portfolio/:path*"
+      "dest": "/portfolio/$1"
     }
   ]
 }
