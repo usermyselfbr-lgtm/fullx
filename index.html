@@ -1,49 +1,37 @@
 <!DOCTYPE html>
 <!--
 ══════════════════════════════════════════════════════════════════════════════
-  FULL10X · LP 03 · SERVIÇO DE TRÁFEGO PAGO (Funil de Volta) · 29/11/2026
-  Fonte da copy: RMBC/RMBC_03_Servico_Trafego.md (seção C). Público: H1 (negócio de serviço que fecha na conversa).
+  FULL10X · www.fullxmarketing.com · IMPLEMENTAÇÃO FULL10X · copy de 13/12/2026 (@Julio)
+  Posicionamento: estrutura de demanda implementada e operada, com software incluso.
 
       ✏️ EDITE AQUI → texto   🖼️ MÍDIA → foto/print   ⚙️ CONFIG → constantes no topo do último <script>
 
   MODO RASCUNHO: abrindo pelo arquivo ou em localhost, aparece a faixa cinza e os [preencher] com borda tracejada.
   Blocos com data-draft ficam OCULTOS no ar até você preencher e apagar a palavra data-draft da tag.
 
-  CONFIG VAZIA = NADA CARREGA E NADA DISPARA: sem PIXEL_ID não há pixel, sem GTM_ID não há GTM,
-  sem WEBHOOK_URL nada é enviado (e o evento Lead não dispara), sem WHATSAPP o botão do WhatsApp não aparece
-  (a tela de erro mostra as respostas para copiar), sem CALENDLY_URL não há agenda embutida.
+  FORMULÁRIO (8 perguntas): aprovado = faturamento a partir de R$50 mil/mês. A planilha recebe as colunas
+  faturamento, investimento, fechamento (várias, separadas por vírgula) e gargalo. Eventos do pixel não mudaram.
 
-  [preencher] QUE FICARAM NESTA PÁGINA (só o Julio):
-   1. Prazo de resposta no WhatsApp (hero: "em até [48] horas úteis")
-   2. Prazo de instalação em dias (passo 2 e FAQ 6)
-   3. Itens 8 da pilha: SLA de atendimento, nº de criativos por mês, quem produz o criativo
-   4. R$1,57 milhão: "investidos" ou retirar o cartão (prova)
-   5. Caso de cliente de serviço: nicho, cidade, custo por venda antes e depois, prazo, autorização
-   6. Ticket mínimo aceito (para quem é)
-   7. Verba mínima de mídia por mês (para quem é)
-   8. Fee mensal (caixa de preço e FAQ 8)
-   9. Garantia aprovada (instalação em N dias e/ou saída sem fidelidade)
-  10. FAQ 3 CRM (o seu, um configurado por nós ou o Órbita com a sua marca?)
-  11. FAQ 4 fidelidade · 12. FAQ 5 quem faz os criativos
-  13. Faixas de ticket e de investimento do formulário (perguntas 5 e 6)
-  14. Nota de corte do formulário (CONFIG.NOTA_CORTE, hoje 9 de 15 PROVISÓRIO)
-  15. Link do Playbook grátis (CONFIG.PLAYBOOK_URL)
-  16. CONFIG: PIXEL_ID, GTM_ID, WHATSAPP, CALENDLY_URL, WEBHOOK_URL
-  17. Domínio oficial: og:image e og:url precisam de URL absoluta (full10x.com.br ou fullxmarketing.com)
-  18. Confirmar público H1 e nicho proibido (tatuagem/Eikon Ink)
+  OCULTOS NO AR ATÉ EXISTIREM (data-draft):
+   1. Demo de 90 s do lead entrando pelo direct e virando venda (portfólio, bloco 4)
+   2. Cases de clientes com 90 dias (portfólio, bloco 6)
+   3. Contador "Restam [n] de 5 vagas" (fechamento)
+  CONFIG AINDA VAZIA: WHATSAPP, CALENDLY_URL, PLAYBOOK_URL, GTM_ID
+  A CONFIRMAR (copy 13/12): Inout "+80 clientes" × "+150 clientes em +30 países"; citar a agência de fintech e SaaS
+  (operação encerrada); Wolfie na página; SDR com IA vendido como parte do serviço.
 ══════════════════════════════════════════════════════════════════════════════
 -->
 <html lang="pt-BR">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>Full10X · Tráfego pago com Funil de Volta</title>
-<meta name="description" content="Para negócios de serviço que fecham a venda no WhatsApp, no direct ou numa call: a Full10X roda o seu Meta Ads e instala o Funil de Volta, para a Meta aprender com quem compra.">
-<meta property="og:title" content="Sua conta de anúncio está treinada para trazer curioso.">
-<meta property="og:description" content="Nós rodamos o seu tráfego e instalamos o Funil de Volta: a Meta passa a aprender com quem compra de você.">
+<title>Full10X · Implementação de Geração de Demanda com IA vertical</title>
+<meta name="description" content="Tráfego, funil e comercial implementados e operados pela Full10X, nos nossos próprios sistemas e com a sua marca: APIs do Instagram e do WhatsApp, CRM, checkout e retorno para a Meta. Estrutura rodando em 14 dias.">
+<meta property="og:title" content="Escale 3x com processos, conexões e funis que ninguém do mercado te fala.">
+<meta property="og:description" content="Nós implementamos e operamos tudo: tráfego, funil, CRM, checkout e retorno para a Meta. Diagnóstico gratuito de 30 min.">
 <meta property="og:type" content="website">
-<!-- 🔗 [preencher: domínio] troque por URL absoluta, ex.: https://DOMINIO/assets/prova/img-20-mil-dia.jpg -->
-<meta property="og:image" content="assets/prova/img-20-mil-dia.jpg">
+<meta property="og:image" content="https://www.fullxmarketing.com/assets/prova/img-20-mil-dia.jpg">
+<meta property="og:url" content="https://www.fullxmarketing.com/">
 <meta name="theme-color" content="#04060c">
 <!-- 📊 UTM 90 DIAS (1º e último toque), igual à LP 01 -->
 <script>(function(w,d){var K=['utm_source','utm_medium','utm_campaign','utm_content','utm_term','utm_id','fbclid','gclid','ttclid'],MAX=90*864e5,now=Date.now();
@@ -325,6 +313,62 @@ legend{font-family:var(--display);color:var(--tx);font-size:1.375rem;font-weight
 .cal{width:100%;height:640px;border:0;border-radius:var(--r);background:#fff;margin-top:var(--s3)}
 .copybox{width:100%;min-height:150px;padding:12px;border-radius:var(--r-s);border:1px solid var(--line-3);background:var(--bg-2);color:var(--tx);font:inherit;font-size:.875rem;resize:vertical}
 .help{display:block;text-align:center;margin-top:var(--s4);font-size:var(--t-s);color:var(--tx-2)}
+.dlg-sub{margin-top:4px;font-size:var(--t-s);color:var(--tx-3)}
+legend label{cursor:pointer}
+</style>
+<style>
+/* ═════ COPY "IMPLEMENTAÇÃO FULL10X" (13/12): blocos novos ═════ */
+.strip{color:var(--tx);font-weight:500}
+.sys-line{margin-top:var(--s4);max-width:var(--measure);font-size:var(--t-s);color:var(--tx-2);padding-left:var(--s4);border-left:2px solid var(--line-3)}
+.hero-cta{flex-direction:column;align-items:flex-start;gap:var(--s3)}
+.qual{font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;font-weight:600;color:var(--ice)}
+.btn-row{display:flex;flex-wrap:wrap;gap:var(--s3)}
+.guar-line{display:flex;gap:10px;align-items:flex-start;margin-top:var(--s6);max-width:60ch;font-size:var(--t-s);color:var(--tx-2)}
+.guar-line svg{flex:none;width:20px;height:20px;margin-top:2px;color:var(--blue-hi)}
+.proofbar{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;margin-top:var(--s6);border:1px solid var(--line-2);border-radius:var(--r);overflow:hidden;background:var(--line-2)}
+@media(min-width:640px){.proofbar{grid-template-columns:repeat(4,1fr)}}
+.proofbar div{background:#060a14;padding:14px 16px}
+.proofbar dt{font-family:var(--display);color:var(--tx);font-weight:700;font-size:clamp(1.05rem,.95rem + .5vw,1.3rem);letter-spacing:-.02em;line-height:1.15}
+.proofbar dd{font-size:var(--t-xs);color:var(--tx-3);margin-top:2px}
+.byline{margin-top:var(--s6)}
+/* card do hero: o que eu entrego */
+.ficha-h{border-bottom:0;padding-bottom:var(--s2)}
+.ficha-t{font-size:1.125rem;line-height:1.35;letter-spacing:-.018em;color:#0c1224}
+.ficha-note{margin-top:var(--s2);font-size:var(--t-xs);color:#5a6478}
+.deliv{list-style:none;margin-top:var(--s4);display:grid}
+.deliv li{display:grid;gap:2px;padding:12px 0 12px 22px;border-top:1px solid #0c12240f;position:relative}
+.deliv li::before{content:"";position:absolute;left:2px;top:19px;width:8px;height:8px;border-radius:50%;background:var(--blue)}
+.ficha .deliv li:first-child{background:none;margin-inline:0;padding-inline:22px 0;border-radius:0}
+.deliv b{color:#0c1224;font-weight:600;font-size:var(--t-s)}
+.deliv span{font-size:var(--t-xs);color:#475166;line-height:1.5}
+/* tabelas (comparativo e portfólio) */
+.tbl-wrap{overflow-x:auto;border-radius:var(--r-l);-webkit-overflow-scrolling:touch}
+.tbl{width:100%;min-width:720px;border-collapse:separate;border-spacing:0;font-size:var(--t-s);background:var(--paper);border:1px solid #0c122414;border-radius:var(--r-l);overflow:hidden}
+.tbl th,.tbl td{text-align:left;vertical-align:top;padding:14px 16px;border-bottom:1px solid #0c12240f;color:#475166}
+.tbl thead th{font-family:var(--display);color:#0c1224;font-weight:600;font-size:.9375rem}
+.tbl tbody th{color:#0c1224;font-weight:600}
+.tbl tr:last-child>*{border-bottom:0}
+.tbl .hl{background:#c1d5ec;color:#0c1224;font-weight:600}
+.tbl thead .hl{background:#0c1224;color:#fff}
+.tbl-note{margin-top:var(--s5);font-size:var(--t-lead);color:var(--tx-2)}
+.tbl-dark{background:var(--surface);border-color:var(--line-2);min-width:640px}
+.tbl-dark th,.tbl-dark td{color:var(--tx-2);border-bottom-color:var(--line)}
+.tbl-dark thead th,.tbl-dark tbody th{color:var(--tx)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+/* portfólio */
+.blk-t{margin:clamp(40px,5vw,64px) 0 var(--s5);font-size:var(--t-h3)}
+.sec-head+.blk-t{margin-top:0}
+.sys-grid{list-style:none;display:grid;gap:var(--s4)}
+@media(min-width:700px){.sys-grid{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1040px){.sys-grid{grid-template-columns:repeat(3,1fr)}}
+.sys-grid li{display:grid;gap:6px;align-content:start}
+.sys-grid b{font-family:var(--display);color:var(--tx);font-weight:600;font-size:1.0625rem}
+.sys-grid span{font-size:.9375rem}
+.guar2{display:grid;gap:var(--s4);margin-top:clamp(32px,4vw,48px)}
+@media(min-width:820px){.guar2{grid-template-columns:1fr 1fr}}
+.guar2 .guarantee{margin-top:0}
+/* botão flutuante do WhatsApp */
+.wa-float{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:90;display:inline-flex;align-items:center;min-height:48px;padding:0 18px;border-radius:var(--r-pill);background:linear-gradient(180deg,#4078e8,#2453b8);color:#fff;font-weight:600;font-size:var(--t-s);text-decoration:none;box-shadow:0 14px 30px -12px #000c}
 </style>
 <style>
 /* ═════ EFEITOS v2 (29/11): grade de linhas viva, títulos em movimento, botões premium,
@@ -454,293 +498,380 @@ em.acc{display:inline-block;animation:accFloat 3.2s ease-in-out infinite}
   <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
   <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M8.5 12l2.5 2.5 4.5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
 </svg>
-<p class="strip">Para negócios de serviço que fecham a venda no WhatsApp, no direct ou numa call.</p>
-<!-- barra do topo removida em 29/11 a pedido do Julio -->
+<p class="strip">Dono de agência que já fatura acima de R$20 mil a R$50 mil por mês? Acelere no mercado aplicando IA vertical 10X e cresça de 3x a 5x.</p>
 
 <main id="conteudo">
-<!-- ═════ ✏️ 1 · HERO (escuro) ═════ -->
+<!-- ═════ ✏️ 2 · HERO (escuro) ═════ -->
 <section class="hero" id="topo">
   <div class="wrap"><div class="hero-grid">
     <div>
-      <span class="badge"><i aria-hidden="true"></i>Serviço de tráfego pago · Full10X</span>
+      <span class="badge"><i aria-hidden="true"></i>Full10X · IA vertical + geração de demanda + aceleração comercial</span>
       <!-- ✏️ TÍTULO PADRÃO. Sem animação de entrada: legível na hora. Títulos por anúncio (?h=) no script. -->
-      <h1 id="h1"><span id="h1a" class="grad">Sua conta de anúncio está treinada para trazer curioso.</span> <span id="h1b">Nós treinamos ela para trazer <em class="acc">quem compra</em>.</span></h1>
-      <p class="lead">A gente roda o seu Meta Ads e instala o <strong>Funil de Volta</strong>: cada lead é marcado no CRM como qualificado, agendado, venda ou curioso, e essa informação volta para a Meta. A campanha passa a procurar gente parecida com quem paga.</p>
+      <h1 id="h1"><span id="h1a" class="grad">Escale 3x com processos, conexões e funis</span> <span id="h1b">que <em class="acc">ninguém do mercado</em> te fala.</span></h1>
+      <p class="lead">O serviço de marketing onde aplico toda a minha metodologia CMO dentro do seu negócio: tráfego, funil e comercial rodando nos sistemas mais avançados do mercado, construídos por nós e com a sua marca. <strong>Nós implementamos e operamos tudo</strong>: você não configura ferramenta, não contrata time e não aprende tráfego. Estrutura rodando em 14 dias.</p>
+      <p class="sys-line">Nossos sistemas são construídos por nós: atendimento, vendas, financeiro, checkout e dados conectados num lugar só, com a sua marca e na sua conta.</p>
       <div class="hero-cta">
-        <button type="button" class="btn btn-primary btn-m js-open" data-pos="hero">Quero minha auditoria do Funil de Volta <svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
-        <p class="small">8 perguntas, cerca de 2 minutos. Resposta no WhatsApp em até <span class="todo">[preencher: 48]</span> horas úteis.</p>
+        <p class="qual">Diagnóstico gratuito · 30 min · online</p>
+        <div class="btn-row">
+          <button type="button" class="btn btn-primary btn-m js-open" data-pos="hero">Quero meu diagnóstico gratuito <svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
+          <a class="btn btn-ghost btn-m" href="#portfolio">Conheça meu portfólio</a>
+        </div>
+        <p class="small">8 perguntas · 2 minutos. Com perfil aprovado, você agenda o diagnóstico na hora.</p>
       </div>
+      <p class="guar-line"><svg aria-hidden="true"><use href="#i-shield"/></svg><span><strong>Garantia dupla:</strong> estrutura no ar em 14 dias, e se o seu custo por venda não cair em 90 dias, seguimos trabalhando sem fee até cair. Atendemos só 5 empresas novas por mês.</span></p>
+      <dl class="proofbar">
+        <div><dt>+R$10 mi</dt><dd>em tráfego gerenciado</dd></div>
+        <div><dt>R$1,57 mi</dt><dd>investidos numa só conta</dd></div>
+        <div><dt>Desde 2017</dt><dd>operando tráfego e vendas</dd></div>
+        <div><dt>5 sistemas</dt><dd>próprios, em uso todo dia</dd></div>
+      </dl>
       <!-- 🖼️ MÍDIA: foto do Julio -->
       <div class="byline">
         <img src="assets/prova/julio.jpg" alt="" width="48" height="48">
-        <span><strong>Julio Henrique (Julio Myself), founder da Full10X</strong><br>+R$10 milhões em tráfego gerenciado.</span>
+        <span><strong>Julio Henrique (Julio Myself)</strong><br>founder da Full10X</span>
       </div>
     </div>
+    <!-- ═════ ✏️ 3 · CARD DO HERO: o que eu entrego ═════ -->
     <aside class="ficha" aria-labelledby="ficha-t">
-      <div class="ficha-h"><h2 id="ficha-t">O que a Meta recebe de volta</h2><span>Funil de Volta</span></div>
-      <ol>
-        <li><span>Lead que preencheu</span><code>Lead</code></li>
-        <li><span>Passou na nota de corte</span><code>LeadQualificado</code></li>
-        <li><span>Marcou horário</span><code>Schedule</code></li>
-        <li><span>Comprou</span><code>Purchase</code></li>
-        <li><span>Não tinha perfil</span><code>Desqualificado</code></li>
-      </ol>
-      <p class="ficha-f">Hoje a sua agência manda só a 1ª linha.<small>As outras quatro são as que ensinam a Meta quem compra.</small></p>
+      <div class="ficha-h"><span>Marketing + IA vertical</span></div>
+      <h2 id="ficha-t" class="ficha-t">Um serviço de marketing completo, com todas as habilidades aplicadas com IA vertical na construção de sistemas. Por isso eu entrego:</h2>
+      <p class="ficha-note">IA vertical: inteligência artificial construída para o seu negócio e o seu funil, não um chatbot genérico.</p>
+      <ul class="deliv">
+        <li><b>API do Instagram</b><span>Todo direct entra no funil e no CRM. Nenhum lead fica perdido na caixa de mensagens.</span></li>
+        <li><b>API do WhatsApp</b><span>Cada conversa carrega a origem: você sabe qual anúncio gerou qual venda.</span></li>
+        <li><b>CRM próprio e personalizado</b><span>Lead pontuado, nota de corte, agenda no ato e pipeline do seu jeito, com as integrações mais avançadas do mercado.</span></li>
+        <li><b>ERP, financeiro e checkout próprio</b><span>A venda fecha, a cobrança sai e o caixa registra, tudo no mesmo sistema.</span></li>
+        <li><b>Retorno para a Meta</b><span>Quem qualificou, agendou e comprou volta para a Meta, e a campanha passa a procurar gente parecida com quem paga.</span></li>
+      </ul>
+      <p class="ficha-f">Nada de ferramenta alugada e desconectada.<small>É a mesma estrutura que roda nas nossas operações.</small></p>
     </aside>
   </div></div>
 </section>
 
-<!-- ═════ ✏️ 2 · PROBLEMA (escuro) ═════ -->
+<!-- ═════ ✏️ 4 · PROBLEMA (escuro) ═════ -->
 <section class="sec sec-dark" id="problema">
   <div class="wrap">
     <div class="sec-head rv">
       <span class="eyebrow">O problema</span>
-      <h2 class="grad">O problema não é o público. É o que a Meta aprende com você.</h2>
-      <p class="lead">Hoje a Meta só fica sabendo de uma coisa: “alguém preencheu” ou “alguém mandou mensagem”. Ela não sabe quem comprou, quem sumiu e quem não tinha dinheiro. Então faz o que sabe: traz mais gente que preenche. O CPL cai, o WhatsApp enche e a agenda continua vazia.</p>
+      <h2 class="grad">Seu faturamento cresceu. Seu marketing ainda é o de quando você faturava R$20 mil.</h2>
+      <p class="lead">O anúncio está numa ferramenta, o WhatsApp em outra, o financeiro numa planilha e ninguém sabe de onde veio a venda. A Meta só fica sabendo que “alguém mandou mensagem”. Então faz o que sabe: traz mais gente que manda mensagem. O lead fica barato, o comercial fica cheio de “quanto custa?” e o faturamento fica parado.</p>
     </div>
     <div class="compare">
       <div class="card rv">
-        <h3>O que a sua agência te mostra</h3>
-        <ul><li>Cliques e CPL</li><li>Alcance</li><li>“Mensagens iniciadas”</li><li>Relatório bonito</li></ul>
+        <h3>O que o mercado te entrega</h3>
+        <ul><li>Anúncio rodando</li><li>CPL e cliques</li><li>“Mensagens iniciadas”</li><li>Relatório bonito</li><li>Ferramenta alugada e solta</li></ul>
       </div>
       <div class="card miss rv">
-        <h3>O que ninguém te mostra</h3>
-        <ul><li>Quantos leads tinham verba</li><li>Quantos marcaram e apareceram</li><li>Quanto custou cada venda</li><li>Se a Meta está aprendendo com quem compra</li></ul>
+        <h3>O que ninguém te fala</h3>
+        <ul><li>Que o anúncio é só uma peça da demanda</li><li>Quanto custou cada venda</li><li>Quantos leads tinham dinheiro para comprar</li><li>Se a Meta está aprendendo com quem compra ou com quem pergunta</li><li>Que sem sistema conectado não existe escala</li></ul>
       </div>
     </div>
-    <p class="close-line rv">Se você já trocou de público, de criativo e de agência e o resultado é o mesmo, o vazamento não está no anúncio. Está na volta.</p>
+    <p class="close-line rv">Se você já trocou de público, de criativo e de agência e o resultado é o mesmo, o problema não está no anúncio. Está na estrutura por trás dele.</p>
   </div>
 </section>
 
-<!-- ═════ ✏️ 3 · MECANISMO + 4 · COMO FUNCIONA (claro) ═════ -->
+<!-- ═════ ✏️ 5 · MECANISMO + 6 · COMPARATIVO + 7 · COMO FUNCIONA (claro) ═════ -->
 <section class="sec sec-light" id="mecanismo">
   <div class="wrap">
     <div class="sec-head rv">
       <span class="eyebrow">O mecanismo</span>
-      <h2 class="grad">O Funil de Volta: a ida que traz o lead, a volta que <em class="acc">ensina a Meta</em>.</h2>
-      <p class="lead">Todo mundo monta o funil de ida. Nós instalamos os dois e ligamos um no outro.</p>
+      <h2 class="grad">Do anúncio ao dinheiro na conta. Tudo ligado.</h2>
+      <p class="lead">Todo mundo entrega uma ponta: o anúncio, o treinamento do comercial ou o CRM. A gente implementa o caminho inteiro e liga uma etapa na outra. Cada venda volta para a Meta e deixa a próxima campanha mais inteligente.</p>
     </div>
-    <p class="flow rv" aria-hidden="true"><span>Anúncio</span><i>→</i><span>Formulário pontuado</span><i>→</i><span>CRM</span><i>→</i><span>API de Conversões</span><i>→</i><span>Meta aprende</span><i>↺</i></p>
+    <p class="flow rv" aria-hidden="true"><span>Anúncio</span><i>→</i><span>Instagram / WhatsApp</span><i>→</i><span>Qualificação</span><i>→</i><span>CRM</span><i>→</i><span>Checkout</span><i>→</i><span>Retorno para a Meta</span><i>↺</i></p>
     <ol class="steps5" style="list-style:none">
-      <li class="card rv"><span class="num">1</span><h3>Ida</h3><p>Anúncio com 1 ângulo = 1 benefício × 1 público, e funil escolhido pelo gargalo: social selling, quiz ou VSL + aplicação.</p><p class="sees"><b>Você vê</b>Custo por lead qualificado</p></li>
-      <li class="card rv"><span class="num">2</span><h3>Filtro</h3><p>Formulário que pontua o lead, com nota de corte. Quem passa marca horário na hora.</p><p class="sees"><b>Você vê</b>% acima da nota e comparecimento</p></li>
-      <li class="card rv"><span class="num">3</span><h3>Classificação</h3><p>Cada lead marcado no CRM como MQL, SQL, call, venda ou desqualificado.</p><p class="sees"><b>Você vê</b>Taxa por etapa</p></li>
-      <li class="card rv"><span class="num">4</span><h3>Volta</h3><p>A API de Conversões leva essas etiquetas de volta para a Meta.</p><p class="sees"><b>Você vê</b>Eventos chegando no Gerenciador de Eventos</p></li>
-      <li class="card rv"><span class="num">5</span><h3>Treino</h3><p>Campanha e públicos semelhantes otimizados por quem compra. Cada mês de dados qualifica mais.</p><p class="sees"><b>Você vê</b>Custo por venda</p></li>
+      <li class="card rv"><span class="num">1</span><h3>Aquisição</h3><p>Ângulos testados, criativos e o funil escolhido pelo seu gargalo: social selling, quiz ou VSL com aplicação.</p><p class="sees"><b>Você vê</b>Custo por lead qualificado</p></li>
+      <li class="card rv"><span class="num">2</span><h3>Conexão</h3><p>APIs do Instagram e do WhatsApp ligadas ao CRM. Nenhuma conversa se perde e cada uma tem origem.</p><p class="sees"><b>Você vê</b>De qual anúncio veio cada venda</p></li>
+      <li class="card rv"><span class="num">3</span><h3>Qualificação</h3><p>Lead pontuado com nota de corte. Quem tem perfil agenda na hora e curioso não ocupa o seu comercial.</p><p class="sees"><b>Você vê</b>Taxa de agendamento e de comparecimento</p></li>
+      <li class="card rv"><span class="num">4</span><h3>Venda e caixa</h3><p>CRM, checkout e ERP no mesmo sistema. A venda fecha, a cobrança sai e o financeiro registra.</p><p class="sees"><b>Você vê</b>Receita por lead e custo por venda</p></li>
+      <li class="card rv"><span class="num">5</span><h3>Retorno para a Meta</h3><p>A API de Conversões devolve quem qualificou, agendou e comprou. A campanha passa a procurar gente parecida com quem paga.</p><p class="sees"><b>Você vê</b>Custo por venda caindo mês a mês</p></li>
     </ol>
     <p class="src rv">Pixel + API de Conversões juntos reduziram 13% o custo por resultado num teste A/B da própria Meta (2022–23), segundo levantamento publicado pela Kommo.</p>
 
+    <!-- ✏️ 6 · COMPARATIVO -->
+    <div class="sec-head rv" style="margin-top:clamp(64px,7vw,104px)" id="comparativo">
+      <span class="eyebrow">Por que implementação</span>
+      <h2 class="grad">Curso você já fez. Falta alguém fazer rodar.</h2>
+    </div>
+    <div class="tbl-wrap rv" role="region" aria-label="Comparativo entre mentoria, consultoria, agência de tráfego e Implementação Full10X" tabindex="0">
+      <table class="tbl">
+        <thead><tr><th scope="col"><span class="sr">Critério</span></th><th scope="col">Mentoria</th><th scope="col">Consultoria</th><th scope="col">Agência de tráfego</th><th scope="col" class="hl">Implementação Full10X</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Quem executa</th><td>Você e seu time</td><td>Você e seu time</td><td>A agência, só o anúncio</td><td class="hl">A Full10X, do anúncio ao caixa</td></tr>
+          <tr><th scope="row">Software incluso</th><td>Não</td><td>Não</td><td>Não</td><td class="hl">APIs, CRM, ERP e checkout</td></tr>
+          <tr><th scope="row">A Meta aprende com quem compra</th><td>Depende de você</td><td>Depende de você</td><td>Raramente</td><td class="hl">Sim, configurado na semana 2</td></tr>
+          <tr><th scope="row">Relatório</th><td>Aula e tarefa</td><td>Diagnóstico</td><td>Clique e CPL</td><td class="hl">Custo por venda, toda semana</td></tr>
+          <tr><th scope="row">Quando você vê resultado</th><td>Quando aplicar</td><td>Quando aplicar</td><td>Às vezes</td><td class="hl">Estrutura rodando em até 14 dias</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="tbl-note rv">Mentoria ensina. Consultoria aponta. Agência roda anúncio. <strong>A Full10X implementa e opera.</strong></p>
+
+    <!-- ✏️ 7 · COMO FUNCIONA -->
     <div class="sec-head rv" style="margin-top:clamp(64px,7vw,104px);margin-bottom:0" id="como-funciona">
       <span class="eyebrow">Como funciona</span>
-      <h2 class="grad">Três passos, do diagnóstico ao relatório por venda.</h2>
+      <h2 class="grad">Como funciona, sem enrolação.</h2>
     </div>
     <ol class="how" style="list-style:none;margin-top:clamp(28px,3vw,40px)">
-      <li class="card rv"><span class="num">1</span><h3>Auditoria (30–45 min)</h3><p>Abrimos a sua conta e o seu WhatsApp, medimos as 6 taxas (leads, agendamento, comparecimento, conversão, ticket, permanência) e mostramos onde a Meta está sendo treinada errado. Você sai com o diagnóstico, contratando ou não.</p></li>
-      <li class="card rv"><span class="num">2</span><h3>Instalação (<span class="todo">[preencher: N]</span> dias)</h3><p>Ângulos, funil, formulário pontuado, CRM e API de Conversões ligados. Nada vai ao ar sem um lead de teste passar o caminho inteiro.</p></li>
-      <li class="card rv"><span class="num">3</span><h3>Rodando</h3><p>Relatório toda semana por custo por lead qualificado, agendamento e custo por venda. Verba sobe só quando a conta fecha.</p></li>
+      <li class="card rv"><span class="num">1</span><h3>Diagnóstico (30 a 45 min, gratuito)</h3><p>Abrimos sua conta de anúncio, seu WhatsApp e seu comercial, medimos as taxas de cada etapa e mostramos onde a demanda está vazando. Você sai com o diagnóstico, contratando ou não.</p></li>
+      <li class="card rv"><span class="num">2</span><h3>Implementação (até 14 dias)</h3><p>Funis, APIs, CRM, checkout e retorno para a Meta instalados e testados. Nada vai ao ar sem um lead de teste passar o caminho inteiro.</p></li>
+      <li class="card rv"><span class="num">3</span><h3>Operação e aceleração</h3><p>Campanhas rodando em cima da estrutura, relatório semanal por venda e verba subindo só quando a conta fecha.</p></li>
     </ol>
-    <div class="cta-row rv"><button type="button" class="btn btn-primary btn-m js-open" data-pos="mecanismo">Quero minha auditoria do Funil de Volta <svg aria-hidden="true"><use href="#i-arrow"/></svg></button></div>
+    <div class="cta-row rv"><button type="button" class="btn btn-primary btn-m js-open" data-pos="mecanismo">Quero meu diagnóstico gratuito <svg aria-hidden="true"><use href="#i-arrow"/></svg></button></div>
   </div>
 </section>
 
-<!-- ═════ ✏️ 5 · PROVA (escuro, grade visível) ═════ -->
-<section class="sec sec-dark" id="prova">
+<!-- ═════ ✏️ 9 · PORTFÓLIO E SERVIÇO + 10 · SOBRE (escuro) ═════ -->
+<section class="sec sec-dark" id="portfolio">
   <div class="wrap">
     <div class="sec-head rv">
-      <span class="eyebrow">Prova</span>
-      <h2 class="grad">Não é teoria. É a operação, gravada.</h2>
+      <span class="eyebrow">Portfólio</span>
+      <h2 class="grad">Antes de vender pra você, eu fiz pra mim.</h2>
+      <p class="lead">Antes de implementar no seu negócio, eu construí e operei nos meus. Estas são as operações e os sistemas por trás da Full10X.</p>
     </div>
-    <!-- 🖼️ PRINTS REAIS de assets/prova (só os que o RMBC 03 aceita como prova) -->
+
+    <!-- Bloco 1 · operações -->
+    <h3 class="blk-t rv">Operações que eu construí e opero</h3>
+    <div class="tbl-wrap rv" role="region" aria-label="Operações construídas e operadas por Julio" tabindex="0">
+      <table class="tbl tbl-dark">
+        <thead><tr><th scope="col">Operação</th><th scope="col">O que é</th><th scope="col">Resultado</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Inout</th><td>Agência de tráfego subnichada em tatuagem, desde 2017</td><td>+80 clientes ativos, inclusive fora do Brasil</td></tr>
+          <tr><th scope="row">Agência para fintech e SaaS</th><td>Aquisição para empresas de tecnologia</td><td>De zero a R$30 mil de receita recorrente em 2 meses</td></tr>
+          <tr><th scope="row">FullX</th><td>Mentoria para donos de agência</td><td>1º mentorado: 4 clientes novos e 3 cancelamentos evitados na primeira semana</td></tr>
+          <tr><th scope="row">Wolfie</th><td>E-commerce próprio de moda feminina</td><td>Operação de venda online própria</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- Bloco 2 · sistemas -->
+    <h3 class="blk-t rv">Sistemas que eu construí e uso todo dia</h3>
+    <ul class="sys-grid">
+      <li class="card rv"><b>Órbita CRM</b><span>Funil em kanban, automações, formulários com UTM e métricas de abandono por pergunta, classificação de leads, relatórios.</span></li>
+      <li class="card rv"><b>Guest CRM</b><span>CRM para tatuadores com WhatsApp e Instagram dentro do sistema.</span></li>
+      <li class="card rv"><b>SDR com IA</b><span>Agentes no WhatsApp e no Instagram que respondem, qualificam e agendam.</span></li>
+      <li class="card rv"><b>Cobranças</b><span>Cobrança recorrente de dezenas de clientes, em real e em moeda estrangeira.</span></li>
+      <li class="card rv"><b>Sites e landing pages</b><span>Páginas de captação com formulário pontuado e rastreamento, como esta.</span></li>
+    </ul>
+
+    <!-- Bloco 3 · a operação em números (🖼️ prints reais de assets/prova) -->
+    <h3 class="blk-t rv">A operação em números</h3>
     <div class="proof-grid">
-      <figure class="pcard rv"><div class="media"><img src="assets/prova/img-20-mil-dia.jpg" alt="Gerenciador de anúncios com R$ 20.349,20 de total usado" width="900" height="1200" loading="lazy" decoding="async"></div><figcaption><b>R$20 mil por dia</b><span>em anúncios rodando</span></figcaption></figure>
-      <figure class="pcard rv"><div class="media"><img src="assets/prova/v9-344-mil.jpg" alt="Gerenciador de anúncios com R$ 344.835,35 de total usado" width="540" height="720" loading="lazy" decoding="async"></div><figcaption><b>R$344 mil de verba</b><span>numa só conta</span></figcaption></figure>
+      <figure class="pcard stat rv"><p class="big grad">+R$10 mi</p><figcaption><b>em tráfego gerenciado</b><span>somando as contas operadas</span></figcaption></figure>
+      <figure class="pcard rv"><div class="media"><img src="assets/prova/img-1-57-mi.jpg" alt="Gerenciador de anúncios com R$ 1.570.756,08 de total usado" width="900" height="1200" loading="lazy" decoding="async"></div><figcaption><b>R$1,57 milhão</b><span>investidos numa só conta de anúncio</span></figcaption></figure>
+      <figure class="pcard rv"><div class="media"><img src="assets/prova/v9-344-mil.jpg" alt="Gerenciador de anúncios com R$ 344.835,35 de total usado" width="540" height="720" loading="lazy" decoding="async"></div><figcaption><b>R$344 mil de verba</b><span>em uma única operação</span></figcaption></figure>
+      <figure class="pcard rv"><div class="media"><img src="assets/prova/img-20-mil-dia.jpg" alt="Gerenciador de anúncios com R$ 20.349,20 de total usado" width="900" height="1200" loading="lazy" decoding="async"></div><figcaption><b>R$20 mil por dia</b><span>em anúncios rodando ao mesmo tempo</span></figcaption></figure>
       <figure class="pcard rv"><div class="media"><img src="assets/prova/v1-172-anuncios.jpg" alt="Aviso do Meta Ads: 4 campanhas, 84 conjuntos de anúncios e 84 anúncios foram publicados" width="540" height="720" loading="lazy" decoding="async"></div><figcaption><b>172 itens publicados de uma vez</b><span>4 campanhas, 84 conjuntos e 84 anúncios</span></figcaption></figure>
-      <figure class="pcard rv"><div class="media"><video controls muted playsinline preload="none" poster="assets/prova/v2-verba-compras.jpg" width="540" height="720" aria-label="Vídeo do gerenciador de anúncios com verba, compras e plays na mesma conta"><source src="assets/prova/v2-verba-compras.mp4" type="video/mp4"></video></div><figcaption><b>Verba, compras e plays</b><span>na mesma conta (vídeo)</span></figcaption></figure>
-      <!-- ⚠ R$1,57 mi: confirmar se é investimento ou faturamento. Oculto no ar até decidir (data-draft). -->
-      <figure class="pcard rv" data-draft><div class="media"><img src="assets/prova/img-1-57-mi.jpg" alt="Gerenciador de anúncios com R$ 1.570.756,08 de total usado" width="900" height="1200" loading="lazy" decoding="async"></div><figcaption><b>R$1,57 milhão</b><span class="todo">[preencher: “investidos” ou retirar]</span></figcaption></figure>
-      <figure class="pcard stat rv"><p class="big grad">+R$10 mi</p><figcaption><b>em tráfego gerenciado</b><span>somando as contas operadas pela Full10X</span></figcaption></figure>
+      <figure class="pcard rv"><div class="media"><video controls muted playsinline preload="none" poster="assets/prova/v2-verba-compras.jpg" width="540" height="720" aria-label="Vídeo do gerenciador de anúncios com verba e compras na mesma tela"><source src="assets/prova/v2-verba-compras.mp4" type="video/mp4"></video></div><figcaption><b>Verba e compras</b><span>na mesma tela (vídeo)</span></figcaption></figure>
     </div>
-    <!-- ✏️ CASO DE CLIENTE DE SERVIÇO: oculto no ar até existir, com autorização -->
+
+    <!-- Bloco 4 · demo de 90 s: OCULTO no ar até o vídeo existir (data-draft) -->
     <div class="card case rv" data-draft>
-      <span class="eyebrow">Caso de cliente</span>
-      <p><span class="todo">[preencher: cliente de serviço, nicho, cidade, custo por venda antes e depois, prazo, autorização]</span></p>
+      <span class="eyebrow">O sistema funcionando</span>
+      <p>Veja um lead entrar pelo direct e virar venda. Instagram → CRM → agendamento → checkout → evento de compra chegando na Meta.</p>
+      <p><span class="todo">[preencher: vídeo de 90 s em assets/prova/demo-90s.mp4]</span></p>
     </div>
-    <div class="host">
+
+    <!-- Bloco 5 · o serviço -->
+    <h3 class="blk-t rv" style="margin-top:clamp(56px,6vw,88px)">A Implementação Full10X: esse portfólio inteiro, conectado no seu negócio.</h3>
+    <ul class="sys-grid svc">
+      <li class="card rv"><b>Tráfego pago (Meta Ads)</b><span>Ângulos testados, criativos e campanha otimizada por quem compra.</span></li>
+      <li class="card rv"><b>SDR com IA</b><span>Atendimento no WhatsApp e no Instagram que qualifica e agenda, 24 horas por dia.</span></li>
+      <li class="card rv"><b>CRM próprio</b><span>Pipeline, pontuação de lead, nota de corte e agenda no ato.</span></li>
+      <li class="card rv"><b>Landing page e formulário</b><span>Página de captação com formulário pontuado e rastreamento completo.</span></li>
+      <li class="card rv"><b>ERP, financeiro e checkout</b><span>Venda, cobrança e caixa no mesmo sistema.</span></li>
+      <li class="card rv"><b>Retorno para a Meta</b><span>API de Conversões com lead qualificado, agendamento e venda.</span></li>
+    </ul>
+    <p class="close-line rv">Você não contrata peça por peça. Recebe tudo implementado, conectado e operado pela Full10X.</p>
+    <div class="cta-row rv"><button type="button" class="btn btn-primary btn-m js-open" data-pos="portfolio">Quero meu diagnóstico gratuito <svg aria-hidden="true"><use href="#i-arrow"/></svg></button></div>
+
+    <!-- Bloco 6 · cases de clientes: OCULTO até os primeiros clientes completarem 90 dias -->
+    <div class="card case rv" data-draft>
+      <span class="eyebrow">Cases de clientes</span>
+      <p><span class="todo">[preencher quando os primeiros clientes completarem 90 dias: antes e depois do custo por venda, com nome e números]</span></p>
+    </div>
+
+    <!-- ✏️ 10 · SOBRE O JULIO -->
+    <div class="host" id="sobre">
       <figure class="rv"><img src="assets/prova/julio.jpg" alt="Julio Henrique, founder da Full10X" width="420" height="525" loading="lazy"></figure>
       <div class="rv">
         <h2 class="grad">Não sou guru. Sou operador.</h2>
-        <p>Sou Julio Henrique (Julio Myself), founder da Full10X. O mesmo funil roda na nossa própria operação, com CRM e cobrança que nós mesmos construímos. É esse caminho, da ida à volta, que instalamos no seu negócio.</p>
+        <p>Sou Julio Henrique (Julio Myself), founder da Full10X. Opero tráfego desde 2017 e construí do zero a estrutura que roda nos meus próprios negócios: CRM, cobrança, checkout e integrações. Não vendo o que não uso. É essa estrutura, do anúncio ao caixa, que implemento no seu negócio.</p>
         <p class="small">Resultados variam conforme nicho, oferta e execução.</p>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ═════ ✏️ 6 · PARA QUEM É (claro) ═════ -->
+<!-- ═════ ✏️ 11 · PARA QUEM É (claro) ═════ -->
 <section class="sec sec-light" id="para-quem">
   <div class="wrap">
-    <div class="sec-head rv"><span class="eyebrow">Para quem é</span><h2 class="grad">Feito para quem fecha a venda numa conversa.</h2></div>
+    <div class="sec-head rv"><span class="eyebrow">Para quem é</span><h2 class="grad">Não é pra todo mundo.</h2></div>
     <div class="fit">
       <div class="card yes rv">
         <h3>É para você se</h3>
         <ul>
-          <li><svg aria-hidden="true"><use href="#i-check"/></svg><span>Seu negócio é de serviço e a venda fecha numa conversa (WhatsApp, direct, call ou consulta).</span></li>
-          <li data-draft><svg aria-hidden="true"><use href="#i-check"/></svg><span>Seu ticket é a partir de <span class="todo">[preencher: ticket mínimo]</span>.</span></li>
-          <li data-draft><svg aria-hidden="true"><use href="#i-check"/></svg><span>Você pode investir pelo menos <span class="todo">[preencher: verba mínima]</span> por mês em mídia, além do serviço.</span></li>
-          <li><svg aria-hidden="true"><use href="#i-check"/></svg><span>Alguém responde o lead em até 1 hora. O ideal é em 5 minutos.</span></li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg><span>Seu negócio fatura entre R$50 mil e R$250 mil por mês e quer escalar 3x ou mais.</span></li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg><span>A venda fecha numa conversa: WhatsApp, direct, call ou consulta.</span></li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg><span>Alguém do seu time responde o lead em até 1 hora.</span></li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg><span>Você quer estrutura própria, não mais uma agência rodando anúncio.</span></li>
         </ul>
       </div>
       <div class="card no rv">
         <h3>Não é para você se</h3>
         <ul>
-          <li><svg aria-hidden="true"><use href="#i-x"/></svg><span>Você vende só em loja física, sem conversa.</span></li>
+          <li><svg aria-hidden="true"><use href="#i-x"/></svg><span>Você fatura menos de R$50 mil por mês. Nesse caso, comece pelo Playbook grátis.</span></li>
           <li><svg aria-hidden="true"><use href="#i-x"/></svg><span>Você quer “lead garantido” sem atender o lead.</span></li>
-          <li><svg aria-hidden="true"><use href="#i-x"/></svg><span>Você não tem verba de mídia agora (receba o Playbook grátis).</span></li>
+          <li><svg aria-hidden="true"><use href="#i-x"/></svg><span>Você não tem verba para investir em mídia agora.</span></li>
         </ul>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ═════ ✏️ 7 · OFERTA + 8 · GARANTIA (escuro) ═════ -->
+<!-- ═════ ✏️ 12 · O QUE ESTÁ INCLUSO + 13 · INVESTIMENTO E GARANTIA (escuro) ═════ -->
 <section class="sec sec-dark" id="oferta">
   <div class="wrap">
-    <div class="sec-head rv"><span class="eyebrow">A oferta</span><h2 class="grad">O que entra no serviço.</h2></div>
+    <div class="sec-head rv"><span class="eyebrow">A implementação</span><h2 class="grad">O que você recebe. Tudo.</h2></div>
     <div class="offer">
       <ol class="stack">
-        <li class="rv"><b>Estratégia de ângulos</b><span>5 ângulos testados em estático e vídeo no vencedor, com 1.000+ impressões por teste e vencedor declarado a partir de 20% de diferença.</span></li>
-        <li class="rv"><b>Funil escolhido pelo seu gargalo</b><span>Social selling, quiz de diagnóstico ou VSL + aplicação: o formato que destrava a sua etapa mais fraca.</span></li>
-        <li class="rv"><b>Formulário que pontua o lead</b><span>Nota de corte e agenda no ato: quem tem perfil marca horário, curioso não ocupa a sua agenda.</span></li>
-        <li class="rv"><b>Funil de Volta</b><span>API de Conversões com MQL, SQL, call, venda e desqualificado: a Meta aprende com quem compra.</span></li>
-        <li class="rv"><b>Relatório semanal por venda</b><span>Custo por lead qualificado, agendamento, comparecimento e custo por venda, não por clique.</span></li>
-        <li class="rv"><b>Conta de trás para frente antes de subir verba</b><span>Meta de clientes → calls → leads → verba. Escala só com LTV ≥ 3× CAC, aumentando 20–30% por vez.</span></li>
-        <li class="rv"><b>Onboarding de 30 dias</b><span>Kickoff com metas escritas, anúncios no ar na semana 1, relatório na semana 2 e reunião de resultado no dia 30.</span></li>
-        <li class="rv" data-draft><b>Atendimento e criativos</b><span class="todo">[preencher: SLA de atendimento, nº de criativos por mês, quem produz o criativo]</span></li>
+        <li class="rv"><b>Aquisição</b><span>5 ângulos testados em estático e vídeo (1.000+ impressões por teste, vencedor a partir de 20% de diferença) e funil escolhido pelo seu gargalo: social selling, quiz ou VSL com aplicação.</span></li>
+        <li class="rv"><b>Conexão</b><span>API do Instagram e API do WhatsApp ligadas ao CRM, com a origem de cada conversa.</span></li>
+        <li class="rv"><b>CRM</b><span>CRM próprio e personalizado: pipeline, pontuação de lead, nota de corte e agenda no ato.</span></li>
+        <li class="rv"><b>Caixa</b><span>ERP, controle financeiro e checkout próprio: venda, cobrança e caixa no mesmo lugar.</span></li>
+        <li class="rv"><b>Retorno para a Meta</b><span>API de Conversões com lead qualificado, agendamento, venda e desqualificado.</span></li>
+        <li class="rv"><b>Gestão</b><span>Relatório semanal por venda (custo por lead qualificado, agendamento, comparecimento, custo por venda). A verba sobe só quando cada cliente vale pelo menos 3x o que custou para conquistar, em aumentos de 20% a 30%.</span></li>
+        <li class="rv"><b>Onboarding de 30 dias</b><span>Kickoff com metas escritas, anúncios no ar na semana 1, estrutura completa até o dia 14, reunião de resultado no dia 30.</span></li>
       </ol>
       <aside class="card price rv">
         <h3>Investimento</h3>
-        <p class="amount">Fee mensal <span class="todo">[preencher]</span></p>
-        <p>+ verba de mídia paga direto à Meta, na sua conta.</p>
-        <p><strong>A conta de anúncio e os dados são seus.</strong></p>
-        <button type="button" class="btn btn-primary btn-m js-open" data-pos="oferta">Quero minha auditoria do Funil de Volta</button>
+        <p class="amount">A partir de R$3 mil por mês</p>
+        <p>Conforme o tamanho da operação. A verba de mídia é paga direto à Meta, na sua conta.</p>
+        <p><strong>A conta de anúncio, os públicos e os dados são seus.</strong></p>
+        <button type="button" class="btn btn-primary btn-m js-open" data-pos="oferta">Quero meu diagnóstico gratuito</button>
       </aside>
     </div>
-    <div class="card guarantee rv" data-draft>
-      <h3><svg width="24" height="24" aria-hidden="true" style="color:var(--blue-hi)"><use href="#i-shield"/></svg>Garantia de instalação.</h3>
-      <p><span class="todo">[preencher com a versão aprovada: instalação em N dias com eventos chegando no Gerenciador de Eventos, senão o mês seguinte do fee é por nossa conta; e/ou saída sem fidelidade levando conta, públicos e dados]</span></p>
+    <div class="guar2">
+      <div class="card guarantee rv">
+        <h3><svg width="24" height="24" aria-hidden="true" style="color:var(--blue-hi)"><use href="#i-shield"/></svg>Garantia de implementação</h3>
+        <p>Estrutura implementada em até 14 dias, com os eventos chegando no seu Gerenciador de Eventos. Se não estiver, o mês seguinte é por nossa conta.</p>
+      </div>
+      <div class="card guarantee rv">
+        <h3><svg width="24" height="24" aria-hidden="true" style="color:var(--blue-hi)"><use href="#i-shield"/></svg>Garantia de resultado</h3>
+        <p>Se o seu custo por venda não cair em 90 dias, seguimos trabalhando sem fee até cair. O ponto de partida é o custo por venda medido no diagnóstico.</p>
+        <p class="small">Condições: seu comercial responde os leads em até 1 hora e a verba de mídia combinada fica ativa.</p>
+      </div>
     </div>
   </div>
 </section>
 
-<!-- ═════ ✏️ 9 · FAQ (escuro) ═════ -->
+<!-- ═════ ✏️ 14 · PERGUNTAS (escuro) ═════ -->
 <section class="sec sec-dark" id="faq" style="padding-top:0">
   <div class="wrap">
-    <div class="sec-head rv"><span class="eyebrow">Perguntas</span><h2 class="grad">Antes de pedir a auditoria.</h2></div>
+    <div class="sec-head rv"><span class="eyebrow">Perguntas</span><h2 class="grad">O que todo mundo pergunta no diagnóstico.</h2></div>
     <div class="faq">
-      <details class="rv"><summary>Vocês garantem número de leads ou vendas?</summary><p>Não. Ninguém sério garante. Garantimos a instalação e o relatório por venda, toda semana.</p></details>
+      <details class="rv"><summary>Vocês já têm clientes nesse serviço?</summary><p>A estrutura roda há anos nas nossas próprias operações, e foi lá que ela foi testada. Agora ela é implementada em outras empresas, com garantia de resultado em 90 dias para tirar o risco de você.</p></details>
+      <details class="rv"><summary>Vocês garantem número de leads ou vendas?</summary><p>Não garantimos número de leads. Garantimos o que importa: se o seu custo por venda não cair em 90 dias, seguimos trabalhando sem fee até cair. E a estrutura no ar em 14 dias.</p></details>
+      <details class="rv"><summary>Por que só 5 vagas?</summary><p>Porque cada implementação envolve APIs, CRM, checkout e tráfego. Cinco é o número que conseguimos entregar com atenção total.</p></details>
       <details class="rv"><summary>A conta de anúncio fica no nome de quem?</summary><p>No seu. Você é dono da conta, dos públicos e dos dados.</p></details>
-      <details class="rv"><summary>Preciso de CRM?</summary><p><span class="todo">[preencher: usamos o seu, configuramos um, ou o Órbita com a sua marca?]</span></p></details>
-      <details class="rv"><summary>Tenho fidelidade?</summary><p><span class="todo">[preencher]</span></p></details>
-      <details class="rv"><summary>Quem faz os criativos?</summary><p><span class="todo">[preencher]</span></p></details>
-      <details class="rv"><summary>Em quanto tempo começa a rodar?</summary><p><span class="todo">[preencher: N dias da instalação]</span></p></details>
-      <details class="rv"><summary>Funciona no meu nicho?</summary><p>Se a venda fecha numa conversa, o Funil de Volta se aplica. A auditoria responde isso com os seus números.</p></details>
-      <details class="rv"><summary>Quanto custa?</summary><p><span class="todo">[preencher: faixa ou “na auditoria”]</span>. A verba de mídia é à parte e vai direto para a Meta.</p></details>
+      <details class="rv"><summary>Preciso já ter CRM?</summary><p>Não. Implementamos o nosso, personalizado para a sua operação. Se você já usa um, avaliamos no diagnóstico se vale integrar ou migrar.</p></details>
+      <details class="rv"><summary>Tenho fidelidade?</summary><p>Não. É mensal, com 30 dias de aviso. Se sair, leva a conta, os públicos e os dados.</p></details>
+      <details class="rv"><summary>Quem faz os criativos?</summary><p>Nossa equipe desenvolve os ângulos e os criativos. Se você tiver material próprio (vídeos, depoimentos, bastidores), ele entra na estratégia.</p></details>
+      <details class="rv"><summary>Em quanto tempo começa a rodar?</summary><p>Anúncios no ar na semana 1. Estrutura completa em até 14 dias.</p></details>
+      <details class="rv"><summary>Funciona no meu nicho?</summary><p>Se a venda fecha numa conversa, a estrutura se aplica. O diagnóstico responde isso com os seus números.</p></details>
+      <details class="rv"><summary>Quanto custa?</summary><p>A partir de R$3 mil por mês. A verba de mídia é à parte e vai direto para a Meta.</p></details>
     </div>
   </div>
 </section>
 
-<!-- ═════ ✏️ 10 · CTA FINAL (escuro) ═════ -->
+<!-- ═════ ✏️ 15 · FECHAMENTO (escuro) ═════ -->
 <section class="sec sec-dark" id="fechamento" style="padding-top:0">
   <div class="wrap final">
-    <div class="sec-head rv" style="margin-bottom:0"><h2 class="grad">Daqui a 90 dias, a Meta vai estar procurando curioso ou cliente para você?</h2></div>
+    <div class="sec-head rv" style="margin-bottom:0"><h2 class="grad">Daqui a 90 dias você vai estar no mesmo lugar ou com a estrutura rodando?</h2></div>
     <div class="vs">
-      <div class="card rv"><h3>Sem o Funil de Volta</h3><ul><li>CPL baixo e WhatsApp cheio de “quanto custa?”</li><li>Relatório de clique</li><li>Troca de agência a cada 6 meses</li></ul></div>
-      <div class="card with rv"><h3>Com o Funil de Volta</h3><ul><li>Agenda com quem passou na nota de corte</li><li>Relatório de custo por venda</li><li>A Meta aprendendo com quem compra</li></ul></div>
+      <div class="card rv"><h3>Sem implementação</h3><ul><li>Lead barato e comercial cheio de “quanto custa?”</li><li>Ferramentas soltas e venda sem origem</li><li>Relatório de clique</li><li>Troca de agência a cada 6 meses</li></ul></div>
+      <div class="card with rv"><h3>Com a Full10X</h3><ul><li>Agenda com quem passou na nota de corte</li><li>Instagram, WhatsApp, CRM e caixa conectados</li><li>Relatório de custo por venda</li><li>Estrutura própria, crescendo mês a mês</li></ul></div>
     </div>
-    <div class="cta-row rv"><button type="button" class="btn btn-primary btn-m js-open" data-pos="final">Quero minha auditoria do Funil de Volta <svg aria-hidden="true"><use href="#i-arrow"/></svg></button><p class="small">8 perguntas, cerca de 2 minutos.</p></div>
+    <div class="cta-row rv"><button type="button" class="btn btn-primary btn-m js-open" data-pos="final">Quero meu diagnóstico gratuito <svg aria-hidden="true"><use href="#i-arrow"/></svg></button><p class="small">8 perguntas, cerca de 2 minutos.<span data-draft> Restam <span class="todo">[n]</span> de 5 vagas.</span></p></div>
   </div>
 </section>
 </main>
 
 <footer class="foot"><div class="wrap">
-  <span>© Full10X · Serviço de tráfego pago com Funil de Volta</span>
+  <span>© Full10X · Implementação de Geração de Demanda</span>
   <span class="js-wa-wrap" hidden><a class="js-wa" href="#" target="_blank" rel="noopener">Falar no WhatsApp</a></span>
   <span class="todo js-wa-todo" data-draft>[preencher: WhatsApp do time em CONFIG.WHATSAPP]</span>
 </div></footer>
+<a class="wa-float js-wa js-wa-wrap" href="#" target="_blank" rel="noopener" hidden>Falar no WhatsApp</a>
 
-<!-- ═════ ✏️ 11 · FORMULÁRIO EM ETAPAS (popup) · máx. 15 pts · corte em CONFIG.NOTA_CORTE ═════ -->
+<!-- ═════ ✏️ 17 · FORMULÁRIO EM ETAPAS (popup) · aprovado = faturamento a partir de R$50 mil ═════ -->
 <dialog id="dlg" aria-labelledby="dlg-t">
   <div class="dlg-top">
-    <div class="dlg-row"><span id="dlg-t">Auditoria do Funil de Volta</span>
+    <div class="dlg-row"><span id="dlg-t">Diagnóstico gratuito da sua estrutura de demanda</span>
       <button type="button" class="close" id="dlg-close" aria-label="Fechar"><svg aria-hidden="true"><use href="#i-close"/></svg></button></div>
+    <p class="dlg-sub">8 perguntas · 2 minutos. Suas respostas montam a pauta da conversa.</p>
     <div class="prog" aria-hidden="true"><i id="prog"></i></div>
     <span class="prog-t" id="prog-t" aria-live="polite">Pergunta 1 de 8</span>
   </div>
   <form id="form" novalidate>
     <div class="hp" aria-hidden="true"><label>Não preencha<input type="text" name="empresa_site" tabindex="-1" autocomplete="off"></label></div>
     <fieldset data-step="1">
-      <legend>Como você se chama?</legend>
-      <div class="fld"><label for="f-nome">Seu nome</label><input id="f-nome" name="nome" autocomplete="name" required></div>
+      <legend><label for="f-nome">Qual é o seu nome?</label></legend>
+      <div class="fld"><input id="f-nome" name="nome" autocomplete="name" required></div>
     </fieldset>
     <fieldset data-step="2" hidden>
-      <legend>Para onde mandamos a resposta?</legend>
-      <div class="fld"><label for="f-wa">WhatsApp com DDD</label><input id="f-wa" name="whatsapp" type="tel" inputmode="tel" autocomplete="tel" placeholder="(11) 91234-5678" required></div>
-      <div class="fld"><label for="f-email">E-mail</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
-      <div class="fld"><label for="f-ig">Instagram do negócio <small>(opcional)</small></label><input id="f-ig" name="instagram" autocomplete="off" placeholder="@seunegocio"></div>
+      <legend><label for="f-wa">Qual é o seu WhatsApp?</label></legend>
+      <p class="hint">É por aqui que enviamos o horário do diagnóstico.</p>
+      <div class="fld"><input id="f-wa" name="whatsapp" type="tel" inputmode="tel" autocomplete="tel" placeholder="(11) 99999-9999" required></div>
     </fieldset>
     <fieldset data-step="3" hidden>
-      <legend>Qual é o seu negócio?</legend>
-      <div class="opts">
-        <label class="opt"><input type="radio" name="negocio" value="clinica_estetica" data-p="2">Clínica ou estética</label>
-        <label class="opt"><input type="radio" name="negocio" value="consultoria_escritorio" data-p="2">Consultoria ou escritório</label>
-        <label class="opt"><input type="radio" name="negocio" value="estudio_prestador" data-p="2">Estúdio ou prestador de serviço</label>
-        <label class="opt"><input type="radio" name="negocio" value="infoproduto_expert" data-p="1">Infoproduto ou expert</label>
-        <label class="opt"><input type="radio" name="negocio" value="loja_ecommerce" data-p="0">Loja ou e-commerce</label>
-      </div>
+      <legend><label for="f-email">Qual é o seu e-mail?</label></legend>
+      <div class="fld"><input id="f-email" name="email" type="email" autocomplete="email" placeholder="nome@empresa.com.br" required></div>
     </fieldset>
     <fieldset data-step="4" hidden>
-      <legend>Como a venda fecha hoje?</legend>
-      <div class="opts">
-        <label class="opt"><input type="radio" name="fechamento" value="whatsapp_direct" data-p="2">WhatsApp ou direct</label>
-        <label class="opt"><input type="radio" name="fechamento" value="call_consulta" data-p="2">Call ou consulta</label>
-        <label class="opt"><input type="radio" name="fechamento" value="presencial_apos_conversa" data-p="1">Presencial, depois de conversa</label>
-        <label class="opt"><input type="radio" name="fechamento" value="so_site" data-p="0">Só no site, sem conversa</label>
-      </div>
+      <legend><label for="f-ig">Qual é o @ do Instagram da empresa?</label></legend>
+      <p class="hint">Olhamos seus anúncios e seu perfil antes da conversa.</p>
+      <div class="fld"><input id="f-ig" name="instagram" autocomplete="off" placeholder="@suaempresa"></div>
     </fieldset>
-    <!-- [preencher: ajustar faixas de ticket] -->
     <fieldset data-step="5" hidden>
-      <legend>Ticket médio de uma venda</legend>
+      <legend>Quanto a empresa fatura por mês, em média?</legend>
+      <p class="hint">Só o nosso time vê essa resposta.</p>
       <div class="opts">
-        <label class="opt"><input type="radio" name="ticket" value="ate_500" data-p="0">Até R$500</label>
-        <label class="opt"><input type="radio" name="ticket" value="500_2mil" data-p="1">R$500 a R$2 mil</label>
-        <label class="opt"><input type="radio" name="ticket" value="2_5mil" data-p="2">R$2 mil a R$5 mil</label>
-        <label class="opt"><input type="radio" name="ticket" value="acima_5mil" data-p="3">Acima de R$5 mil</label>
+        <label class="opt"><input type="radio" name="faturamento" value="ate_50mil" data-p="0">Até R$50 mil</label>
+        <label class="opt"><input type="radio" name="faturamento" value="50_100mil" data-p="3">R$50 a 100 mil</label>
+        <label class="opt"><input type="radio" name="faturamento" value="100_250mil" data-p="4">R$100 a 250 mil</label>
+        <label class="opt"><input type="radio" name="faturamento" value="acima_250mil" data-p="4">Acima de R$250 mil</label>
       </div>
     </fieldset>
-    <!-- [preencher: ajustar faixas de investimento] -->
     <fieldset data-step="6" hidden>
-      <legend>Quanto investe por mês em anúncio hoje?</legend>
+      <legend>Quanto você investe em anúncios por mês?</legend>
       <div class="opts">
-        <label class="opt"><input type="radio" name="investimento" value="nada" data-p="0">Nada</label>
+        <label class="opt"><input type="radio" name="investimento" value="nada" data-p="0">Ainda não invisto</label>
         <label class="opt"><input type="radio" name="investimento" value="ate_3mil" data-p="1">Até R$3 mil</label>
-        <label class="opt"><input type="radio" name="investimento" value="3_10mil" data-p="2">R$3 mil a R$10 mil</label>
-        <label class="opt"><input type="radio" name="investimento" value="acima_10mil" data-p="3">Acima de R$10 mil</label>
+        <label class="opt"><input type="radio" name="investimento" value="3_10mil" data-p="2">R$3 a 10 mil</label>
+        <label class="opt"><input type="radio" name="investimento" value="10_30mil" data-p="3">R$10 a 30 mil</label>
+        <label class="opt"><input type="radio" name="investimento" value="acima_30mil" data-p="3">Acima de R$30 mil</label>
       </div>
     </fieldset>
     <fieldset data-step="7" hidden>
-      <legend>Quem responde o lead e em quanto tempo?</legend>
+      <legend>Onde a venda fecha hoje?</legend>
+      <p class="hint">Marque todas que valem.</p>
       <div class="opts">
-        <label class="opt"><input type="radio" name="atendimento" value="eu_quando_da" data-p="0">Eu, quando dá</label>
-        <label class="opt"><input type="radio" name="atendimento" value="alguem_1h" data-p="1">Alguém, em até 1 hora</label>
-        <label class="opt"><input type="radio" name="atendimento" value="time_5min" data-p="2">Time dedicado, em até 5 minutos</label>
+        <label class="opt"><input type="checkbox" name="fechamento" value="whatsapp" data-p="1">WhatsApp</label>
+        <label class="opt"><input type="checkbox" name="fechamento" value="direct_instagram" data-p="1">Direct do Instagram</label>
+        <label class="opt"><input type="checkbox" name="fechamento" value="ligacao_video" data-p="1">Ligação ou vídeo</label>
+        <label class="opt"><input type="checkbox" name="fechamento" value="presencial" data-p="1">Presencial</label>
       </div>
     </fieldset>
     <fieldset data-step="8" hidden>
-      <legend>Se fizer sentido, quando quer começar?</legend>
+      <legend>Qual é o maior gargalo hoje?</legend>
+      <p class="hint">Escolha o que mais pesa.</p>
       <div class="opts">
-        <label class="opt"><input type="radio" name="inicio" value="agora_com_verba" data-p="3">Agora, tenho verba</label>
-        <label class="opt"><input type="radio" name="inicio" value="ate_60_dias" data-p="2">Em até 60 dias</label>
-        <label class="opt"><input type="radio" name="inicio" value="so_entender" data-p="0">Só quero entender</label>
+        <label class="opt"><input type="radio" name="gargalo" value="poucos_leads" data-p="0">Poucos leads</label>
+        <label class="opt"><input type="radio" name="gargalo" value="leads_sem_perfil" data-p="0">Leads sem perfil</label>
+        <label class="opt"><input type="radio" name="gargalo" value="leads_somem" data-p="0">Leads somem antes de fechar</label>
+        <label class="opt"><input type="radio" name="gargalo" value="sem_origem_venda" data-p="0">Não sei de onde vem cada venda</label>
+        <label class="opt"><input type="radio" name="gargalo" value="ferramentas_desconectadas" data-p="0">Ferramentas desconectadas</label>
       </div>
     </fieldset>
     <p class="err" id="err" role="alert"></p>
@@ -748,24 +879,27 @@ em.acc{display:inline-block;animation:accFloat 3.2s ease-in-out infinite}
       <button type="button" class="btn btn-ghost" id="back" hidden>Voltar</button>
       <button type="submit" class="btn btn-primary" id="next">Continuar</button>
     </div>
+    <p class="help">Usamos seus dados só para preparar o diagnóstico. Sem spam.</p>
     <p class="help js-wa-wrap" hidden>Prefere falar com uma pessoa? <a class="js-wa" href="#" target="_blank" rel="noopener">Chamar no WhatsApp</a></p>
   </form>
 
   <div class="done" id="ok-yes" hidden tabindex="-1">
-    <h3>Perfil aprovado. Escolha o horário da sua auditoria.</h3>
+    <h3>Perfil aprovado. Escolha o horário do seu diagnóstico.</h3>
+    <p>A conversa dura de 30 a 45 minutos, por vídeo. Deixe a conta de anúncio e o WhatsApp à mão.</p>
     <div id="cal-box"></div>
     <p class="todo" id="cal-todo" data-draft>[preencher: CONFIG.CALENDLY_URL]</p>
-    <a class="btn btn-wa js-wa-wrap js-wa" href="#" target="_blank" rel="noopener" hidden>Prefiro marcar pelo WhatsApp</a>
+    <p id="cal-ok" hidden><strong>Diagnóstico agendado. A confirmação chegou no seu WhatsApp.</strong></p>
+    <a class="btn btn-wa js-wa-wrap js-wa" href="#" target="_blank" rel="noopener" hidden>Confirmar horário pelo WhatsApp</a>
   </div>
   <div class="done" id="ok-no" hidden tabindex="-1">
-    <h3>Pelo seu momento, comece pelo Playbook grátis.</h3>
-    <p>Recebemos as suas respostas. Quando o seu momento mudar, refaça a aplicação.</p>
-    <a class="btn btn-primary" id="playbook" href="#" target="_blank" rel="noopener" hidden>Baixar o Playbook grátis</a>
+    <h3>Pelo seu momento, o melhor começo é o Playbook gratuito.</h3>
+    <p>A implementação faz mais sentido a partir de R$50 mil por mês. O Playbook mostra o caminho até lá.</p>
+    <a class="btn btn-primary" id="playbook" href="#" target="_blank" rel="noopener" hidden>Baixar o Playbook gratuito</a>
     <p class="todo" id="pb-todo" data-draft>[preencher: CONFIG.PLAYBOOK_URL]</p>
   </div>
   <div class="done" id="fail" hidden tabindex="-1">
-    <h3>A conexão falhou. Mande pelo WhatsApp com um toque.</h3>
-    <p>As suas respostas estão abaixo, prontas. Nada foi perdido.</p>
+    <h3>Suas respostas não foram enviadas.</h3>
+    <p>A conexão caiu. Envie pelo WhatsApp com um toque: suas respostas vão junto.</p>
     <a class="btn btn-wa js-wa-wrap" id="fail-wa" href="#" target="_blank" rel="noopener" hidden>Enviar pelo WhatsApp</a>
     <label class="small" for="fail-txt" style="display:block;margin-top:16px">Ou copie e envie por onde preferir:</label>
     <textarea class="copybox" id="fail-txt" readonly></textarea>
@@ -782,7 +916,7 @@ em.acc{display:inline-block;animation:accFloat 3.2s ease-in-out infinite}
    CALENDLY_URL  link do evento da auditoria no Calendly.     [preencher]
    WEBHOOK_URL   Apps Script/n8n que grava e RESPONDE JSON {"ok":true}. [preencher]
    PLAYBOOK_URL  link do Playbook grátis.                     [preencher]
-   NOTA_CORTE    nota mínima de 15. 9 é PROVISÓRIO.           [preencher] */
+   NOTA_CORTE    só vai para a planilha; a aprovação hoje é por faturamento (função qualified). */
 var CONFIG={
   PIXEL_ID:'1127997753074983',
   GTM_ID:'',
@@ -803,9 +937,10 @@ function cookie(n){var m=d.cookie.match(new RegExp('(?:^|;\\s*)'+n+'=([^;]*)'));
 
 /* ─── títulos por anúncio: ?h=chave ─── */
 var T={
+  alt:['Para gerar demanda certa é preciso ter processos, conexões e construções de funis','que ninguém do mercado te fala.'],
   curioso:['Pare de pagar para atender curioso.',''],
   cpl:['Lead barato que não vira venda','é o lead mais caro do seu negócio.'],
-  agencia:['Já teve agência e só veio curioso?','Ela montou a ida. Ninguém montou a volta.'],
+  agencia:['Já trocou de agência e o resultado é o mesmo?','O problema está na estrutura por trás do anúncio.'],
   '5min':['O lead esfria em 5 minutos.','O seu espera quanto?']
 };
 try{var hk=new URLSearchParams(location.search).get('h');if(hk&&T.hasOwnProperty(hk)){$('#h1a').textContent=T[hk][0];$('#h1b').textContent=T[hk][1]}}catch(e){}
@@ -833,7 +968,7 @@ function track(ev,params,id){
 /* ─── WhatsApp: só aparece com número ─── */
 var WA=/^\d{12,13}$/.test(C.WHATSAPP)?'https://wa.me/'+C.WHATSAPP:'';
 function waLink(txt){return WA+(txt?'?text='+encodeURIComponent(txt):'')}
-if(WA){$$('.js-wa').forEach(function(a){a.href=waLink('Olá! Vim da página do Funil de Volta da Full10X.')});$$('.js-wa-wrap').forEach(function(e){e.hidden=false});$$('.js-wa-todo').forEach(function(e){e.hidden=true})}
+if(WA){$$('.js-wa').forEach(function(a){a.href=waLink('Olá! Vim da página da Implementação Full10X e quero meu diagnóstico.')});$$('.js-wa-wrap').forEach(function(e){e.hidden=false});$$('.js-wa-todo').forEach(function(e){e.hidden=true})}
 
 /* ─── formulário ─── */
 var dlg=$('#dlg'),form=$('#form'),steps=$$('fieldset[data-step]',form),N=steps.length,cur=0;
@@ -844,7 +979,7 @@ function show(i){
   steps.forEach(function(f,k){f.hidden=k!==i});cur=i;err.textContent='';
   $('#prog').style.width=((i+1)/N*100)+'%';
   $('#prog-t').textContent='Pergunta '+(i+1)+' de '+N;
-  back.hidden=i===0;next.textContent=i===N-1?'Enviar respostas':'Continuar';
+  back.hidden=i===0;next.textContent=i===N-1?'Ver meu resultado':'Continuar';
   var f=steps[i].querySelector('input:not([type=hidden])');if(f&&opened)f.focus({preventScroll:true});
 }
 function open(pos){
@@ -860,28 +995,25 @@ $$('.js-open').forEach(function(b){b.addEventListener('click',function(){open(b.
 $('#dlg-close').addEventListener('click',close);
 dlg.addEventListener('click',function(e){if(e.target===dlg)close()});
 
-function val(n){var el=form.elements[n];if(!el)return '';if(el.length&&!el.tagName){var c=[].filter.call(el,function(r){return r.checked})[0];return c?c.value:''}return (el.value||'').trim()}
+function val(n){var el=form.elements[n];if(!el)return '';if(el.length&&!el.tagName){return [].filter.call(el,function(r){return r.checked}).map(function(r){return r.value}).join(',')}if(el.type==='checkbox'||el.type==='radio')return el.checked?el.value:'';return (el.value||'').trim()}
 function validate(i){
   var f=steps[i];
-  if(i===0&&val('nome').length<2)return 'Escreva o seu nome.';
-  if(i===1){
-    if(val('whatsapp').replace(/\D/g,'').length<10)return 'Confira o WhatsApp com DDD.';
-    if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(val('email')))return 'Confira o e-mail.';
-  }
-  var radios=$$('input[type=radio]',f);
-  if(radios.length&&!radios.some(function(r){return r.checked}))return 'Escolha uma opção.';
+  if(i===0&&val('nome').length<2)return 'Digite seu nome para continuar.';
+  if(i===1&&val('whatsapp').replace(/\D/g,'').length<10)return 'Inclua o DDD. Ex.: (11) 99999-9999.';
+  if(i===2&&!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(val('email')))return 'O e-mail precisa ter @ e domínio. Ex.: nome@empresa.com.br';
+  var radios=$$('input[type=radio],input[type=checkbox]',f);
+  if(radios.length&&!radios.some(function(r){return r.checked}))return 'Escolha uma opção para continuar.';
   return '';
 }
 function score(){return $$('input[type=radio]:checked',form).reduce(function(s,r){return s+(+r.getAttribute('data-p')||0)},0)}
 function qualified(){
-  var blocked=val('ticket')==='ate_500'&&val('investimento')==='nada';
-  return !blocked&&score()>=C.NOTA_CORTE;
+  /* copy 13/12: a implementação faz sentido a partir de R$50 mil por mês de faturamento */
+  return !!val('faturamento')&&val('faturamento')!=='ate_50mil';
 }
 function payload(etapa){
   var p={pagina:C.PAGINA,funil:'auditoria-funil-de-volta',lead_id:LEAD_ID,etapa:etapa,
     nome:val('nome'),whatsapp:val('whatsapp').replace(/\D/g,''),email:val('email'),instagram:val('instagram'),
-    negocio:val('negocio'),fechamento:val('fechamento'),ticket:val('ticket'),investimento:val('investimento'),
-    atendimento:val('atendimento'),inicio:val('inicio'),
+    faturamento:val('faturamento'),investimento:val('investimento'),fechamento:val('fechamento'),gargalo:val('gargalo'),
     fbp:cookie('_fbp'),fbc:cookie('_fbc'),user_agent:navigator.userAgent,enviado_em:new Date().toISOString(),
     event_id_lead:LEAD_ID+'-lead',event_id_qualificado:LEAD_ID+'-lq'};
   if(etapa==='completo'){p.pontuacao=score();p.nota_corte=C.NOTA_CORTE;p.qualificado=qualified()}
@@ -896,9 +1028,9 @@ function send(data){
     .then(function(j){if(!j||j.ok!==true)throw new Error('planilha não confirmou');return j});
 }
 function summary(){
-  return 'Auditoria do Funil de Volta\nNome: '+val('nome')+'\nWhatsApp: '+val('whatsapp')+'\nE-mail: '+val('email')+
-    (val('instagram')?'\nInstagram: '+val('instagram'):'')+'\nNegócio: '+val('negocio')+'\nFechamento: '+val('fechamento')+
-    '\nTicket: '+val('ticket')+'\nInvestimento: '+val('investimento')+'\nAtendimento: '+val('atendimento')+'\nInício: '+val('inicio')+'\nID: '+LEAD_ID;
+  return 'Diagnóstico gratuito Full10X\nNome: '+val('nome')+'\nWhatsApp: '+val('whatsapp')+'\nE-mail: '+val('email')+
+    (val('instagram')?'\nInstagram: '+val('instagram'):'')+'\nFaturamento: '+val('faturamento')+'\nInvestimento em anúncios: '+val('investimento')+
+    '\nOnde a venda fecha: '+val('fechamento')+'\nMaior gargalo: '+val('gargalo')+'\nID: '+LEAD_ID;
 }
 function screen(id){form.hidden=true;['ok-yes','ok-no','fail'].forEach(function(k){$('#'+k).hidden=k!==id});$('#prog-t').textContent=id==='fail'?'Envio não confirmado':'Respostas enviadas';$('#prog').style.width='100%';$('#'+id).focus()}
 function finish(){
@@ -906,7 +1038,7 @@ function finish(){
     track('LeadQualificadoServico',{pontuacao:score()},LEAD_ID+'-lq');
     if(/^https:\/\/calendly\.com\//.test(C.CALENDLY_URL)){
       var u=C.CALENDLY_URL+(C.CALENDLY_URL.indexOf('?')<0?'?':'&')+'hide_gdpr_banner=1&name='+encodeURIComponent(val('nome'))+'&email='+encodeURIComponent(val('email'))+'&utm_content='+encodeURIComponent(LEAD_ID);
-      $('#cal-box').innerHTML='';var f=d.createElement('iframe');f.className='cal';f.title='Agenda da auditoria';f.src=u;$('#cal-box').appendChild(f);$('#cal-todo').hidden=true;
+      $('#cal-box').innerHTML='';var f=d.createElement('iframe');f.className='cal';f.title='Agenda do diagnóstico';f.src=u;$('#cal-box').appendChild(f);$('#cal-todo').hidden=true;
     }
     screen('ok-yes');
   }else{
@@ -934,12 +1066,12 @@ form.addEventListener('submit',function(e){
   e.preventDefault();
   var m=validate(cur);if(m){err.textContent=m;return}
   track('EtapaFormulario',{etapa:cur+1});
-  if(cur===1&&!partialSent&&C.WEBHOOK_URL){partialSent=true;send(payload('parcial')).catch(function(){})}
+  if(cur===2&&!partialSent&&C.WEBHOOK_URL){partialSent=true;send(payload('parcial')).catch(function(){})}
   if(cur<N-1){show(cur+1);return}
   submitAll();
 });
 form.addEventListener('change',function(e){
-  if(e.target.type==='radio'&&cur<N-1){err.textContent='';setTimeout(function(){if(!validate(cur))form.requestSubmit?form.requestSubmit():next.click()},180)}
+  if(e.target.type==='radio'&&cur<N-1){  /* checkbox (pergunta 7) não avança sozinho: pode marcar várias */err.textContent='';setTimeout(function(){if(!validate(cur))form.requestSubmit?form.requestSubmit():next.click()},180)}
 });
 back.addEventListener('click',function(){if(cur>0)show(cur-1)});
 $('#fail-retry').addEventListener('click',function(){form.hidden=false;$('#fail').hidden=true;show(N-1);submitAll()});
@@ -948,7 +1080,7 @@ $('#fail-copy').addEventListener('click',function(){var t=$('#fail-txt');t.selec
 /* Calendly → Schedule */
 w.addEventListener('message',function(e){
   if(!/^https:\/\/([a-z0-9-]+\.)?calendly\.com$/.test(e.origin))return;
-  if(e.data&&e.data.event==='calendly.event_scheduled')track('Schedule',{content_name:'auditoria-funil-de-volta'},LEAD_ID+'-schedule');
+  if(e.data&&e.data.event==='calendly.event_scheduled'){track('Schedule',{content_name:'auditoria-funil-de-volta'},LEAD_ID+'-schedule');var ok=$('#cal-ok');if(ok)ok.hidden=false}
 });
 
 /* ─── entrada ao rolar: opacity/transform no alvo; área nunca zera ─── */
